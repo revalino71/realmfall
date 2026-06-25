@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.DS_Store
+server/pgdata
+server/realmfall.db
+server/realmfall.db-wal
+server/realmfall.db-shm
+.wrangler
+.dev.vars

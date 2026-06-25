@@ -1,0 +1,24 @@
+# Render.com — free game server (no Fly credit card needed)
+# Dashboard: https://dashboard.render.com → New → Blueprint → connect repo
+# Or: New → Web Service → Docker, root directory server, set env vars below
+
+services:
+  - type: web
+    name: realmfall-server
+    runtime: docker
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: .
+    plan: free
+    region: oregon
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "2567"
+      - key: CLIENT_URL
+        value: https://realmfall.pages.dev
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false

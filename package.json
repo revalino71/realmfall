@@ -1,0 +1,28 @@
+{
+  "name": "realmfall",
+  "private": true,
+  "workspaces": ["preview", "client", "server", "shared"],
+  "scripts": {
+    "dev:preview": "npm run dev --workspace=preview",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server",
+    "build:shared": "npm run build --workspace=shared",
+    "build:client": "npm run build:shared && npm run build --workspace=client",
+    "build:server": "npm run build:shared && npm run build --workspace=server",
+    "build:preview": "npm run build --workspace=preview",
+    "build": "npm run build:shared && npm run build --workspace=server && npm run build --workspace=client",
+    "deploy:client": "./scripts/deploy-client.sh",
+    "deploy:client:prod": "./scripts/deploy-client-with-url.sh",
+    "deploy:preview": "./scripts/deploy-preview.sh",
+    "play": "./scripts/play-local.sh",
+    "smoke": "./scripts/smoke-test.sh",
+    "download:models": "./scripts/download-fantasy-models.sh",
+    "ship": "./scripts/ship-fast.sh",
+    "ship:github": "./scripts/ship-github.sh",
+    "deploy:server": "./scripts/easy-deploy-server.sh",
+    "deploy:server:fly": "./scripts/deploy-server.sh"
+  },
+  "devDependencies": {
+    "wrangler": "^4.54.0"
+  }
+}
