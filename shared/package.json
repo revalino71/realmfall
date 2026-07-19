@@ -5,7 +5,13 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
-  "scripts": { "build": "tsc", "dev": "tsc --watch" },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./client": { "types": "./dist/client-index.d.ts", "import": "./dist/client-index.js" }
+  },
+  "scripts": {
+    "build": "NODE_OPTIONS='--max-old-space-size=16384' tsc",
+    "dev": "NODE_OPTIONS='--max-old-space-size=16384' tsc --watch"
+  },
   "devDependencies": { "typescript": "^5.8.3" }
 }

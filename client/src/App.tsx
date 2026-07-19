@@ -23,6 +23,13 @@ type Screen = "login" | "select" | "create" | "game";
 
 const TOKEN_KEY = "realmfall_token";
 
+function formatSessionDuration(ms: number): string {
+  const total = Math.max(0, Math.floor(ms / 1000));
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return m > 0 ? `${m}m ${s}s` : `${s}s`;
+}
+
 export default function App() {
   const [screen, setScreen] = useState<Screen>("login");
   const [email, setEmail] = useState("");
@@ -175,7 +182,9 @@ export default function App() {
         characterClass={playing.characterClass as CharacterClass}
         onDisconnect={(summary) => {
           setPlaying(null);
-          if (summary && (summary.kills > 0 || summary.xpEarned > 0)) setSessionSummary(summary);
+          if (summary && (summary.kills > 0 || summary.xpEarned > 0 || summary.goldEarned > 0 || (summary.questsTurnedIn ?? 0) > 0)) {
+            setSessionSummary(summary);
+          }
           loadChars(token);
           setScreen("select");
         }}
@@ -314,9 +323,18 @@ export default function App() {
         <div style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,0.6)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 100 }}>
           <div style={{ ...panel, maxWidth: 360, textAlign: "center" }}>
             <h3 style={{ fontFamily: "Cinzel, serif", color: theme.accent.gold, marginBottom: 12 }}>Session Summary</h3>
+            {sessionSummary.durationMs !== undefined && sessionSummary.durationMs > 0 && (
+              <p style={{ color: theme.text.secondary, marginBottom: 10, fontSize: 13 }}>
+                Time played: {formatSessionDuration(sessionSummary.durationMs)}
+              </p>
+            )}
             <p style={{ color: theme.text.primary, marginBottom: 6 }}>+{sessionSummary.xpEarned} XP</p>
             <p style={{ color: theme.text.primary, marginBottom: 6 }}>+{sessionSummary.goldEarned} gold</p>
-            <p style={{ color: theme.text.primary, marginBottom: 16 }}>{sessionSummary.kills} kills</p>
+            <p style={{ color: theme.text.primary, marginBottom: 6 }}>{sessionSummary.kills} kills</p>
+            {(sessionSummary.questsTurnedIn ?? 0) > 0 && (
+              <p style={{ color: theme.text.primary, marginBottom: 16 }}>{sessionSummary.questsTurnedIn} quest(s) turned in</p>
+            )}
+            {(sessionSummary.questsTurnedIn ?? 0) === 0 && <div style={{ marginBottom: 16 }} />}
             <button style={btnPrimary} onClick={() => setSessionSummary(null)}>Continue</button>
           </div>
         </div>
@@ -361,6 +379,7 @@ export default function App() {
                   <button
                     style={{ padding: "8px 16px", background: theme.accent.gold, color: "#0a0a0f", border: "none", fontWeight: 600, cursor: "pointer" }}
                     onClick={() => {
+                      setShowStreakModal(false);
                       setPlaying(char);
                       setScreen("game");
                     }}

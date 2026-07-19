@@ -47,9 +47,25 @@ export default function App() {
         <div style={{ fontFamily: tokens.font.display, fontSize: 22, color: tokens.accent.gold, letterSpacing: 2, marginBottom: 4 }}>
           Realmfall
         </div>
-        <div style={{ fontSize: 11, color: tokens.text.muted, marginBottom: 24, letterSpacing: 1 }}>
-          VISUAL DASHBOARD
+        <div style={{ fontSize: 11, color: tokens.text.muted, marginBottom: 12, letterSpacing: 1 }}>
+          UI MOCK · NOT THE GAME
         </div>
+        <a
+          href="http://localhost:5173/"
+          style={{
+            display: "block",
+            textAlign: "center",
+            padding: "12px 10px",
+            marginBottom: 20,
+            background: tokens.accent.gold,
+            color: "#0a0a0f",
+            fontWeight: 700,
+            fontSize: 13,
+            textDecoration: "none",
+          }}
+        >
+          ▶ Play Real Game
+        </a>
         <nav style={{ display: "flex", flexDirection: "column", gap: 4 }}>
           {SCREENS.map((s) => (
             <button
@@ -76,7 +92,7 @@ export default function App() {
             {current.label}
           </h1>
           <p style={{ color: tokens.text.muted, fontSize: 13, marginTop: 4 }}>
-            Icy Shattered Vale · 5 classes · synced with live game UI
+            Static mockups only — Play / Enter buttons open the live game at localhost:5173
           </p>
         </div>
         <ActiveComponent />

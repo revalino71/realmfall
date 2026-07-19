@@ -1,65 +1,78 @@
 #!/usr/bin/env bash
-# Host for friends — free temporary public URL via Cloudflare Tunnel (no account/card).
-# Your Mac must stay on. URL changes each time you run this.
+# Free multiplayer — no Render, no Fly, no credit card.
+# Cloudflare quick tunnels. Mac must stay on. Share the GAME link with friends.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
 if ! command -v cloudflared >/dev/null 2>&1; then
   echo "Installing cloudflared (one time)..."
-  if command -v brew >/dev/null; then
-    brew install cloudflared
-  else
-    echo "Install Homebrew from https://brew.sh then run this again."
+  command -v brew >/dev/null && brew install cloudflared || {
+    echo "Install Homebrew from https://brew.sh then run again."
     exit 1
-  fi
+  }
 fi
 
-npm run build:shared >/dev/null 2>&1 || true
+wait_tunnel() {
+  local log="$1"
+  local url=""
+  for _ in $(seq 1 45); do
+    url=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' "$log" 2>/dev/null | head -1 || true)
+    [ -n "$url" ] && { echo "$url"; return 0; }
+    sleep 1
+  done
+  return 1
+}
 
 cleanup() {
-  kill "$SERVER_PID" "$TUNNEL_PID" "$CLIENT_PID" 2>/dev/null || true
+  kill "$SERVER_PID" "$CLIENT_PID" 2>/dev/null || true
+  kill "$API_TUNNEL_PID" "$GAME_TUNNEL_PID" 2>/dev/null || true
 }
 trap cleanup EXIT INT TERM
+
+echo ""
+echo "  Starting Realmfall (100% free, no card)..."
+echo ""
+
+npm run build:shared >/dev/null 2>&1 || npm run build:shared
 
 npm run dev:server &
 SERVER_PID=$!
 sleep 2
 
-LOG=$(mktemp)
-cloudflared tunnel --url http://localhost:2567 >"$LOG" 2>&1 &
-TUNNEL_PID=$!
+API_LOG=$(mktemp)
+cloudflared tunnel --url http://localhost:2567 >"$API_LOG" 2>&1 &
+API_TUNNEL_PID=$!
 
-echo "Waiting for public link..."
-PUBLIC_URL=""
-for _ in $(seq 1 30); do
-  PUBLIC_URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' "$LOG" | head -1 || true)
-  [ -n "$PUBLIC_URL" ] && break
-  sleep 1
-done
+echo "  Waiting for server tunnel..."
+API_URL=$(wait_tunnel "$API_LOG") || { cat "$API_LOG"; exit 1; }
+WS_URL="${API_URL/https:\/\//wss://}"
+echo "  ✓ Server: $API_URL"
 
-if [ -z "$PUBLIC_URL" ]; then
-  echo "Could not get tunnel URL. Try again or use ./scripts/play-local.sh"
-  cat "$LOG"
-  exit 1
-fi
+export VITE_API_URL="$API_URL"
+export VITE_COLYSEUS_URL="$WS_URL"
+export VITE_DEV_SKIP_AUTH=true
 
-WS_URL="${PUBLIC_URL/https:\/\//wss://}"
-echo ""
-echo "  Share this link with friends (Mac must stay on):"
-echo "  $PUBLIC_URL"
-echo ""
-
-VITE_API_URL="$PUBLIC_URL" VITE_COLYSEUS_URL="$WS_URL" npm run dev:client &
+npm run dev:client &
 CLIENT_PID=$!
-sleep 2
+sleep 3
 
-if command -v open >/dev/null; then
-  open "http://localhost:5173"
-fi
+GAME_LOG=$(mktemp)
+cloudflared tunnel --url http://localhost:5173 >"$GAME_LOG" 2>&1 &
+GAME_TUNNEL_PID=$!
 
-echo "  You play at: http://localhost:5173"
-echo "  Press Ctrl+C to stop"
+echo "  Waiting for game tunnel..."
+GAME_URL=$(wait_tunnel "$GAME_LOG") || { cat "$GAME_LOG"; exit 1; }
+
+echo ""
+echo "  ═══════════════════════════════════════════"
+echo "  SHARE WITH FRIENDS:"
+echo "  $GAME_URL"
+echo "  ═══════════════════════════════════════════"
+echo ""
+echo "  You can also play at: http://localhost:5173"
+echo "  Keep this window open. Ctrl+C to stop."
 echo ""
 
+command -v open >/dev/null && open "http://localhost:5173" || true
 wait

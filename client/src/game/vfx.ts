@@ -313,6 +313,89 @@ export function spawnAbilityVfx(scene: Scene, abilityId: string, pos: Vector3, t
   }
 }
 
+/** Gold pillar burst on level-up */
+export function spawnLevelUpBurst(scene: Scene, pos: Vector3) {
+  const ps = new ParticleSystem(`lvlUp_${Date.now()}`, 50, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(0, 1.2, 0));
+  ps.minLifeTime = 0.35;
+  ps.maxLifeTime = 1.0;
+  ps.minSize = 0.12;
+  ps.maxSize = 0.45;
+  ps.manualEmitCount = 40;
+  ps.color1 = new Color4(1, 0.9, 0.4, 1);
+  ps.color2 = new Color4(0.3, 0.85, 1, 0);
+  ps.minEmitPower = 1;
+  ps.maxEmitPower = 3;
+  ps.gravity = new Vector3(0, 1.5, 0);
+  ps.direction1 = new Vector3(-0.6, 1.5, -0.6);
+  ps.direction2 = new Vector3(0.6, 2.5, 0.6);
+  ps.start();
+  setTimeout(() => { ps.stop(); setTimeout(() => ps.dispose(), 900); }, 100);
+
+  const ring = MeshBuilder.CreateTorus("lvlRing", { diameter: 1.8, thickness: 0.06, tessellation: 32 }, scene);
+  ring.position = pos.add(new Vector3(0, 0.12, 0));
+  ring.rotation.x = Math.PI / 2;
+  const mat = new StandardMaterial("lvlRingMat", scene);
+  mat.emissiveColor = Color3.FromHexString(theme.accent.gold).scale(1.2);
+  mat.disableLighting = true;
+  mat.alpha = 0.85;
+  ring.material = mat;
+  const start = performance.now();
+  const obs = scene.onBeforeRenderObservable.add(() => {
+    const t = (performance.now() - start) / 700;
+    if (t >= 1) {
+      scene.onBeforeRenderObservable.remove(obs);
+      ring.dispose();
+      return;
+    }
+    ring.scaling.setAll(1 + t * 2);
+    mat.alpha = 0.85 * (1 - t);
+  });
+}
+
+/** Gold burst when turning in quests at the hub NPC */
+export function spawnQuestTurnIn(scene: Scene, pos: Vector3) {
+  const ring = MeshBuilder.CreateTorus("questRing", { diameter: 2.2, thickness: 0.08, tessellation: 32 }, scene);
+  ring.position = pos.clone();
+  ring.rotation.x = Math.PI / 2;
+  const ringMat = new StandardMaterial("questRingMat", scene);
+  ringMat.emissiveColor = Color3.FromHexString(theme.accent.gold).scale(1.1);
+  ringMat.disableLighting = true;
+  ringMat.alpha = 0.9;
+  ring.material = ringMat;
+
+  const start = performance.now();
+  const obs = scene.onBeforeRenderObservable.add(() => {
+    const t = (performance.now() - start) / 900;
+    if (t >= 1) {
+      scene.onBeforeRenderObservable.remove(obs);
+      ring.dispose();
+      return;
+    }
+    ring.scaling.setAll(1 + t * 2.5);
+    ringMat.alpha = 0.9 * (1 - t);
+  });
+
+  const ps = new ParticleSystem(`questTurnIn_${Date.now()}`, 40, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos;
+  ps.minLifeTime = 0.4;
+  ps.maxLifeTime = 1.1;
+  ps.minSize = 0.1;
+  ps.maxSize = 0.35;
+  ps.manualEmitCount = 36;
+  ps.color1 = new Color4(1, 0.88, 0.35, 1);
+  ps.color2 = new Color4(0.4, 0.85, 1, 0);
+  ps.minEmitPower = 0.8;
+  ps.maxEmitPower = 2.2;
+  ps.gravity = new Vector3(0, 1.2, 0);
+  ps.direction1 = new Vector3(-0.8, 1.5, -0.8);
+  ps.direction2 = new Vector3(0.8, 2.5, 0.8);
+  ps.start();
+  setTimeout(() => { ps.stop(); setTimeout(() => ps.dispose(), 800); }, 80);
+}
+
 /** XP motes rising on kill */
 export function spawnXpMotes(scene: Scene, pos: Vector3) {
   const ps = new ParticleSystem(`xp_${Date.now()}`, 14, scene);
@@ -333,4 +416,43 @@ export function spawnXpMotes(scene: Scene, pos: Vector3) {
   ps.start();
   setTimeout(() => ps.stop(), 50);
   setTimeout(() => ps.dispose(), 1300);
+}
+
+/** Soft frost burst when player respawns at hub */
+export function spawnRespawnBurst(scene: Scene, pos: Vector3) {
+  const ps = new ParticleSystem(`respawn_${Date.now()}`, 36, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(0, 0.6, 0));
+  ps.minLifeTime = 0.35;
+  ps.maxLifeTime = 0.95;
+  ps.minSize = 0.1;
+  ps.maxSize = 0.38;
+  ps.manualEmitCount = 36;
+  ps.color1 = new Color4(0.55, 0.85, 1, 0.95);
+  ps.color2 = new Color4(0.2, 0.5, 0.85, 0);
+  ps.minEmitPower = 0.8;
+  ps.maxEmitPower = 2.4;
+  ps.gravity = new Vector3(0, 1.2, 0);
+  ps.direction1 = new Vector3(-0.5, 1.2, -0.5);
+  ps.direction2 = new Vector3(0.5, 2.2, 0.5);
+  ps.start();
+  setTimeout(() => { ps.stop(); setTimeout(() => ps.dispose(), 900); }, 90);
+
+  const ring = MeshBuilder.CreateTorus("respawnRing", { diameter: 1.4, thickness: 0.05, tessellation: 24 }, scene);
+  ring.position = pos.add(new Vector3(0, 0.1, 0));
+  ring.rotation.x = Math.PI / 2;
+  const mat = new StandardMaterial("respawnRingMat", scene);
+  mat.emissiveColor = Color3.FromHexString("#7dd3fc").scale(1.1);
+  mat.disableLighting = true;
+  mat.alpha = 0.7;
+  ring.material = mat;
+  const start = performance.now();
+  const tick = () => {
+    const t = (performance.now() - start) / 500;
+    if (t >= 1) { ring.dispose(); return; }
+    ring.scaling.set(1 + t * 1.8, 1 + t * 1.8, 1);
+    mat.alpha = 0.7 * (1 - t);
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
 }

@@ -30,6 +30,15 @@ export const STARTER_QUESTS: QuestDef[] = [
     rewardXp: 220,
   },
   {
+    id: "starter_frostmere",
+    title: "Echoes of Frostmere",
+    description: "Slay 2 Frostbound Soldiers among the Frostmere ruins (east path)",
+    type: "kills",
+    target: 2,
+    rewardGold: 125,
+    rewardXp: 260,
+  },
+  {
     id: "starter_boss",
     title: "Behemoth Breaker",
     description: "Help slay the Frostbound Behemoth",
@@ -44,6 +53,8 @@ export interface StarterProgress {
   quests: Record<string, number>;
   claimed: string[];
 }
+
+export const STORY_FINALE_BONUS = { gold: 150, xp: 250 };
 
 export function emptyStarterProgress(): StarterProgress {
   return { quests: {}, claimed: [] };

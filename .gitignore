@@ -8,3 +8,13 @@ server/realmfall.db-wal
 server/realmfall.db-shm
 .wrangler
 .dev.vars
+downloads/
+client/preview-dist/
+*.tsbuildinfo
+scripts/apply-*.mjs
+scripts/apply-*.log
+scripts/finish-*.mjs
+scripts/fix-*.mjs
+scripts/backfill-*.mjs
+scripts/apply-resume-*.mjs
+scripts/apply-resume-*.log

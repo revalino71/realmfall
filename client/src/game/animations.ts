@@ -2,12 +2,13 @@ import { AnimationGroup, TransformNode } from "@babylonjs/core";
 
 export type GameAnim = "idle" | "run" | "walk" | "attack" | "dead" | "heal" | "emote";
 
-const IDLE_KEYS = ["idle", "survey", "stand", "bind"];
-const RUN_KEYS = ["run", "jog", "sprint", "chase"];
-const WALK_KEYS = ["walk", "myanimation", "move"];
-const ATTACK_KEYS = ["attack", "punch", "hit", "strike", "slash", "reload"];
-const DEAD_KEYS = ["death", "die", "dead"];
-const HEAL_KEYS = ["heal", "renew", "cast"];
+const IDLE_KEYS = ["idle", "survey", "stand", "bind", "breathing", "armature"];
+const RUN_KEYS = ["run", "jog", "sprint", "chase", "running"];
+const WALK_KEYS = ["walk", "myanimation", "move", "walking"];
+const ATTACK_KEYS = ["attack", "punch", "hit", "strike", "slash", "reload", "sword", "kick", "shoot"];
+const DEAD_KEYS = ["death", "die", "dead", "dying"];
+const HEAL_KEYS = ["heal", "renew", "cast", "spell"];
+const EMOTE_KEYS = ["point", "emote", "survey", "wave", "salute", "cheer", "dance"];
 
 function normalizeState(state: string): GameAnim {
   switch (state) {
@@ -57,7 +58,7 @@ function stopAll(groups: AnimationGroup[]) {
 }
 
 function mobOverrides(mobType: string | undefined, anim: GameAnim): string[] | null {
-  if (mobType === "ice_wolf") {
+  if (mobType === "ice_wolf" || mobType === "frost_alpha_wolf") {
     if (anim === "idle") return ["survey"];
     if (anim === "run" || anim === "attack") return ["run"];
     if (anim === "walk") return ["walk"];
@@ -118,7 +119,7 @@ export function playGlbAnimation(
     if (prev === "attack") return;
     root.metadata.currentAnim = "attack";
     const attackKeys = mobOverrides(mobType, "attack") ?? ATTACK_KEYS.concat(RUN_KEYS);
-    playOnce(groups, root, attackKeys, mobType === "ice_wolf" ? 2 : 1.5);
+    playOnce(groups, root, attackKeys, mobType === "ice_wolf" || mobType === "frost_alpha_wolf" ? 2 : 1.5);
     return;
   }
 
@@ -135,7 +136,7 @@ export function playGlbAnimation(
   }
 
   if (anim === "emote") {
-    playOnce(groups, root, ["point", "emote", "survey"], 1);
+    playOnce(groups, root, EMOTE_KEYS, 1);
     return;
   }
 

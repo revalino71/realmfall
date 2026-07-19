@@ -15,6 +15,7 @@ export class Player extends Schema {
   @type("number") xp: number = 0;
   @type("number") gold: number = 0;
   @type("number") killStreak: number = 0;
+  @type("number") hitCombo: number = 0;
   @type("string") equippedSkin: string = "";
   @type("string") equippedNameplate: string = "";
   @type("string") equippedWeapon: string = "";
@@ -34,10 +35,16 @@ export class Mob extends Schema {
   @type("number") hp: number = 40;
   @type("number") maxHp: number = 40;
   @type("number") level: number = 1;
+  @type("number") slowPct: number = 0;
 }
 
 export class WorldState extends Schema {
   @type({ map: Player }) players = new MapSchema<Player>();
   @type({ map: Mob }) mobs = new MapSchema<Mob>();
   @type("number") bossMsUntilSpawn: number = 0;
+  @type("boolean") blizzardActive: boolean = false;
+  @type("boolean") nightfallActive: boolean = false;
+  @type("boolean") auroraActive: boolean = false;
+  @type("boolean") whiteoutActive: boolean = false;
+  @type("string") bountyMob: string = "frost_soldier";
 }

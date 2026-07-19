@@ -47,19 +47,38 @@ export function Sub({ children }: { children: ReactNode }) {
   return <p style={{ color: tokens.text.secondary, fontSize: 14, lineHeight: 1.5 }}>{children}</p>;
 }
 
-export function Btn({ children, primary, onClick }: { children: ReactNode; primary?: boolean; onClick?: () => void }) {
+export function Btn({
+  children,
+  primary,
+  onClick,
+  href,
+}: {
+  children: ReactNode;
+  primary?: boolean;
+  onClick?: () => void;
+  /** Real link — use for Play so Chrome/Safari always navigate (no JS-only click). */
+  href?: string;
+}) {
+  const style: CSSProperties = {
+    padding: "10px 18px",
+    background: primary ? tokens.accent.gold : tokens.bg.elevated,
+    color: primary ? "#0a0a0f" : tokens.text.primary,
+    border: primary ? "none" : `1px solid ${tokens.border.default}`,
+    fontWeight: 600,
+    fontSize: 13,
+    cursor: "pointer",
+    textDecoration: "none",
+    display: "inline-block",
+  };
+  if (href) {
+    return (
+      <a href={href} style={style}>
+        {children}
+      </a>
+    );
+  }
   return (
-    <button
-      onClick={onClick}
-      style={{
-        padding: "10px 18px",
-        background: primary ? tokens.accent.gold : tokens.bg.elevated,
-        color: primary ? "#0a0a0f" : tokens.text.primary,
-        border: primary ? "none" : `1px solid ${tokens.border.default}`,
-        fontWeight: 600,
-        fontSize: 13,
-      }}
-    >
+    <button type="button" onClick={onClick} style={style}>
       {children}
     </button>
   );

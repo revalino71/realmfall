@@ -19,6 +19,7 @@ export class BossSystem {
   private nextSpawnAt = Date.now() + BOSS_INTERVAL_MS;
   private alive = false;
   private lastAttackAt = 0;
+  private enrageAnnounced = false;
 
   update(
     mobs: MapSchema<Mob>,
@@ -27,13 +28,14 @@ export class BossSystem {
     combat: CombatSystem,
     onSpawn: () => void,
     onAnnounce: (msg: string) => void,
-    onPlayerHit?: (sessionId: string, damage: number) => void
+    onPlayerHit?: (sessionId: string, damage: number, mob: Mob) => void
   ) {
     const boss = mobs.get(WORLD_BOSS_ID);
 
     if (!boss && !this.alive && now >= this.nextSpawnAt) {
       this.spawnBoss(mobs);
       this.alive = true;
+      this.enrageAnnounced = false;
       onSpawn();
       onAnnounce("The Frostbound Behemoth emerges from the blizzard!");
       return;
@@ -44,6 +46,7 @@ export class BossSystem {
     if (boss.hp <= 0) {
       if (this.alive) {
         this.alive = false;
+        this.enrageAnnounced = false;
         this.nextSpawnAt = now + BOSS_INTERVAL_MS;
       }
       mobs.delete(WORLD_BOSS_ID);
@@ -51,6 +54,12 @@ export class BossSystem {
     }
 
     this.alive = true;
+    const hpRatio = boss.hp / boss.maxHp;
+    if (hpRatio <= 0.25 && !this.enrageAnnounced) {
+      this.enrageAnnounced = true;
+      onAnnounce("The Behemoth ENRAGES — its frost armor shatters!");
+    }
+
     const def = MOB_TYPES.frostbound_behemoth;
     let nearest: Player | null = null;
     let nearestDist = Infinity;
@@ -78,11 +87,12 @@ export class BossSystem {
       boss.rotation = Math.atan2(target.x - boss.x, target.z - boss.z);
       boss.animation = "attack";
       if (now - this.lastAttackAt >= def.attackCooldownMs) {
-        const dmg = combat.calcMobToPlayerDamage(boss, target);
-        target.hp = Math.max(0, target.hp - dmg);
-        this.lastAttackAt = now;
         players.forEach((p, sessionId) => {
-          if (p === target) onPlayerHit?.(sessionId, dmg);
+          if (p !== target) return;
+          const dmg = combat.calcMobToPlayerDamage(boss, target, sessionId, now);
+          target.hp = Math.max(0, target.hp - dmg);
+          this.lastAttackAt = now;
+          onPlayerHit?.(sessionId, dmg, boss);
         });
       }
     } else {

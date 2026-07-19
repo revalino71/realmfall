@@ -39,7 +39,9 @@ export function CharacterSelectScreen() {
                     {char.classId} · Lv {char.level}
                   </div>
                 </div>
-                <Btn primary>Play</Btn>
+                <Btn primary href="http://localhost:5173/">
+                  Play Real Game →
+                </Btn>
                 <Btn>Del</Btn>
               </>
             ) : (

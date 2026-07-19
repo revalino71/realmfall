@@ -33,7 +33,9 @@ export function CharacterScreen() {
         ))}
       </ClassGrid>
       <div style={{ marginTop: 20, display: "flex", gap: 10 }}>
-        <Btn primary>Enter the Realm</Btn>
+        <Btn primary href="http://localhost:5173/">
+          Enter Real Game →
+        </Btn>
         <Btn>Back to Select</Btn>
       </div>
     </IcyBackdrop>

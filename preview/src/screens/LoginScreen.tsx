@@ -11,7 +11,9 @@ export function LoginScreen() {
           <div style={{ marginTop: 20 }}>
             <InputMock label="Email" value="hero@realmfall.game" />
             <InputMock label="Password" value="••••••••" />
-            <Btn primary>Enter Realmfall</Btn>
+            <Btn primary href="http://localhost:5173/">
+              Enter Real Game →
+            </Btn>
             <p style={{ color: tokens.text.secondary, fontSize: 14, marginTop: 12, lineHeight: 1.5 }}>
               No account? Create one — 3 character slots per account.
             </p>

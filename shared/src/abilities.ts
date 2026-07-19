@@ -50,6 +50,7 @@ export const CLASS_ABILITIES: Record<CharacterClass, AbilityDef> = {
 
 export const FROST_NOVA_RADIUS = 5.5;
 export const HEAL_PCT = 0.3;
+export const HEALER_HEAL_MULT = 1.15;
 
 export function abilityForClass(classId: string): AbilityDef {
   return CLASS_ABILITIES[classId as CharacterClass] ?? CLASS_ABILITIES.warrior;
