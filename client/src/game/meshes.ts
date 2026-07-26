@@ -76,6 +76,11 @@ export function buildCharacter(scene: Scene, id: string, classId: CharacterClass
     belt.position.y = 0.88;
     belt.parent = root;
     belt.material = armorMat;
+    const cape = MeshBuilder.CreateBox(`${id}_cloak`, { width: 0.03, height: 0.85, depth: 0.5 }, scene);
+    cape.position.set(0, 1.05, -0.22);
+    cape.parent = root;
+    cape.material = matFabric(scene, `${id}_cloakMat`, "#3a4050", 0.04);
+    cape.metadata = { cloth: true, clothPivotY: 1.42 };
   } else if (classId === "mage") {
     const hood = MeshBuilder.CreateCylinder(`${id}_hood`, { height: 0.35, diameterTop: 0.08, diameterBottom: 0.48 }, scene);
     hood.position.y = 1.78;
@@ -85,11 +90,13 @@ export function buildCharacter(scene: Scene, id: string, classId: CharacterClass
     robe.position.y = 0.72;
     robe.parent = root;
     robe.material = bodyMat;
+    robe.metadata = { cloth: true, clothPivotY: 0.95 };
   } else if (classId === "rogue") {
     const cloak = MeshBuilder.CreateBox(`${id}_cloak`, { width: 0.02, height: 0.95, depth: 0.55 }, scene);
     cloak.position.set(0, 1.02, -0.18);
     cloak.parent = root;
     cloak.material = matFabric(scene, `${id}_cloakMat`, "#3a4555", 0.05);
+    cloak.metadata = { cloth: true, clothPivotY: 1.48 };
   } else if (classId === "ranger") {
     const quiver = MeshBuilder.CreateCylinder(`${id}_quiver`, { height: 0.55, diameter: 0.14 }, scene);
     quiver.position.set(-0.22, 1.15, -0.22);
@@ -101,11 +108,17 @@ export function buildCharacter(scene: Scene, id: string, classId: CharacterClass
     cowl.scaling.y = 0.55;
     cowl.parent = root;
     cowl.material = bodyMat;
+    const cloak = MeshBuilder.CreateBox(`${id}_cloak`, { width: 0.02, height: 0.7, depth: 0.42 }, scene);
+    cloak.position.set(0, 1.1, -0.2);
+    cloak.parent = root;
+    cloak.material = matFabric(scene, `${id}_cloakMat`, "#4a5848", 0.04);
+    cloak.metadata = { cloth: true, clothPivotY: 1.4 };
   } else if (classId === "healer") {
     const tabard = MeshBuilder.CreateBox(`${id}_tabard`, { width: 0.38, height: 0.55, depth: 0.06 }, scene);
     tabard.position.set(0, 1.0, 0.2);
     tabard.parent = root;
     tabard.material = matFabric(scene, `${id}_tabardMat`, "#ffffff", 0.06);
+    tabard.metadata = { cloth: true, clothPivotY: 1.25 };
   }
 
   const wMat = matMetal(scene, `${id}_wpnMat`, "#c8d4e0", 0.2);
@@ -755,7 +768,7 @@ export function setMobAlpha(root: TransformNode, alpha: number) {
   });
 }
 
-export function flashMobHit(root: TransformNode) {
+export function flashMobHit(root: TransformNode, heavy = false) {
   const mats: StandardMaterial[] = [];
   const mobMat = root.metadata?.mobMat as StandardMaterial | undefined;
   if (mobMat) mats.push(mobMat);
@@ -768,16 +781,37 @@ export function flashMobHit(root: TransformNode) {
     emissive: mat.emissiveColor.clone(),
     diffuse: mat.diffuseColor.clone(),
   }));
+  const flash = heavy ? 1 : 0.85;
   for (const { mat } of snapshots) {
-    mat.emissiveColor = Color3.White().scale(0.85);
-    mat.diffuseColor = Color3.Lerp(mat.diffuseColor, Color3.White(), 0.35);
+    mat.emissiveColor = Color3.White().scale(flash);
+    mat.diffuseColor = Color3.Lerp(mat.diffuseColor, Color3.White(), heavy ? 0.55 : 0.35);
   }
+  // Impact squash/pop
+  const baseSx = root.scaling.x;
+  const baseSy = root.scaling.y;
+  const baseSz = root.scaling.z;
+  root.scaling.set(baseSx * 1.08, baseSy * 0.92, baseSz * 1.08);
   window.setTimeout(() => {
+    root.scaling.set(baseSx, baseSy, baseSz);
     for (const { mat, emissive, diffuse } of snapshots) {
       mat.emissiveColor = emissive;
       mat.diffuseColor = diffuse;
     }
-  }, 90);
+  }, heavy ? 110 : 90);
+}
+
+/** Soft dissolve toward the snow — call each frame after death starts. */
+export function updateDeathDissolve(root: TransformNode, born: number, now: number, lifeMs = 900) {
+  const u = Math.min(1, Math.max(0, (now - born) / lifeMs));
+  const alpha = 1 - u;
+  setMobAlpha(root, Math.max(0.02, alpha));
+  const sink = u * 0.55;
+  if (root.metadata?.deathBaseY === undefined) {
+    root.metadata = { ...(root.metadata || {}), deathBaseY: root.position.y };
+  }
+  root.position.y = (root.metadata.deathBaseY as number) - sink;
+  root.scaling.y = Math.max(0.15, (root.metadata?.baseScaleY as number ?? root.scaling.y) * (1 - u * 0.45));
+  return u >= 1;
 }
 
 export function pulseBossEmissive(root: TransformNode, t: number, hpRatio = 1) {
@@ -813,7 +847,67 @@ export function animateMobIdle(root: TransformNode, t: number, mobType: string) 
   }
 }
 
+const CLOTH_NAME = /cloak|robe|tabard|cape|skirt/i;
+
+/** Wind sway on fabric meshes — stronger while moving. */
+export function animateClothWind(root: TransformNode, moving: boolean, t: number) {
+  const amp = moving ? 0.14 : 0.055;
+  const speed = moving ? 0.009 : 0.0035;
+  const phase = root.name.length * 0.37;
+  root.getChildMeshes().forEach((mesh, i) => {
+    if (!CLOTH_NAME.test(mesh.name) && !mesh.metadata?.cloth) return;
+    const sway = Math.sin(t * speed + phase + i) * amp;
+    const flutter = Math.sin(t * speed * 1.7 + phase) * amp * 0.45;
+    mesh.rotation.x = sway * 0.35;
+    mesh.rotation.z = flutter;
+    // Slight trailing billow on cloaks
+    if (/cloak|cape/i.test(mesh.name)) {
+      mesh.rotation.x = sway;
+      if (mesh.metadata?.baseZ === undefined) {
+        mesh.metadata = { ...(mesh.metadata || {}), baseZ: mesh.position.z };
+      }
+      mesh.position.z = (mesh.metadata.baseZ as number) - Math.abs(sway) * 0.08;
+    }
+  });
+}
+
+const WEAPON_NAME = /weapon|staff|bow|blade|guard|cross|orb/i;
+
+/** Cool metal/ice sheen pulse on equipped weapon meshes. Stronger frost when idle. */
+export function animateWeaponSheen(root: TransformNode, t: number, idle = false) {
+  const pulse = idle
+    ? 0.45 + 0.35 * (0.5 + 0.5 * Math.sin(t * 0.003))
+    : 0.35 + 0.25 * (0.5 + 0.5 * Math.sin(t * 0.004));
+  const glint = idle
+    ? 0.14 * Math.max(0, Math.sin(t * 0.008))
+    : 0.08 * Math.max(0, Math.sin(t * 0.012));
+  const frost = idle ? 0.06 + 0.05 * Math.max(0, Math.sin(t * 0.005 + 1.2)) : 0;
+  root.getChildMeshes().forEach((m) => {
+    if (!WEAPON_NAME.test(m.name)) return;
+    const mat = m.material as StandardMaterial;
+    if (!mat) return;
+    if (mat.metadata?.baseEmissive === undefined) {
+      mat.metadata = {
+        ...(mat.metadata || {}),
+        baseEmissive: mat.emissiveColor?.clone() ?? Color3.Black(),
+      };
+    }
+    const base = mat.metadata.baseEmissive as Color3;
+    mat.emissiveColor = base.scale(pulse).add(new Color3(
+      glint * 0.7,
+      glint * 1.05 + frost,
+      glint * 1.35 + frost * 1.4,
+    ));
+    if (idle) {
+      mat.specularColor = Color3.FromHexString("#c8e8ff").scale(0.55 + frost);
+      mat.specularPower = 180 + frost * 400;
+    }
+  });
+}
+
 export function animateCharacterMove(root: TransformNode, moving: boolean, t: number) {
+  animateClothWind(root, moving, t);
+  animateWeaponSheen(root, t, !moving);
   if (!moving) {
     root.position.y = Math.sin(t * 0.002) * 0.015;
     return;

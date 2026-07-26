@@ -3,6 +3,7 @@ import {
 } from "@babylonjs/core";
 import { inFrozenLake } from "@realmfall/shared";
 import { groundHeightAt } from "./environment.js";
+import { onFrostCrust } from "./puddleFreeze.js";
 
 interface FootprintEntry {
   mesh: Mesh;
@@ -54,19 +55,21 @@ export class FootprintTrail {
     this.tracks.set(id, { x, z, foot });
 
     const onIce = inFrozenLake(px, pz);
+    const onFrost = !onIce && onFrostCrust(px, pz);
     const mat = new StandardMaterial(`footMat_${id}_${now}`, scene);
-    mat.diffuseColor = Color3.FromHexString(onIce ? "#c8e4f4" : "#c8d4e0");
-    mat.emissiveColor = Color3.FromHexString(onIce ? "#a8d8f0" : colorHex).scale(onIce ? 0.18 : 0.08);
-    mat.specularColor = Color3.FromHexString("#ffffff").scale(onIce ? 0.45 : 0.15);
-    mat.alpha = onIce ? 0.65 : 0.55;
+    mat.diffuseColor = Color3.FromHexString(onIce || onFrost ? "#c8e4f4" : "#c8d4e0");
+    mat.emissiveColor = Color3.FromHexString(onIce || onFrost ? "#a8d8f0" : colorHex)
+      .scale(onIce ? 0.18 : onFrost ? 0.14 : 0.08);
+    mat.specularColor = Color3.FromHexString("#ffffff").scale(onIce ? 0.45 : onFrost ? 0.35 : 0.15);
+    mat.alpha = onIce ? 0.65 : onFrost ? 0.6 : 0.55;
 
     const print = MeshBuilder.CreateDisc(`foot_${id}_${now}`, {
-      radius: onIce ? 0.13 : 0.11,
+      radius: onIce ? 0.13 : onFrost ? 0.12 : 0.11,
       tessellation: 12,
     }, scene);
     print.rotation.x = Math.PI / 2;
     print.rotation.y = rotY + (foot === 0 ? -0.15 : 0.15);
-    print.position = new Vector3(px, groundHeightAt(px, pz) + (onIce ? 0.09 : 0.03), pz);
+    print.position = new Vector3(px, groundHeightAt(px, pz) + (onIce ? 0.09 : onFrost ? 0.06 : 0.03), pz);
     print.scaling.set(0.55, 1, 0.85);
     print.material = mat;
     print.receiveShadows = false;
@@ -75,7 +78,7 @@ export class FootprintTrail {
       mesh: print,
       mat,
       born: now,
-      life: onIce ? LIFE_ICE_MS : LIFE_SNOW_MS,
+      life: onIce ? LIFE_ICE_MS : onFrost ? 10_000 : LIFE_SNOW_MS,
     });
     if (this.prints.length > MAX_PRINTS) {
       const old = this.prints.shift();

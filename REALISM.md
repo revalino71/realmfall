@@ -1245,6 +1245,406 @@
 - [x] 999025: REALISM.md + slim client rebuild
 - [x] Build verified
 
+### Stages 999026–999030 (Body & fire detail)
+- [x] 999026: Shoulder snow settle particles in cold zones
+- [x] 999027: Ice crack SFX on Frozen Lake footsteps
+- [x] 999028: Ember spark drift from brazier / campfire / torches
+- [x] 999029: Wire playFootstep zone routing
+- [x] 999030: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999031–999035 (Motion & fire audio)
+- [x] 999031: Cloak/robe/tabard cloth wind sway (all classes)
+- [x] 999032: Boot snow/ice kick-up VFX while running
+- [x] 999033: Campfire/brazier crackle ambience by proximity
+- [x] 999034: Warrior/ranger cape meshes for wind read
+- [x] 999035: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999036–999040 (Combat presence)
+- [x] 999036: Weapon sheen pulse on blades/staffs/orbs
+- [x] 999037: Frost breath puffs on nearby cold mobs
+- [x] 999038: Snow/ice dust burst on dodge + run-stop landing
+- [x] 999039: Wire landing dust + mob breath in GameView
+- [x] 999040: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999041–999045 (Impact juice)
+- [x] 999041: Hit freeze-frame + white flash on local hits
+- [x] 999042: Crit camera zoom punch + stronger shake
+- [x] 999043: Mob death dissolve (fade + sink + squash)
+- [x] 999044: Heavier flashMobHit scale pop on crits
+- [x] 999045: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999046–999050 (HUD combat juice)
+- [x] 999046: Damage number pop/float animations (crit heavier)
+- [x] 999047: Ability screen flash tinted by class color
+- [x] 999048: Boss enrage vignette at ≤25% HP + ENRAGES punch
+- [x] 999049: Heal float kind styling
+- [x] 999050: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999051–999055 (Reward spectacle)
+- [x] 999051: Combo/streak banner slide-pop motion
+- [x] 999052: Loot rarity beam (taller pillar + spinning ring)
+- [x] 999053: Quest turn-in confetti burst
+- [x] 999054: Loot toast glow entrance
+- [x] 999055: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999056–999060 (World navigation feel)
+- [x] 999056: Minimap pulse markers for elites/boss/notable mobs
+- [x] 999057: Zone-enter cinematic title card
+- [x] 999058: Ambient wildlife (bird flocks + snow hares)
+- [x] 999059: Zone subtitle copy + SFX on enter
+- [x] 999060: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999061–999065 (Path & fire atmosphere)
+- [x] 999061: Campfire/torch moths (orbiting ash-flies)
+- [x] 999062: Frost wind streaks + ground frost skim
+- [x] 999063: Distant sled tracks on travel paths
+- [x] 999064: Outskirts/Frostmere wind presence boost
+- [x] 999065: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999066–999070 (Ice & hearth presence)
+- [x] 999066: Icicle clusters + melt drip particles
+- [x] 999067: Frozen banner stiff sway (hub + war banner)
+- [x] 999068: Distant camp smoke columns
+- [x] 999069: Icicle shimmer + smoke distance falloff
+- [x] 999070: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999071–999075 (Drift, flame & roost)
+- [x] 999071: Snowdrift berms along paths / glacier approach
+- [x] 999072: Torch + lantern + brazier light flicker sync
+- [x] 999073: Raven perch silhouettes with occasional glide
+- [x] 999074: Sorted light/flame pairing + distance cull
+- [x] 999075: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999076–999080 (Breath, rime & sky mirror)
+- [x] 999076: Quest-giver frost breath exhales
+- [x] 999077: Door/ruin frost rime frames
+- [x] 999078: Aurora color bleed on frozen lake ice
+- [x] 999079: Rime shimmer pulse
+- [x] 999080: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999081–999085 (Glow, frost steel & night calls)
+- [x] 999081: Ruin/hub window warm glow + point lights
+- [x] 999082: Idle weapon frost sheen (stronger when standing still)
+- [x] 999083: Distant owl hoot in quiet frost woods
+- [x] 999084: Window flicker cull by distance
+- [x] 999085: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999086–999090 (Needles, ice groan & capped signs)
+- [x] 999086: Falling pine needles near forest clusters
+- [x] 999087: Ice sheet creak SFX on frozen lake
+- [x] 999088: Signpost snow caps + drip tips
+- [x] 999089: Needle rate scales with gust/blizzard
+- [x] 999090: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999091–999095 (Sparks, frost HUD & mount wake)
+- [x] 999091: Chimney/ruin hearth sparks
+- [x] 999092: Frosted nameplate chrome (deeper in cold zones)
+- [x] 999093: Mount trail dust plume while riding
+- [x] 999094: Spark distance cull + pop gusts
+- [x] 999095: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999096–999100 (Lace, steam & pack wake)
+- [x] 999096: Fence frost lace on outskirts rails
+- [x] 999097: Creek steam vents + melt beds
+- [x] 999098: Pack-animal hoof tracks on paths
+- [x] 999099: Steam distance cull + lace shimmer
+- [x] 999100: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999101–999105 (Ropes, roofs & horns)
+- [x] 999101: Hanging rope sway (hub / arch / ruins)
+- [x] 999102: Rooftop snow blankets + drip tips
+- [x] 999103: Distant watchtower/caravan horn SFX
+- [x] 999104: Rope gust amplifies in blizzard
+- [x] 999105: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999106–999110 (Puddles, game & doors)
+- [x] 999106: Freeze-skinned melt puddles
+- [x] 999107: Hanging meat / game sway
+- [x] 999108: Tavern/ruin door creak on approach
+- [x] 999109: Puddle shimmer + meat gust amplify
+- [x] 999110: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999111–999115 (Smoke, slides & pack song)
+- [x] 999111: Candle/lantern smoke wisps
+- [x] 999112: Occasional rooftop snow slides
+- [x] 999113: Wolf pack howl chorus (staggered voices)
+- [x] 999114: Slide bursts intensify in blizzard
+- [x] 999115: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999116–999120 (Frost text, grit & ember pops)
+- [x] 999116: Frosted world sign shimmer + signpost HUD frost
+- [x] 999117: Camera snow grit overlay (zone/blizzard)
+- [x] 999118: Hearth ember pop SFX near campfires
+- [x] 999119: Sign frost breath polish on HUD
+- [x] 999120: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999121–999125 (Ticks, moths & runners)
+- [x] 999121: Fence ice tick flash + SFX
+- [x] 999122: Lantern moths near warm windows
+- [x] 999123: Sled runner squeak while walking tracks
+- [x] 999124: Proximity polish (moving-gated squeak)
+- [x] 999125: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999126–999130 (Snaps, dust & murmur)
+- [x] 999126: Icicle snap burst + SFX under eaves
+- [x] 999127: Snow dust shedding from hub banners
+- [x] 999128: Tavern chatter murmur near campfire/lean-to
+- [x] 999129: Blizzard amplifies banner dust
+- [x] 999130: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999131–999135 (Crust, rattle & anvil)
+- [x] 999131: Frost crack underfoot (SFX + radial VFX)
+- [x] 999132: Watchtower lantern glass rattle
+- [x] 999133: Distant frost-oil forge clang
+- [x] 999134: Frost-crust footprints polish
+- [x] 999135: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999136–999140 (Cornice, bell & aurora)
+- [x] 999136: Snow cornice lips + melt drips / plops
+- [x] 999137: Hub watchtower bronze bell toll
+- [x] 999138: Aurora hum swell under open sky
+- [x] 999139: Bell swing visual polish
+- [x] 999140: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999141–999145 (Settle, spit & shore)
+- [x] 999141: Snowpack settle thud + berm squash
+- [x] 999142: Torch resin spit sparks + SFX
+- [x] 999143: Lake shore foam + lap wash
+- [x] 999144: Shore proximity polish
+- [x] 999145: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999146–999150 (Cones, cart & whisper)
+- [x] 999146: Falling pinecones + land thud
+- [x] 999147: Frostmere wagon wheel creak
+- [x] 999148: Rift whisper bed + hiss syllables
+- [x] 999149: Cart rock visual polish
+- [x] 999150: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999151–999155 (Snap, glare & cavern)
+- [x] 999151: Flag / guy-line rope snap (visual + SFX)
+- [x] 999152: Snow glare blink (exposure/bloom/vignette)
+- [x] 999153: Cavern drip echo in deep rift
+- [x] 999154: Glare/blink timing polish
+- [x] 999155: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999156–999160 (Sink, frostbite & avalanche)
+- [x] 999156: Snowshoe sink (camera + boots + deep crunch)
+- [x] 999157: Frostbite HUD tint vignette + badge
+- [x] 999158: Distant avalanche rumble on glacier
+- [x] 999159: Frostbite glacier build + slow thaw
+- [x] 999160: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999161–999165 (Breath, dogs & shutters)
+- [x] 999161: Ice fog breath HUD overlay
+- [x] 999162: Sled dogs + bark SFX along routes
+- [x] 999163: Watchtower shutter bang (visual + SFX)
+- [x] 999164: Breath pulse CSS polish
+- [x] 999165: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999166–999170 (Drift hiss, ember glow & glacier sting)
+- [x] 999166: Snowdrift hiss (particles + bandpass bed)
+- [x] 999167: Campfire ember glow HUD
+- [x] 999168: Glacier wind sting (SFX + HUD flash)
+- [x] 999169: Ember/sting CSS polish
+- [x] 999170: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999171–999175 (Ice groan, forge heat & pack echo)
+- [x] 999171: Ice sheet groan HUD flash
+- [x] 999172: Forge heat shimmer (particles + HUD)
+- [x] 999173: Pack howl canyon echo + HUD wash
+- [x] 999174: CSS polish for groan/forge/howl
+- [x] 999175: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999176–999180 (Vortex pull, aurora folds & mug clink)
+- [x] 999176: Rift vortex pull HUD + camera swirl + whoosh
+- [x] 999177: Aurora curtain fold sway (pitch/roll/color)
+- [x] 999178: Tavern mug clink near hub chatter
+- [x] 999179: Vortex CSS polish
+- [x] 999180: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999181–999185 (Melt eaves, rift spores & lamp sway)
+- [x] 999181: Snowmelt drip eaves + plop SFX
+- [x] 999182: Rift spore motes (bioluminescent drift)
+- [x] 999183: Watchtower lamp sway (gust/catch)
+- [x] 999184: Melt/spore/lamp polish
+- [x] 999185: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999186–999190 (Flag snap, crevasse breath & frost bloom)
+- [x] 999186: Hub flag snap gust (cloth whip + SFX)
+- [x] 999187: Glacier crevasse breath vapor + sigh
+- [x] 999188: Lake frost bloom crystals + crackle
+- [x] 999189: Snap/crevasse/bloom polish
+- [x] 999190: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999191–999195 (Bellows, crystal hum & owl wingbeat)
+- [x] 999191: Hub forge bellows (mesh pump + whoosh)
+- [x] 999192: Rift crystal hum bed + motes
+- [x] 999193: Snow owl wingbeat (visual + SFX)
+- [x] 999194: Bellows/hum/owl polish
+- [x] 999195: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999196–999200 (Cart groan, rift pulse & pine dump)
+- [x] 999196: Hub cart wheel groan (mesh + axle SFX)
+- [x] 999197: Deep rift pulse ring + thump
+- [x] 999198: Pine canopy snow dump + thud
+- [x] 999199: Cart/pulse/dump polish
+- [x] 999200: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999201–999205 (Whiteout readability fix)
+- [x] 999201: Darken fog colors (navy haze, not white sheet)
+- [x] 999202: Cap snow/blizzard/streak particle rates
+- [x] 999203: Lower realism exposure/bloom/glare
+- [x] 999204: Sync weather baseFog with visual preset
+- [x] 999205: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999206–999210 (Well, glitter & gate)
+- [x] 999206: Hub well bucket creak (mesh + crank SFX)
+- [x] 999207: Aurora snow glitter (particles + HUD + chime)
+- [x] 999208: Frostmere gate hinge (mesh + groan SFX)
+- [x] 999209: Well/glitter/gate polish
+- [x] 999210: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999211–999215 (Kettle, ice shelf & chickens)
+- [x] 999211: Tavern kettle steam (mesh + hiss SFX + HUD)
+- [x] 999212: Glacier ice shelf crack (mesh + dust + SFX)
+- [x] 999213: Hub chicken scratch (flock + peck SFX)
+- [x] 999214: Kettle/shelf/chicken polish
+- [x] 999215: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999216–999220 (Broom, fish hole & horn)
+- [x] 999216: Hub broom sweep (mesh + bristle SFX)
+- [x] 999217: Lake ice fish hole (bobber + mist + nibble SFX)
+- [x] 999218: Watchtower horn echo (brass mesh + canyon echo + HUD)
+- [x] 999219: Broom/hole/horn polish
+- [x] 999220: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999221–999225 (Basin, woodpecker & ice chime)
+- [x] 999221: Hub washbasin drip (mesh + drip SFX)
+- [x] 999222: Pine woodpecker (mesh + tap burst SFX)
+- [x] 999223: Rift ice chime (shards + tinkle + HUD)
+- [x] 999224: Basin/woodpecker/chime polish
+- [x] 999225: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999226–999230 (Laundry, ice axe & sled bell)
+- [x] 999226: Hub laundry line flap (cloth + flap SFX)
+- [x] 999227: Glacier ice axe ring (stuck axe + ping SFX)
+- [x] 999228: Outskirts sled bell (harness bells + jingle)
+- [x] 999229: Laundry/axe/bell polish
+- [x] 999230: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999231–999235 (Spice, seal & glyph)
+- [x] 999231: Hub spice rack rattle (jars + clink SFX)
+- [x] 999232: Frozen lake seal call (seals + bark SFX)
+- [x] 999233: Rift glyph pulse (runes + thrum + HUD)
+- [x] 999234: Spice/seal/glyph polish
+- [x] 999235: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999236–999240 (Chop, bridge & raven)
+- [x] 999236: Hub chopping block thud (cleaver + thud SFX)
+- [x] 999237: Glacier snow bridge creak (deck + groan SFX)
+- [x] 999238: Frostmere raven caw (ravens + caw SFX)
+- [x] 999239: Chop/bridge/raven polish
+- [x] 999240: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999241–999245 (Grind, skate & void)
+- [x] 999241: Hub grindstone spin (wheel + grit SFX)
+- [x] 999242: Lake ice skate scrape (grooves + scrape SFX)
+- [x] 999243: Rift void whisper (stones + syllable + HUD)
+- [x] 999244: Grind/skate/void polish
+- [x] 999245: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999246–999250 (Anvil, wind chime & wolf)
+- [x] 999246: Hub anvil ring (anvil + hammer + ring SFX)
+- [x] 999247: Glacier wind chime (ice tubes + clink SFX)
+- [x] 999248: Outskirts wolf howl (ridge wolves + howl SFX)
+- [x] 999249: Anvil/chime/wolf polish
+- [x] 999250: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999251–999255 (Barrel, snowman & crystal)
+- [x] 999251: Hub barrel roll (stack + rumble SFX)
+- [x] 999252: Lake snowman tip (snowman + thump SFX)
+- [x] 999253: Rift crystal crack (crystals + crack SFX + HUD)
+- [x] 999254: Barrel/snowman/crystal polish
+- [x] 999255: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999256–999260 (Knocker, flag & camp spit)
+- [x] 999256: Hub door knocker (brass knocker + knock SFX)
+- [x] 999257: Glacier flag snap (ridge banner + whip SFX)
+- [x] 999258: Outskirts campfire spit (scout fire + spit SFX)
+- [x] 999259: Knocker/flag/camp polish
+- [x] 999260: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999261–999265 (Lantern, ice saw & moths)
+- [x] 999261: Hub hanging lantern sway (chain + creak/tinkle SFX)
+- [x] 999262: Lake ice saw scrape (saw + scrape SFX)
+- [x] 999263: Rift moth swarm (void moths + flutter + HUD)
+- [x] 999264: Lantern/saw/moth polish
+- [x] 999265: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999266–999270 (Trough, pickaxe & crow)
+- [x] 999266: Hub water trough lap (trough + slosh SFX)
+- [x] 999267: Glacier pickaxe chip (pick + chip SFX)
+- [x] 999268: Outskirts crow flap (crows + wing SFX)
+- [x] 999269: Trough/pick/crow polish
+- [x] 999270: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999271–999275 (Boots, reeds & ash)
+- [x] 999271: Hub boot rack thud (boots + thud SFX)
+- [x] 999272: Lake reed rustle (reeds + whisper SFX)
+- [x] 999273: Rift ash fall (ash particles + hiss + HUD)
+- [x] 999274: Boots/reed/ash polish
+- [x] 999275: REALISM.md + slim client rebuild
+- [x] Build verified
+
 ## Next (high impact)
 - [x] Auto-provision `class_<class>.glb` from KayKit on `npm run download:models` (replace with Mixamo for best look)
 - [x] Download fallbacks: soldier, fox, robot, knight, character GLBs
@@ -1258,10 +1658,60 @@
 - [x] First-impression visuals 999011–999015 (HUD declutter, icy color, hub warmth)
 - [x] Living atmosphere 999016–999020 (aurora sway, heat haze, lake ripples)
 - [x] Wild presence 999021–999025 (lantern sway, ice melt prints, distant howl)
+- [x] Body & fire detail 999026–999030 (shoulder snow, ice crack SFX, ember drift)
+- [x] Motion & fire audio 999031–999035 (cloth wind, snow kick-up, fire crackle)
+- [x] Combat presence 999036–999040 (weapon sheen, mob frost breath, landing dust)
+- [x] Impact juice 999041–999045 (hit-stop, crit punch, death dissolve)
+- [x] HUD combat juice 999046–999050 (float pop, ability flash, enrage vignette)
+- [x] Reward spectacle 999051–999055 (streak banner, loot beams, quest confetti)
+- [x] World navigation feel 999056–999060 (minimap pulses, zone title, wildlife)
+- [x] Path & fire atmosphere 999061–999065 (moths, frost wind, sled tracks)
+- [x] Ice & hearth presence 999066–999070 (icicles, frozen banners, camp smoke)
+- [x] Drift, flame & roost 999071–999075 (snowdrifts, flicker sync, ravens)
+- [x] Breath, rime & sky mirror 999076–999080 (NPC breath, door rime, aurora ice)
+- [x] Glow, frost steel & night calls 999081–999085 (windows, idle weapon frost, owl)
+- [x] Needles, ice groan & capped signs 999086–999090 (pine needles, lake creak, snow caps)
+- [x] Sparks, frost HUD & mount wake 999091–999095 (chimney sparks, nameplate frost, mount dust)
+- [x] Lace, steam & pack wake 999096–999100 (fence frost, creek steam, pack tracks)
+- [x] Ropes, roofs & horns 999101–999105 (rope sway, rooftop snow, distant horn)
+- [x] Puddles, game & doors 999106–999110 (freeze puddles, hanging meat, door creak)
+- [x] Smoke, slides & pack song 999111–999115 (candle smoke, roof slides, wolf chorus)
+- [x] Frost text, grit & ember pops 999116–999120 (sign frost, snow grit, ember SFX)
+- [x] Ticks, moths & runners 999121–999125 (fence ticks, window moths, sled squeak)
+- [x] Snaps, dust & murmur 999126–999130 (icicle snap, banner dust, tavern chatter)
+- [x] Crust, rattle & anvil 999131–999135 (frost crust, lantern rattle, forge clang)
+- [x] Cornice, bell & aurora 999136–999140 (cornice drip, hub bell, aurora hum)
+- [x] Settle, spit & shore 999141–999145 (snowpack thud, resin spit, shore lap)
+- [x] Cones, cart & whisper 999146–999150 (pinecones, wagon creak, rift whisper)
+- [x] Snap, glare & cavern 999151–999155 (rope snap, snow glare, cavern drip)
+- [x] Sink, frostbite & avalanche 999156–999160 (snowshoe sink, frostbite tint, avalanche)
+- [x] Breath, dogs & shutters 999161–999165 (ice fog HUD, sled dogs, shutter bang)
+- [x] Drift hiss, ember & sting 999166–999170 (snowdrift hiss, campfire glow, glacier sting)
+- [x] Ice groan, forge & pack echo 999171–999175 (ice groan HUD, forge heat, howl echo)
+- [x] Vortex, aurora & mugs 999176–999180 (vortex pull, aurora folds, mug clink)
+- [x] Melt, spores & lamps 999181–999185 (snowmelt eaves, rift spores, lamp sway)
+- [x] Flag, crevasse & bloom 999186–999190 (flag snap, crevasse breath, frost bloom)
+- [x] Bellows, crystal & owl 999191–999195 (forge bellows, crystal hum, owl wingbeat)
+- [x] Cart, pulse & pine dump 999196–999200 (hub cart groan, rift pulse, pine dump)
+- [x] Whiteout readability 999201–999205 (fog/particles/exposure — stop white sheet)
+- [x] Well, glitter & gate 999206–999210 (hub well, aurora glitter, frostmere gate)
+- [x] Kettle, shelf & chickens 999211–999215 (tavern kettle, ice shelf, hub chickens)
+- [x] Broom, fish hole & horn 999216–999220 (hub broom, lake hole, watchtower horn)
+- [x] Basin, woodpecker & chime 999221–999225 (washbasin, woodpecker, rift ice chime)
+- [x] Laundry, ice axe & sled bell 999226–999230 (laundry line, ice axe, sled bells)
+- [x] Spice, seal & glyph 999231–999235 (spice rack, lake seals, rift glyphs)
+- [x] Chop, bridge & raven 999236–999240 (chopping block, snow bridge, frostmere ravens)
+- [x] Grind, skate & void 999241–999245 (grindstone, ice skate scrape, void whisper)
+- [x] Anvil, wind chime & wolf 999246–999250 (anvil ring, glacier chime, ridge wolves)
+- [x] Barrel, snowman & crystal 999251–999255 (barrel roll, lake snowman, crystal crack)
+- [x] Knocker, flag & camp spit 999256–999260 (door knocker, glacier flag, campfire spit)
+- [x] Lantern, ice saw & moths 999261–999265 (hanging lantern, ice saw, rift moths)
+- [x] Trough, pickaxe & crow 999266–999270 (water trough, pickaxe chip, crow flap)
+- [x] Boots, reeds & ash 999271–999275 (boot rack, reed rustle, ash fall)
 - [ ] Optional: real Mixamo exports → overwrite `class_<class>.glb` (see `client/public/models/README.md`)
 - [ ] Optional: Quaternius Universal Base → `DOWNLOAD_QUATERNIUS=1 npm run download:models`
 - [ ] Optional: Safari playability polish (Chrome works)
-- [ ] Optional: next feel batch (snow settling on shoulders, ice crack SFX on lake steps, ember sparks drift)
+- [ ] Optional: next feel batch (hub sharpening stone, glacier ice ladder, outskirts sled track)
 
 ## Model swap cheat sheet
 See **`client/public/models/README.md`**. Tune scales in `client/src/game/models.ts` → `URL_TUNING`.

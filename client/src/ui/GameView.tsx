@@ -4,11 +4,24 @@ import { GameEngine } from "../game/GameEngine";
 import { GameNetwork, type PlayerState, type MobState } from "../game/network/ColyseusClient";
 const ShopPanel = lazy(() => import("./ShopPanel").then((m) => ({ default: m.ShopPanel })));
 const AchievementsPanel = lazy(() => import("./AchievementsPanel").then((m) => ({ default: m.AchievementsPanel })));
-import { theme, MOB_TYPES, xpProgress, SHOP_BY_ID, ACHIEVEMENTS, streakMultiplier, KILL_STREAK_TIERS, MAX_LEVEL, attackRangeForClass, attackCooldownForClass, abilityForClass, abilityCooldownForClass, ATTACK_RANGE, OUTSKIRTS_MIN_Z, inFrostmereZone, inRiftZone, inRiftHazardZone, inDeepRiftZone, inDeepRiftStormZone, inGlacierPass, inFrozenLake, inFrozenLakeHazardZone, inGlacierHazardZone, inRiftVortexZone, inFrostmereBlizzardAlley, inGlacierBlizzardRidge, inFrozenLakeAuroraZone, inFrozenLakeWhirlpoolZone, inOutskirtsNightfallChill, inDeepRiftNightfallWhisper, inFrostmereWhiteoutFrost, inOutskirtsAuroraBloom, sellValueForRarity, PLAYER_RESPAWN_MS, nearWorldSign, nextQuestWaypoint, waypointBearing, waypointDistance, ALLY_REGEN_RANGE, OUT_OF_COMBAT_REGEN_MS, ICE_SHARD_SPAWNS, nearIceShard, nearTreasureChest, nearFrostOilForge, nearRuneAltar, nearWarBanner, nearSoulEmber, nearGlacierCrystal, nearFrozenShrine, nearWatchtowerSanctum, nearRiftBeacon, nearAuroraCairn, nearGlacierAnvil, nearRiftObelisk, nearShatterMonolith, nearVeilFont, nearTyrantBrazier, nearPermafrostSigil, nearRimeCrown, nearAuroraPrism, inCampfireZone, bountyLabel, PARTY_RANGE, RUNE_BUFF_DURATION_MS, COMBO_LEGEND_HITS, COMBO_ASCENDANT_HITS, COMBO_GODLIKE_HITS, COMBO_TRANSCENDENT_HITS, COMBO_CELESTIAL_HITS, COMBO_DIVINE_HITS, COMBO_ETERNAL_HITS, COMBO_IMMORTAL_HITS, COMBO_ZENITH_HITS, COMBO_SUPREME_HITS, COMBO_PARAGON_HITS, COMBO_EXALTED_HITS, COMBO_RADIANT_HITS, TYRANT_ROAR_MS, ARCHON_SHACKLE_MS, nearWatchtower, type CharacterClass, type MobType, type Rarity, type Inventory, MAX_INVENTORY_SLOTS } from "@realmfall/shared";
-import { classAppearance, playSfx, resumeAudio, startAmbient, stopAmbient, updateZoneAmbience } from "../game/audio";
-import { buildCharacter, buildMobMesh, applyCharacterLook, setMobAlpha, pulseBossEmissive, pulseEliteEmissive, flashMobHit, setMountVisual, applyEmotePose, animateMobIdle, animateCharacterMove } from "../game/meshes";
+import { theme, MOB_TYPES, xpProgress, SHOP_BY_ID, ACHIEVEMENTS, streakMultiplier, KILL_STREAK_TIERS, MAX_LEVEL, attackRangeForClass, attackCooldownForClass, abilityForClass, abilityCooldownForClass, ATTACK_RANGE, OUTSKIRTS_MIN_Z, inFrostmereZone, inRiftZone, inRiftHazardZone, inDeepRiftZone, inDeepRiftStormZone, inGlacierPass, inFrozenLake, inFrozenLakeHazardZone, inGlacierHazardZone, inRiftVortexZone, inFrostmereBlizzardAlley, inGlacierBlizzardRidge, inFrozenLakeAuroraZone, inFrozenLakeWhirlpoolZone, inOutskirtsNightfallChill, inDeepRiftNightfallWhisper, inFrostmereWhiteoutFrost, inOutskirtsAuroraBloom, sellValueForRarity, PLAYER_RESPAWN_MS, nearWorldSign, nextQuestWaypoint, waypointBearing, waypointDistance, ALLY_REGEN_RANGE, OUT_OF_COMBAT_REGEN_MS, ICE_SHARD_SPAWNS, nearIceShard, nearTreasureChest, nearFrostOilForge, nearRuneAltar, nearWarBanner, nearSoulEmber, nearGlacierCrystal, nearFrozenShrine, nearWatchtowerSanctum, nearRiftBeacon, nearAuroraCairn, nearGlacierAnvil, nearRiftObelisk, nearShatterMonolith, nearVeilFont, nearTyrantBrazier, nearPermafrostSigil, nearRimeCrown, nearAuroraPrism, inCampfireZone, HUB_CAMPFIRE, FROST_OIL_FORGE, bountyLabel, PARTY_RANGE, RUNE_BUFF_DURATION_MS, COMBO_LEGEND_HITS, COMBO_ASCENDANT_HITS, COMBO_GODLIKE_HITS, COMBO_TRANSCENDENT_HITS, COMBO_CELESTIAL_HITS, COMBO_DIVINE_HITS, COMBO_ETERNAL_HITS, COMBO_IMMORTAL_HITS, COMBO_ZENITH_HITS, COMBO_SUPREME_HITS, COMBO_PARAGON_HITS, COMBO_EXALTED_HITS, COMBO_RADIANT_HITS, TYRANT_ROAR_MS, ARCHON_SHACKLE_MS, nearWatchtower, type CharacterClass, type MobType, type Rarity, type Inventory, MAX_INVENTORY_SLOTS } from "@realmfall/shared";
+import { classAppearance, playSfx, playFootstep, resumeAudio, startAmbient, stopAmbient, updateZoneAmbience, glacierStingIntensity, iceGroanIntensity, packHowlEchoIntensity, hornEchoIntensity, iceChimeIntensity, glyphPulseIntensity, voidWhisperIntensity, crystalCrackIntensity, mothFlutterIntensity, ashHissIntensity } from "../game/audio";
+import { buildCharacter, buildMobMesh, applyCharacterLook, setMobAlpha, pulseBossEmissive, pulseEliteEmissive, flashMobHit, updateDeathDissolve, setMountVisual, applyEmotePose, animateMobIdle, animateCharacterMove } from "../game/meshes";
 import { hideShard, hideTreasureChest } from "../game/worldPickups";
-import { spawnHitSparks, spawnSlashArc, spawnFootstep, spawnHealBurst, spawnLootBeam, spawnDeathBurst, spawnXpMotes, spawnAbilityVfx, spawnQuestTurnIn, spawnLevelUpBurst, spawnRespawnBurst } from "../game/vfx";
+import { spawnHitSparks, spawnSlashArc, spawnFootstep, spawnFrostCrack, spawnSnowKickup, spawnLandingDust, spawnMountTrailDust, spawnMobFrostBreath, spawnHealBurst, spawnLootBeam, spawnDeathBurst, spawnXpMotes, spawnAbilityVfx, spawnQuestTurnIn, spawnLevelUpBurst, spawnRespawnBurst } from "../game/vfx";
+import { onFrostCrust } from "../game/puddleFreeze";
+import { coldIntensity } from "../game/breathFog";
+import { auroraGlitterStrength } from "../game/auroraSnowGlitter";
+import { tavernKettleProximity } from "../game/tavernKettle";
+import { iceShelfProximity } from "../game/glacierIceShelf";
+import { lakeFishHoleProximity } from "../game/lakeFishHole";
+import { riftIceChimeStrength } from "../game/riftIceChime";
+import { riftGlyphStrength } from "../game/riftGlyphPulse";
+import { riftVoidWhisperStrength } from "../game/riftVoidWhisper";
+import { glacierWindChimeStrength } from "../game/glacierWindChime";
+import { riftCrystalCrackStrength } from "../game/riftCrystalCrack";
+import { riftMothSwarmStrength } from "../game/riftMothSwarm";
+import { riftAshFallStrength } from "../game/riftAshFall";
 import { FootprintTrail } from "../game/footprints";
 import { groundHeightAt } from "../game/environment";
 import { preloadModels, upgradeMobWithGlb, upgradeCharacterWithGlb } from "../game/models";
@@ -106,6 +119,7 @@ interface CombatFloat {
   until: number;
   color?: string;
   fontSize?: number;
+  kind?: "damage" | "crit" | "ability" | "heal" | "info";
 }
 
 interface QuestHudItem {
@@ -143,6 +157,16 @@ const ZONE_LABELS: Record<ZoneId, string> = {
   watchtower: "Vale Watchtower",
 };
 
+const ZONE_SUBTITLES: Record<ZoneId, string> = {
+  hub: "Warmth against the frost",
+  outskirts: "Ruins of Frostmere lie ahead",
+  frostmere: "The village sleeps under ice",
+  rift: "Frozen power hums in the crack",
+  glacier: "The west ridge howls with wind",
+  lake: "Thin ice groans under the snow",
+  watchtower: "Overlooks the northern path",
+};
+
 export function GameView({ token, characterId, name, characterClass, onDisconnect }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const engineRef = useRef<GameEngine | null>(null);
@@ -173,6 +197,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
   const [visualPreset, setVisualPreset] = useState<VisualPresetId>(() => loadVisualPreset());
   const [battlePassHud, setBattlePassHud] = useState<{ tier: number; pct: number } | null>(null);
   const [announce, setAnnounce] = useState("");
+  const [zoneTitle, setZoneTitle] = useState<{ name: string; sub: string; key: number } | null>(null);
   const [showShop, setShowShop] = useState(false);
   const [showAchievements, setShowAchievements] = useState(false);
   const [showCommands, setShowCommands] = useState(false);
@@ -180,7 +205,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
   const [bossHud, setBossHud] = useState({ ms: 0, active: false });
   const [bossBar, setBossBar] = useState<{ name: string; hp: number; maxHp: number } | null>(null);
   const [waking, setWaking] = useState(false);
-  const [minimapEntities, setMinimapEntities] = useState<{ id: string; x: number; z: number; color: string; size?: number }[]>([]);
+  const [minimapEntities, setMinimapEntities] = useState<{ id: string; x: number; z: number; color: string; size?: number; pulse?: boolean }[]>([]);
   const [playerPos, setPlayerPos] = useState({ x: 0, z: 0 });
   const [playerRotation, setPlayerRotation] = useState(0);
   const [deathOverlay, setDeathOverlay] = useState<{ respawnAt: number } | null>(null);
@@ -197,6 +222,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
   const attackNearestRef = useRef<() => void>(() => {});
   const castAbilityRef = useRef<() => void>(() => {});
   const lastFootstepRef = useRef(0);
+  const wasRunningRef = useRef(false);
   const footprintsRef = useRef(new FootprintTrail());
   const deathFxRef = useRef<Set<string>>(new Set());
   const [cooldownTick, setCooldownTick] = useState(0);
@@ -220,6 +246,8 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
   const bossTelegraphRef = useRef(new BossTelegraph());
   const [regenActive, setRegenActive] = useState(false);
   const [critFlash, setCritFlash] = useState(false);
+  const [hitFlash, setHitFlash] = useState(false);
+  const [abilityFlash, setAbilityFlash] = useState<string | null>(null);
   const [epicFlash, setEpicFlash] = useState(false);
   const [signHint, setSignHint] = useState<string | null>(null);
   const [riftHazardActive, setRiftHazardActive] = useState(false);
@@ -270,10 +298,28 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
   const [allyRegenBoost, setAllyRegenBoost] = useState(false);
   const [campfireRest, setCampfireRest] = useState(false);
   const [frostbiteStacks, setFrostbiteStacks] = useState(0);
+  const [iceFogBreath, setIceFogBreath] = useState(0);
+  const [campfireEmberGlow, setCampfireEmberGlow] = useState(0);
+  const [glacierStingFlash, setGlacierStingFlash] = useState(0);
+  const [iceGroanFlash, setIceGroanFlash] = useState(0);
+  const [forgeHeatShimmer, setForgeHeatShimmer] = useState(0);
+  const [packHowlWash, setPackHowlWash] = useState(0);
+  const [auroraGlitterWash, setAuroraGlitterWash] = useState(0);
+  const [kettleSteamWash, setKettleSteamWash] = useState(0);
+  const [iceShelfCrackFlash, setIceShelfCrackFlash] = useState(0);
+  const [fishHoleMist, setFishHoleMist] = useState(0);
+  const [hornEchoWash, setHornEchoWash] = useState(0);
+  const [iceChimeShimmer, setIceChimeShimmer] = useState(0);
+  const [glyphPulseWash, setGlyphPulseWash] = useState(0);
+  const [voidWhisperWash, setVoidWhisperWash] = useState(0);
+  const [crystalCrackFlash, setCrystalCrackFlash] = useState(0);
+  const [mothFlutterWash, setMothFlutterWash] = useState(0);
+  const [ashHissWash, setAshHissWash] = useState(0);
   const [worldInteractHint, setWorldInteractHint] = useState<string | null>(null);
   const treasureOpenedRef = useRef(false);
   const frostbiteAccRef = useRef(0);
-  const [streakToast, setStreakToast] = useState<{ text: string; until: number } | null>(null);
+  const [streakToast, setStreakToast] = useState<{ id: number; text: string; until: number } | null>(null);
+  const streakIdRef = useRef(0);
   const comboLegendToastAtRef = useRef(0);
   const comboAscendantToastAtRef = useRef(0);
   const comboGodlikeToastAtRef = useRef(0);
@@ -381,79 +427,79 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           const combo = typeof msg.combo === "number" ? msg.combo : 0;
           if (isLocal && combo >= COMBO_LEGEND_HITS && comboLegendToastAtRef.current < COMBO_LEGEND_HITS) {
             comboLegendToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Legend! ×${combo} (1.18× damage)`, until: Date.now() + 2400 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Legend! ×${combo} (1.18× damage)`, until: Date.now() + 2400 });
             playSfx("levelUp");
             game.shakeCamera(0.06, 160);
           }
           if (isLocal && combo >= COMBO_ASCENDANT_HITS && comboAscendantToastAtRef.current < COMBO_ASCENDANT_HITS) {
             comboAscendantToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Ascendant! ×${combo} (1.22× damage)`, until: Date.now() + 2600 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Ascendant! ×${combo} (1.22× damage)`, until: Date.now() + 2600 });
             playSfx("levelUp");
             game.shakeCamera(0.08, 180);
           }
           if (isLocal && combo >= COMBO_GODLIKE_HITS && comboGodlikeToastAtRef.current < COMBO_GODLIKE_HITS) {
             comboGodlikeToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Godlike! ×${combo} (1.26× damage)`, until: Date.now() + 2800 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Godlike! ×${combo} (1.26× damage)`, until: Date.now() + 2800 });
             playSfx("levelUp");
             game.shakeCamera(0.1, 200);
           }
           if (isLocal && combo >= COMBO_TRANSCENDENT_HITS && comboTranscendentToastAtRef.current < COMBO_TRANSCENDENT_HITS) {
             comboTranscendentToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Transcendent! ×${combo} (1.30× damage)`, until: Date.now() + 3000 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Transcendent! ×${combo} (1.30× damage)`, until: Date.now() + 3000 });
             playSfx("levelUp");
             game.shakeCamera(0.12, 220);
           }
           if (isLocal && combo >= COMBO_CELESTIAL_HITS && comboCelestialToastAtRef.current < COMBO_CELESTIAL_HITS) {
             comboCelestialToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Celestial! ×${combo} (1.34× damage)`, until: Date.now() + 3200 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Celestial! ×${combo} (1.34× damage)`, until: Date.now() + 3200 });
             playSfx("levelUp");
             game.shakeCamera(0.14, 240);
           }
           if (isLocal && combo >= COMBO_DIVINE_HITS && comboDivineToastAtRef.current < COMBO_DIVINE_HITS) {
             comboDivineToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Divine! ×${combo} (1.38× damage)`, until: Date.now() + 3400 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Divine! ×${combo} (1.38× damage)`, until: Date.now() + 3400 });
             playSfx("levelUp");
             game.shakeCamera(0.16, 260);
           }
           if (isLocal && combo >= COMBO_ETERNAL_HITS && comboEternalToastAtRef.current < COMBO_ETERNAL_HITS) {
             comboEternalToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Eternal! ×${combo} (1.42× damage)`, until: Date.now() + 3600 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Eternal! ×${combo} (1.42× damage)`, until: Date.now() + 3600 });
             playSfx("levelUp");
             game.shakeCamera(0.18, 280);
           }
           if (isLocal && combo >= COMBO_IMMORTAL_HITS && comboImmortalToastAtRef.current < COMBO_IMMORTAL_HITS) {
             comboImmortalToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Immortal! ×${combo} (1.46× damage)`, until: Date.now() + 3800 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Immortal! ×${combo} (1.46× damage)`, until: Date.now() + 3800 });
             playSfx("levelUp");
             game.shakeCamera(0.2, 300);
           }
           if (isLocal && combo >= COMBO_ZENITH_HITS && comboZenithToastAtRef.current < COMBO_ZENITH_HITS) {
             comboZenithToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Zenith! ×${combo} (1.50× damage)`, until: Date.now() + 4000 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Zenith! ×${combo} (1.50× damage)`, until: Date.now() + 4000 });
             playSfx("levelUp");
             game.shakeCamera(0.22, 320);
           }
           if (isLocal && combo >= COMBO_SUPREME_HITS && comboSupremeToastAtRef.current < COMBO_SUPREME_HITS) {
             comboSupremeToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Supreme! ×${combo} (1.54× damage)`, until: Date.now() + 4200 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Supreme! ×${combo} (1.54× damage)`, until: Date.now() + 4200 });
             playSfx("levelUp");
             game.shakeCamera(0.24, 340);
           }
           if (isLocal && combo >= COMBO_PARAGON_HITS && comboParagonToastAtRef.current < COMBO_PARAGON_HITS) {
             comboParagonToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Paragon! ×${combo} (1.58× damage)`, until: Date.now() + 4400 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Paragon! ×${combo} (1.58× damage)`, until: Date.now() + 4400 });
             playSfx("levelUp");
             game.shakeCamera(0.26, 360);
           }
           if (isLocal && combo >= COMBO_EXALTED_HITS && comboExaltedToastAtRef.current < COMBO_EXALTED_HITS) {
             comboExaltedToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Exalted! ×${combo} (1.62× damage)`, until: Date.now() + 4600 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Exalted! ×${combo} (1.62× damage)`, until: Date.now() + 4600 });
             playSfx("levelUp");
             game.shakeCamera(0.28, 380);
           }
           if (isLocal && combo >= COMBO_RADIANT_HITS && comboRadiantToastAtRef.current < COMBO_RADIANT_HITS) {
             comboRadiantToastAtRef.current = combo;
-            setStreakToast({ text: `Combo Radiant! ×${combo} (1.66× damage)`, until: Date.now() + 4800 });
+            setStreakToast({ id: ++streakIdRef.current, text: `Combo Radiant! ×${combo} (1.66× damage)`, until: Date.now() + 4800 });
             playSfx("levelUp");
             game.shakeCamera(0.3, 400);
           }
@@ -461,6 +507,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
             if (isLocal && combo >= tier.hits && (registryComboToastAtRef.current[tier.hits] ?? 0) < tier.hits) {
               registryComboToastAtRef.current[tier.hits] = combo;
               setStreakToast({
+                id: ++streakIdRef.current,
                 text: `Combo tier! ×${combo} (${tier.mult.toFixed(2)}× damage)`,
                 until: Date.now() + 5000,
               });
@@ -477,18 +524,28 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           setCombatFloats((prev) => [...prev, {
             id,
             text: isCrit ? `-${msg.damage} CRIT` : isAbility ? `-${msg.damage}!` : `-${msg.damage}`,
-            x: screen.x,
+            x: screen.x + (Math.random() - 0.5) * 28,
             y: screen.y,
-            until: Date.now() + (isCrit ? 1100 : 800),
-            color: isCrit ? theme.accent.gold : isAbility ? (CLASS_COLORS[characterClass] || theme.accent.gold) : undefined,
-            fontSize: isCrit ? 18 : 16,
+            until: Date.now() + (isCrit ? 1100 : isAbility ? 950 : 850),
+            color: isCrit ? theme.accent.gold : isAbility ? (CLASS_COLORS[characterClass] || theme.accent.gold) : "#ff7a7a",
+            fontSize: isCrit ? 22 : isAbility ? 18 : 16,
+            kind: isCrit ? "crit" : isAbility ? "ability" : "damage",
           }]);
+          if (isLocal) {
+            game.freezeFrame(isCrit ? 70 : 45);
+            setHitFlash(true);
+            window.setTimeout(() => setHitFlash(false), isCrit ? 100 : 70);
+          }
           if (isCrit) {
             setCritFlash(true);
-            window.setTimeout(() => setCritFlash(false), 120);
+            window.setTimeout(() => setCritFlash(false), 140);
+            if (isLocal) {
+              game.punchCamera(1.35, 200);
+              game.shakeCamera(0.16, 200);
+            }
           }
           spawnHitSparks(game.scene, mesh.position, isCrit);
-          flashMobHit(mesh);
+          flashMobHit(mesh, isCrit);
           playSfx("hit");
         }
         if (type === "playerHit" && msg.damage) {
@@ -761,7 +818,10 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           }
           const screen = game.projectToScreen(healPos.add(new Vector3(0, 2.5, 0)));
           const id = ++floatId.current;
-          setCombatFloats((prev) => [...prev, { id, text: `+${msg.amount}`, x: screen.x, y: screen.y, until: Date.now() + 900, color: "#22c55e" }]);
+          setCombatFloats((prev) => [...prev, {
+            id, text: `+${msg.amount}`, x: screen.x, y: screen.y,
+            until: Date.now() + 950, color: "#22c55e", fontSize: 17, kind: "heal",
+          }]);
           spawnHealBurst(game.scene, healPos);
           if (isLocal) playSfx("heal");
         }
@@ -859,7 +919,9 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
         if (type === "dodge") {
           const dx = typeof msg.x === "number" ? msg.x : game.localMesh.position.x;
           const dz = typeof msg.z === "number" ? msg.z : game.localMesh.position.z;
-          spawnRespawnBurst(game.scene, new Vector3(dx, 0, dz));
+          const landY = groundHeightAt(dx, dz);
+          spawnRespawnBurst(game.scene, new Vector3(dx, landY, dz));
+          spawnLandingDust(game.scene, new Vector3(dx, landY, dz), inFrozenLake(dx, dz));
         }
         if (type === "ability" && msg.abilityId) {
           const ax = typeof msg.x === "number" ? msg.x : game.localMesh.position.x;
@@ -876,6 +938,12 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
             if (tm) targetPos = tm.position.clone();
           }
           spawnAbilityVfx(game.scene, msg.abilityId as string, pos, targetPos);
+          if (isLocal) {
+            const flashColor = CLASS_COLORS[characterClass] || theme.accent.gold;
+            setAbilityFlash(flashColor);
+            window.setTimeout(() => setAbilityFlash(null), 320);
+            game.shakeCamera(0.07, 140);
+          }
         }
         if (type === "kill") {
           sessionRef.current.kills += 1;
@@ -885,7 +953,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           const streak = msg.streak as number;
           const tier = KILL_STREAK_TIERS.find((t) => t.kills === streak);
           if (tier) {
-            setStreakToast({ text: `${tier.kills}-kill streak! ${tier.mult}x XP`, until: Date.now() + 2200 });
+            setStreakToast({ id: ++streakIdRef.current, text: `${tier.kills}-kill streak! ${tier.mult}x XP`, until: Date.now() + 2200 });
             playSfx("levelUp");
             game.shakeCamera(0.08, 180);
           }
@@ -1029,6 +1097,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
         game.playQuestGiverTurnIn();
         playGlbAnimation(game.localMesh, "emote");
         playSfx("levelUp");
+        game.punchCamera(0.7, 160);
         const story = msg.quests.filter((q) => q.kind === "starter");
         const daily = msg.quests.filter((q) => q.kind === "daily");
         const parts: string[] = [];
@@ -1075,8 +1144,11 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           game.shakeCamera(0.12, 240);
           playSfx("epic");
         } else if (msg.text.includes("ENRAGES")) {
-          game.shakeCamera(0.18, 320);
+          game.shakeCamera(0.22, 380);
+          game.punchCamera(1.1, 220);
           playSfx("boss");
+          setEpicFlash(true);
+          window.setTimeout(() => setEpicFlash(false), 400);
         } else if (msg.text.includes("Behemoth")) {
           game.shakeCamera(0.08, 160);
           playSfx("zone");
@@ -1172,6 +1244,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           setRiftHazardActive(inRiftHazardZone(me.x, me.z));
           setBlizzardActive(room.state.blizzardActive);
           game.setBlizzardSurge(room.state.blizzardActive);
+          game.setAuroraEvent(room.state.auroraActive);
           setNightfallActive(room.state.nightfallActive);
           setDeepRiftActive(inDeepRiftZone(me.x, me.z));
           setLakeHazardActive(inFrozenLakeHazardZone(me.x, me.z));
@@ -1198,15 +1271,88 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           const oocRegen = me.hp < me.maxHp && Date.now() - lastPlayerHitRef.current > OUT_OF_COMBAT_REGEN_MS;
           setAllyRegenBoost(allyNear && oocRegen);
           setCampfireRest(inCampfireZone(me.x, me.z) && me.hp < me.maxHp);
-          if (inRiftHazardZone(me.x, me.z)) {
-            frostbiteAccRef.current += 1;
+          // Frostbite builds in rift hazard; slower on glacier ridge for HUD tint presence
+          const frostZone = inRiftHazardZone(me.x, me.z) || inGlacierHazardZone(me.x, me.z);
+          if (frostZone) {
+            if (frostbiteAccRef.current < 0) frostbiteAccRef.current = 0;
+            frostbiteAccRef.current += inRiftHazardZone(me.x, me.z) ? 1 : 0.55;
             if (frostbiteAccRef.current >= 40) {
               frostbiteAccRef.current = 0;
               setFrostbiteStacks((s) => Math.min(5, s + 1));
             }
+          } else if (frostbiteStacks > 0) {
+            // Slow thaw outside cold zones (~2s per stack)
+            if (frostbiteAccRef.current > 0) frostbiteAccRef.current = 0;
+            frostbiteAccRef.current -= 1;
+            if (frostbiteAccRef.current <= -120) {
+              frostbiteAccRef.current = 0;
+              setFrostbiteStacks((s) => Math.max(0, s - 1));
+            }
           } else {
             frostbiteAccRef.current = 0;
-            setFrostbiteStacks(0);
+          }
+          setIceFogBreath(coldIntensity(me.x, me.z));
+          const campDist = Math.hypot(me.x - HUB_CAMPFIRE.x, me.z - HUB_CAMPFIRE.z);
+          const campR = HUB_CAMPFIRE.range * 1.45;
+          setCampfireEmberGlow(campDist < campR ? Math.max(0, 1 - campDist / campR) : 0);
+          setGlacierStingFlash(glacierStingIntensity());
+          setIceGroanFlash(iceGroanIntensity());
+          const forgeDist = Math.hypot(me.x - FROST_OIL_FORGE.x, me.z - FROST_OIL_FORGE.z);
+          const forgeR = FROST_OIL_FORGE.range * 2.2;
+          setForgeHeatShimmer(forgeDist < forgeR ? Math.max(0, 1 - forgeDist / forgeR) : 0);
+          setPackHowlWash(packHowlEchoIntensity());
+          {
+            const g = auroraGlitterStrength(me.x, me.z);
+            setAuroraGlitterWash(
+              Math.min(1, g * (room.state.auroraActive ? 1.45 : 1)),
+            );
+          }
+          {
+            const kd = tavernKettleProximity(me.x, me.z);
+            setKettleSteamWash(kd < 10 ? Math.max(0, 1 - kd / 10) : 0);
+          }
+          {
+            const sd = iceShelfProximity(me.x, me.z);
+            // Soft persistent cool edge near shelves; crack SFX handles the bite
+            setIceShelfCrackFlash(sd < 14 ? Math.max(0, 1 - sd / 14) * 0.55 : 0);
+          }
+          {
+            const hd = lakeFishHoleProximity(me.x, me.z);
+            setFishHoleMist(hd < 12 ? Math.max(0, 1 - hd / 12) : 0);
+          }
+          setHornEchoWash(hornEchoIntensity());
+          {
+            const ring = iceChimeIntensity();
+            const prox = Math.max(
+              riftIceChimeStrength(me.x, me.z),
+              glacierWindChimeStrength(me.x, me.z),
+            );
+            setIceChimeShimmer(Math.max(ring, prox * 0.35));
+          }
+          {
+            const pulse = glyphPulseIntensity();
+            const prox = riftGlyphStrength(me.x, me.z);
+            setGlyphPulseWash(Math.max(pulse, prox * 0.4));
+          }
+          {
+            const pulse = voidWhisperIntensity();
+            const prox = riftVoidWhisperStrength(me.x, me.z);
+            setVoidWhisperWash(Math.max(pulse, prox * 0.4));
+          }
+          {
+            const crack = crystalCrackIntensity();
+            const prox = riftCrystalCrackStrength(me.x, me.z);
+            setCrystalCrackFlash(Math.max(crack, prox * 0.25));
+          }
+          {
+            const flutter = mothFlutterIntensity();
+            const prox = riftMothSwarmStrength(me.x, me.z);
+            setMothFlutterWash(Math.max(flutter, prox * 0.35));
+          }
+          {
+            const hiss = ashHissIntensity();
+            const prox = riftAshFallStrength(me.x, me.z);
+            setAshHissWash(Math.max(hiss, prox * 0.3));
           }
           let interactHint: string | null = null;
           for (const sp of ICE_SHARD_SPAWNS) {
@@ -1287,7 +1433,11 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
             me.rotation,
             me.animation === "run" || me.animation === "walk",
           );
-          updateZoneAmbience(me.x, me.z);
+          updateZoneAmbience(
+            me.x,
+            me.z,
+            me.animation === "run" || me.animation === "walk",
+          );
           let nextZone: ZoneId = "hub";
           if (inRiftZone(me.x, me.z)) nextZone = "rift";
           else if (me.z <= OUTSKIRTS_MIN_Z) nextZone = "hub";
@@ -1301,31 +1451,21 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
             const prev = zoneRef.current;
             zoneRef.current = nextZone;
             setCurrentZone(nextZone);
-            if (nextZone === "outskirts" && prev === "hub") {
-              setAnnounce("Entering Rift Outskirts — ruins of Frostmere lie ahead");
-              setTimeout(() => setAnnounce(""), 4000);
-              playSfx("zone");
-            } else if (nextZone === "frostmere") {
-              setAnnounce("Frostmere — the village sleeps under ice");
-              setTimeout(() => setAnnounce(""), 4000);
-              playSfx("zone");
-            } else if (nextZone === "glacier") {
-              setAnnounce("Glacier Pass — the west ridge howls with wind");
-              setTimeout(() => setAnnounce(""), 4000);
-              playSfx("zone");
-            } else if (nextZone === "lake") {
-              setAnnounce("Frozen Lake — thin ice groans under the snow");
-              setTimeout(() => setAnnounce(""), 4000);
-              playSfx("zone");
-            } else if (nextZone === "watchtower") {
-              setAnnounce("Vale Watchtower — overlooks the northern path");
-              setTimeout(() => setAnnounce(""), 3500);
-              playSfx("zone");
-            } else if (nextZone === "rift") {
-              setAnnounce("The rift crack hums with frozen power");
-              setTimeout(() => setAnnounce(""), 3500);
-              playSfx("zone");
-            } else if (prev !== "hub" && nextZone === "hub") {
+            const showTitle =
+              nextZone === "frostmere"
+              || nextZone === "glacier"
+              || nextZone === "lake"
+              || nextZone === "watchtower"
+              || nextZone === "rift"
+              || (nextZone === "outskirts" && prev === "hub")
+              || (nextZone === "hub" && prev !== "hub");
+            if (showTitle) {
+              setZoneTitle({
+                name: ZONE_LABELS[nextZone],
+                sub: ZONE_SUBTITLES[nextZone],
+                key: Date.now(),
+              });
+              window.setTimeout(() => setZoneTitle(null), 3200);
               playSfx("zone");
             }
           }
@@ -1412,6 +1552,10 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           root.position.x = player.x + lx;
           root.position.z = player.z + lz;
           root.position.y = groundHeightAt(root.position.x, root.position.z);
+          // Local boots sink into soft snowpack while moving
+          if (sessionId === room.sessionId) {
+            root.position.y -= game.getSnowSink() * 0.65;
+          }
           root.rotation.y = player.rotation;
 
           if (sessionId !== room.sessionId) {
@@ -1444,13 +1588,28 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
 
           if (sessionId === room.sessionId) {
             const running = player.animation === "run";
-            game.setLocomotion(running, frameTime);
+            const moving = running || player.animation === "walk";
+            game.setLocomotion(moving, frameTime);
+            if (wasRunningRef.current && !running) {
+              const landPos = root.position.clone();
+              landPos.y = groundHeightAt(landPos.x, landPos.z);
+              spawnLandingDust(game.scene, landPos, inFrozenLake(landPos.x, landPos.z));
+            }
+            wasRunningRef.current = running;
             if (running && frameTime - lastFootstepRef.current > 280) {
               lastFootstepRef.current = frameTime;
               const stepPos = root.position.clone();
               stepPos.y = groundHeightAt(stepPos.x, stepPos.z);
               spawnFootstep(game.scene, stepPos);
-              playSfx("step");
+              const icy = inFrozenLake(stepPos.x, stepPos.z);
+              const frost = !icy && onFrostCrust(stepPos.x, stepPos.z);
+              if (frost) spawnFrostCrack(game.scene, stepPos);
+              if (mountKey === "dire_wolf_mount") {
+                spawnMountTrailDust(game.scene, stepPos, player.rotation, icy || frost);
+              } else {
+                spawnSnowKickup(game.scene, stepPos, player.rotation, icy || frost);
+              }
+              playFootstep(stepPos.x, stepPos.z);
             }
           }
 
@@ -1515,21 +1674,43 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           playGlbAnimation(mesh, mob.animation, mob.mobType);
           if (!hasGlbAnimations(mesh)) animateMobIdle(mesh, frameTime, mob.mobType);
           if (mob.mobType === "frostbound_behemoth") pulseBossEmissive(mesh, frameTime, mob.hp / mob.maxHp);
+
+          // Occasional frost breath from cold-themed mobs near the player
+          if (/frost|ice|rime|glacier|aurora|wraith|wolf|bear|wisp|specter|banshee/i.test(mob.mobType)) {
+            const last = (mesh.metadata?.lastBreath as number) ?? 0;
+            const period = 1600 + (mobId.charCodeAt(0) % 7) * 220;
+            if (frameTime - last > period) {
+              const dx = mesh.position.x - (me?.x ?? 0);
+              const dz = mesh.position.z - (me?.z ?? 0);
+              if (dx * dx + dz * dz < 42 * 42) {
+                mesh.metadata = { ...(mesh.metadata || {}), lastBreath: frameTime };
+                const scale = mob.mobType === "frostbound_behemoth" ? 2.2 : isEliteMob(mob.mobType) ? 1.35 : 1;
+                spawnMobFrostBreath(game.scene, mesh.position.clone(), mob.rotation, scale);
+              }
+            }
+          }
         });
 
-        const mmEntities: { id: string; x: number; z: number; color: string; size?: number }[] = [];
+        const mmEntities: { id: string; x: number; z: number; color: string; size?: number; pulse?: boolean }[] = [];
         room.state.mobs.forEach((mob: MobState, id: string) => {
           if (mob.hp <= 0) return;
+          const boss = mob.mobType === "frostbound_behemoth";
+          const elite = isEliteMob(mob.mobType);
+          const notable = boss || elite
+            || mob.mobType === "frost_captain"
+            || mob.mobType === "frost_alpha_wolf"
+            || mob.mobType === "ice_wraith"
+            || mob.mobType === "frost_bear";
           mmEntities.push({
             id,
             x: mob.x,
             z: mob.z,
-            color: mob.mobType === "frostbound_behemoth"
+            color: boss
               ? theme.world.rift
               : (MOB_TYPES[mob.mobType as MobType]?.color ?? "#f87171"),
-            size: mob.mobType === "frostbound_behemoth"
+            size: boss
               ? 8
-              : isEliteMob(mob.mobType)
+              : elite
                 ? 7
                 : mob.mobType === "frost_captain" || mob.mobType === "frost_alpha_wolf" || mob.mobType === "ice_wraith" || mob.mobType === "frost_bear"
                   ? 6
@@ -1538,6 +1719,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
                     : mob.mobType === "frost_wisp"
                       ? 3
                       : 4,
+            pulse: notable,
           });
         });
         room.state.players.forEach((player: PlayerState, sessionId: string) => {
@@ -1562,9 +1744,26 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
               if (!deathFxRef.current.has(id)) {
                 deathFxRef.current.add(id);
                 playGlbAnimation(mesh, "dead", mob.mobType);
+                mesh.metadata = {
+                  ...(mesh.metadata || {}),
+                  deathBorn: frameTime,
+                  deathBaseY: mesh.position.y,
+                  baseScaleY: mesh.scaling.y,
+                };
               }
-              setMobAlpha(mesh, 0.35);
+              const born = (mesh.metadata?.deathBorn as number) ?? frameTime;
+              updateDeathDissolve(mesh, born, frameTime, 950);
             } else {
+              if (deathFxRef.current.has(id)) {
+                deathFxRef.current.delete(id);
+                if (mesh.metadata?.baseScaleY != null) {
+                  mesh.scaling.y = mesh.metadata.baseScaleY as number;
+                }
+                if (mesh.metadata) {
+                  delete mesh.metadata.deathBorn;
+                  delete mesh.metadata.deathBaseY;
+                }
+              }
               setMobAlpha(mesh, 1);
             }
           if (mob.mobType === "frostbound_behemoth" && mob.hp > 0) {
@@ -2090,12 +2289,31 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
         </div>
       )}
       <canvas ref={canvasRef} style={{ width: "100%", height: "100%", display: "block", outline: "none" }} />
+      {hitFlash && (
+        <div style={{
+          position: "absolute", inset: 0, pointerEvents: "none",
+          background: "radial-gradient(circle at center, rgba(255,255,255,0.14) 0%, transparent 50%)",
+          zIndex: 4,
+        }} />
+      )}
       {critFlash && (
         <div style={{
           position: "absolute", inset: 0, pointerEvents: "none",
-          background: `radial-gradient(circle at center, ${theme.accent.gold}22 0%, transparent 55%)`,
+          background: `radial-gradient(circle at center, ${theme.accent.gold}28 0%, transparent 55%)`,
           zIndex: 5,
         }} />
+      )}
+      {abilityFlash && (
+        <div
+          className="ability-flash"
+          style={{
+            background: `radial-gradient(circle at 50% 70%, ${abilityFlash}55 0%, transparent 55%)`,
+            boxShadow: `inset 0 0 80px ${abilityFlash}33`,
+          }}
+        />
+      )}
+      {bossBar && bossBar.hp / bossBar.maxHp <= 0.25 && (
+        <div className="enrage-vignette" />
       )}
       {epicFlash && (
         <div style={{
@@ -2112,32 +2330,65 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
         }} />
       )}
       {signHint && (
-        <div style={{
-          position: "absolute", bottom: 292, left: "50%", transform: "translateX(-50%)",
-          maxWidth: 380, padding: "10px 16px", background: HUD_PANEL_BG,
-          border: "1px solid #fbbf24", boxShadow: HUD_SHADOW,
-          fontSize: 12, color: theme.text.primary, fontWeight: 500,
-          textAlign: "center", pointerEvents: "none", zIndex: 12,
-        }}>
-          <span style={{ color: "#fbbf24", fontWeight: 700, fontSize: 10, letterSpacing: 0.8, textTransform: "uppercase", display: "block", marginBottom: 4 }}>Signpost</span>
-          {signHint}
+        <div className="signpost-hint">
+          <span className="signpost-hint__label">Signpost</span>
+          <span className="signpost-hint__text">{signHint}</span>
         </div>
       )}
       {nameplates.map((np) => np.visible && (
-        <div key={np.id} style={{
-          position: "absolute", left: np.x, top: np.y, transform: "translate(-50%, -100%)",
-          pointerEvents: "none", textAlign: "center", whiteSpace: "nowrap",
-          outline: targetMob === np.id ? `1px solid ${theme.accent.gold}` : "none", padding: 2,
-        }}>
-          <div style={{ fontSize: 12, fontWeight: 600, color: np.nameColor || (np.isMob ? "#f87171" : theme.text.primary), textShadow: "0 1px 3px #000" }}>{np.name}</div>
-          <div style={{ fontSize: 10, color: theme.accent.gold, textShadow: "0 1px 3px #000" }}>
+        <div
+          key={np.id}
+          className={`nameplate ${
+            currentZone === "glacier" || currentZone === "lake" || currentZone === "rift"
+              ? "nameplate--frost-deep"
+              : "nameplate--frost"
+          }`}
+          style={{
+            position: "absolute", left: np.x, top: np.y, transform: "translate(-50%, -100%)",
+            outline: targetMob === np.id ? `1px solid ${theme.accent.gold}` : "none",
+          }}
+        >
+          <div
+            className="nameplate__name"
+            style={{ color: np.nameColor || (np.isMob ? "#f87171" : theme.text.primary) }}
+          >
+            {np.name}
+          </div>
+          <div className="nameplate__meta" style={{ color: theme.accent.gold }}>
             {np.isMob && np.hp !== undefined ? `HP ${np.hp}/${np.maxHp}` : `Lv ${np.level}`}
           </div>
         </div>
       ))}
-      {combatFloats.map((f) => (
-        <div key={f.id} style={{ position: "absolute", left: f.x, top: f.y, color: f.color || "#ff6666", fontWeight: 700, fontSize: f.fontSize || 16, pointerEvents: "none", textShadow: "0 1px 2px #000", fontFamily: f.text.includes("CRIT") ? "monospace" : "inherit" }}>{f.text}</div>
-      ))}
+      {combatFloats.map((f) => {
+        const kind = f.kind
+          ?? (f.text.includes("CRIT") ? "crit" : f.text.startsWith("+") ? "heal" : "damage");
+        const cls = kind === "crit"
+          ? "combat-float combat-float--crit"
+          : kind === "heal"
+            ? "combat-float combat-float--heal"
+            : "combat-float";
+        return (
+          <div
+            key={f.id}
+            className={cls}
+            style={{
+              left: f.x,
+              top: f.y,
+              color: f.color || "#ff6666",
+              fontSize: f.fontSize || 16,
+              fontFamily: kind === "crit" ? "Cinzel, ui-monospace, monospace" : "inherit",
+            }}
+          >
+            {f.text}
+          </div>
+        );
+      })}
+      {zoneTitle && (
+        <div key={zoneTitle.key} className="zone-title-card">
+          <div className="zone-title-card__name">{zoneTitle.name}</div>
+          <div className="zone-title-card__sub">{zoneTitle.sub}</div>
+        </div>
+      )}
       {announce && (
         <div style={{
           position: "absolute", top: 60, left: "50%", transform: "translateX(-50%)",
@@ -2201,11 +2452,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
         }} />
       )}
       {vortexHazardActive && (
-        <div style={{
-          position: "absolute", inset: 0, pointerEvents: "none", zIndex: 7,
-          background: "radial-gradient(ellipse at 50% 80%, rgba(77,208,225,0.28) 0%, transparent 45%)",
-          boxShadow: "inset 0 -80px 100px rgba(30,120,180,0.2)",
-        }} />
+        <div className="rift-vortex-pull" />
       )}
       {frostmereAlleyHazardActive && (
         <div style={{
@@ -2507,7 +2754,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
       {whiteoutActive && (
         <div style={{
           position: "absolute", inset: 0, pointerEvents: "none", zIndex: 4,
-          background: "rgba(240,248,255,0.12)",
+          background: "rgba(200,220,240,0.04)",
         }} />
       )}
       {(auroraActive || whiteoutActive) && (
@@ -2546,22 +2793,126 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           {worldInteractHint}
         </div>
       )}
+      {iceFogBreath > 0.08 && (
+        <div
+          className="ice-fog-breath"
+          style={{
+            ["--ice-fog-min" as string]: String(0.08 + iceFogBreath * 0.18),
+            ["--ice-fog-max" as string]: String(0.22 + iceFogBreath * 0.45),
+          }}
+        />
+      )}
+      {campfireEmberGlow > 0.12 && (
+        <div
+          className="campfire-ember-glow"
+          style={{ opacity: 0.25 + campfireEmberGlow * 0.55 }}
+        />
+      )}
+      {glacierStingFlash > 0.05 && (
+        <div
+          className="glacier-wind-sting"
+          style={{ opacity: glacierStingFlash }}
+        />
+      )}
+      {iceGroanFlash > 0.05 && (
+        <div
+          className="ice-sheet-groan"
+          style={{ opacity: iceGroanFlash }}
+        />
+      )}
+      {forgeHeatShimmer > 0.15 && (
+        <div
+          className="forge-heat-shimmer"
+          style={{ opacity: 0.2 + forgeHeatShimmer * 0.55 }}
+        />
+      )}
+      {packHowlWash > 0.05 && (
+        <div
+          className="pack-howl-echo"
+          style={{ opacity: packHowlWash * 0.7 }}
+        />
+      )}
+      {auroraGlitterWash > 0.2 && (
+        <div
+          className="aurora-snow-glitter"
+          style={{ opacity: 0.15 + auroraGlitterWash * 0.45 }}
+        />
+      )}
+      {kettleSteamWash > 0.15 && (
+        <div
+          className="tavern-kettle-steam"
+          style={{ opacity: 0.18 + kettleSteamWash * 0.5 }}
+        />
+      )}
+      {iceShelfCrackFlash > 0.08 && (
+        <div
+          className="glacier-ice-shelf"
+          style={{ opacity: iceShelfCrackFlash }}
+        />
+      )}
+      {fishHoleMist > 0.15 && (
+        <div
+          className="lake-fish-hole-mist"
+          style={{ opacity: 0.2 + fishHoleMist * 0.5 }}
+        />
+      )}
+      {hornEchoWash > 0.05 && (
+        <div
+          className="watchtower-horn-echo"
+          style={{ opacity: hornEchoWash * 0.75 }}
+        />
+      )}
+      {iceChimeShimmer > 0.12 && (
+        <div
+          className="rift-ice-chime"
+          style={{ opacity: 0.15 + iceChimeShimmer * 0.55 }}
+        />
+      )}
+      {glyphPulseWash > 0.15 && (
+        <div
+          className="rift-glyph-pulse"
+          style={{ opacity: 0.18 + glyphPulseWash * 0.55 }}
+        />
+      )}
+      {voidWhisperWash > 0.15 && (
+        <div
+          className="rift-void-whisper"
+          style={{ opacity: 0.16 + voidWhisperWash * 0.5 }}
+        />
+      )}
+      {crystalCrackFlash > 0.12 && (
+        <div
+          className="rift-crystal-crack"
+          style={{ opacity: 0.2 + crystalCrackFlash * 0.55 }}
+        />
+      )}
+      {mothFlutterWash > 0.15 && (
+        <div
+          className="rift-moth-swarm"
+          style={{ opacity: 0.14 + mothFlutterWash * 0.45 }}
+        />
+      )}
+      {ashHissWash > 0.15 && (
+        <div
+          className="rift-ash-fall"
+          style={{ opacity: 0.14 + ashHissWash * 0.4 }}
+        />
+      )}
       {frostbiteStacks > 0 && (
-        <div style={{
-          position: "absolute", top: 120, right: 16, padding: "6px 10px",
-          background: "rgba(18,18,26,0.88)", border: "1px solid #6ec8ff",
-          color: "#6ec8ff", fontSize: 11, fontWeight: 600, pointerEvents: "none",
-        }}>
-          Frostbite ×{frostbiteStacks}
-        </div>
+        <>
+          <div
+            className="frostbite-vignette"
+            style={{ opacity: 0.35 + frostbiteStacks * 0.12 }}
+            data-stacks={frostbiteStacks}
+          />
+          <div className="frostbite-badge">
+            <span className="frostbite-badge__label">Frostbite</span>
+            <span className="frostbite-badge__stacks">×{frostbiteStacks}</span>
+          </div>
+        </>
       )}
       {streakToast && streakToast.until > Date.now() && (
-        <div style={{
-          position: "absolute", top: "38%", left: "50%", transform: "translate(-50%, -50%)",
-          padding: "10px 20px", background: HUD_PANEL_BG,
-          border: "1px solid #f97316", boxShadow: HUD_SHADOW,
-          color: "#f97316", fontSize: 15, fontWeight: 700, pointerEvents: "none", zIndex: 12,
-        }}>
+        <div key={streakToast.id} className="streak-banner">
           {streakToast.text}
         </div>
       )}
@@ -2589,14 +2940,16 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
         </div>
       ))}
       {lootToasts.filter((t) => t.until > Date.now()).map((t, i) => (
-        <div key={t.id} style={{
-          position: "absolute", bottom: 210 + i * 44, left: "50%", transform: "translateX(-50%)",
-          padding: "8px 16px", background: HUD_PANEL_BG,
-          border: `1px solid ${theme.rarity[t.rarity]}`,
-          boxShadow: HUD_SHADOW,
-          color: theme.rarity[t.rarity], fontSize: 13, fontWeight: 600,
-          pointerEvents: "none", zIndex: 9,
-        }}>
+        <div
+          key={t.id}
+          className="loot-toast"
+          style={{
+            bottom: 210 + i * 48,
+            border: `1px solid ${theme.rarity[t.rarity]}`,
+            boxShadow: `0 0 18px ${theme.rarity[t.rarity]}55`,
+            color: theme.rarity[t.rarity],
+          }}
+        >
           <span style={{ fontSize: 9, letterSpacing: 0.1, textTransform: "uppercase", opacity: 0.85, display: "block", marginBottom: 2 }}>Loot</span>
           {t.name}
         </div>

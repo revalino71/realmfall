@@ -5,6 +5,7 @@ import {
   ICE_SHARD_SPAWNS, TREASURE_CHEST, HUB_CAMPFIRE, FROST_OIL_FORGE, RUNE_ALTAR, WAR_BANNER, SOUL_EMBER, GLACIER_CRYSTAL, FROZEN_SHRINE, WATCHTOWER_SANCTUM, RIFT_BEACON, AURORA_CAIRN, GLACIER_ANVIL, RIFT_OBELISK, SHATTER_MONOLITH, VEIL_FONT, TYRANT_BRAZIER, PERMAFROST_SIGIL, RIME_CROWN, AURORA_PRISM, REGISTRY_PICKUPS,
 } from "@realmfall/shared";
 import { createHeatHaze } from "./heatHaze.js";
+import { createEmberDrift } from "./emberDrift.js";
 
 export interface WorldPickupRefs {
   shards: Map<string, TransformNode>;
@@ -83,6 +84,12 @@ export function spawnWorldPickups(scene: Scene): WorldPickupRefs {
     new Vector3(HUB_CAMPFIRE.x, 0.7, HUB_CAMPFIRE.z),
     { intensity: 1.15, range: 0.4 },
   );
+  createEmberDrift(
+    scene,
+    "campfireEmberDrift",
+    new Vector3(HUB_CAMPFIRE.x, 0.75, HUB_CAMPFIRE.z),
+    { rate: 16, wind: new Vector3(-1.1, 0.2, 0.8) },
+  );
   fireRoot.metadata = { pickupKind: "campfire", flameMesh: flame, flameMat, heatHaze };
 
   const forgeRoot = new TransformNode("frostOilForge", scene);
@@ -101,7 +108,13 @@ export function spawnWorldPickups(scene: Scene): WorldPickupRefs {
   basinMat.emissiveColor = Color3.FromHexString("#6ec8ff").scale(0.55);
   basinMat.diffuseColor = Color3.FromHexString("#a8e8ff");
   basin.material = basinMat;
-  forgeRoot.metadata = { pickupKind: "oil", basinMesh: basin, basinMat };
+  const forgeHaze = createHeatHaze(
+    scene,
+    "forgeHeatHaze",
+    new Vector3(FROST_OIL_FORGE.x, 0.85, FROST_OIL_FORGE.z),
+    { intensity: 0.95, range: 0.38, tint: "frost" },
+  );
+  forgeRoot.metadata = { pickupKind: "oil", basinMesh: basin, basinMat, heatHaze: forgeHaze };
 
   const runeRoot = new TransformNode("runeAltar", scene);
   runeRoot.position = new Vector3(RUNE_ALTAR.x, 0, RUNE_ALTAR.z);
@@ -426,9 +439,18 @@ export function tickWorldPickups(refs: WorldPickupRefs, t: number) {
   if (refs.campfire?.metadata?.flameMesh && refs.campfire.metadata?.flameMat) {
     const flame = refs.campfire.metadata.flameMesh as import("@babylonjs/core").Mesh;
     const mat = refs.campfire.metadata.flameMat as StandardMaterial;
-    const pulse = 0.85 + Math.sin(t * 0.01) * 0.15;
-    mat.emissiveColor = Color3.FromHexString("#ff9944").scale(pulse);
-    flame.scaling.setAll(0.9 + Math.sin(t * 0.012) * 0.1);
+    const flicker =
+      0.82
+      + Math.sin(t * 0.01) * 0.12
+      + Math.sin(t * 0.023) * 0.06
+      + Math.sin(t * 0.051) * 0.04;
+    mat.emissiveColor = Color3.FromHexString("#ff9944").scale(flicker);
+    flame.scaling.setAll(0.88 + flicker * 0.16);
+    const brazierLight = flame.getScene().getLightByName("brazierLight") as import("@babylonjs/core").PointLight | null;
+    if (brazierLight) {
+      brazierLight.intensity = 1.0 + flicker * 0.55;
+      brazierLight.diffuse = Color3.FromHexString(flicker > 1.0 ? "#ffc080" : "#ffb060");
+    }
   }
   if (refs.oilForge?.metadata?.basinMesh && refs.oilForge.metadata?.basinMat) {
     const basin = refs.oilForge.metadata.basinMesh as import("@babylonjs/core").Mesh;
@@ -445,7 +467,10 @@ export function tickWorldPickups(refs: WorldPickupRefs, t: number) {
   }
   if (refs.warBanner?.metadata?.flagMesh && refs.warBanner.metadata?.flagMat) {
     const flag = refs.warBanner.metadata.flagMesh as import("@babylonjs/core").Mesh;
-    flag.rotation.z = Math.sin(t * 0.006) * 0.12;
+    // Freeze-stiff flap — slower than cloth, with a hard catch
+    const stiff = Math.sin(t * 0.0011) * 0.07;
+    const catchIce = Math.sin(t * 0.0004) > 0.9 ? 0.03 : 0;
+    flag.rotation.z = stiff + catchIce;
   }
   if (refs.soulEmber?.metadata?.flameMesh && refs.soulEmber.metadata?.flameMat) {
     const flame = refs.soulEmber.metadata.flameMesh as import("@babylonjs/core").Mesh;

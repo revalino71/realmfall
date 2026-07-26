@@ -2,13 +2,103 @@ import {
   Scene, MeshBuilder, StandardMaterial, Color3, Vector3, VertexBuffer,
   ParticleSystem, Texture, Color4, PointLight, Mesh, ShadowGenerator, TransformNode,
 } from "@babylonjs/core";
-import { theme, OUTSKIRTS_MIN_Z } from "@realmfall/shared";
+import { theme, OUTSKIRTS_MIN_Z, HUB_CAMPFIRE } from "@realmfall/shared";
 import { matIce, matMetal, matFabric, createPackedIceTexture } from "./materials.js";
 import { FROZEN_LAKE_BOUNDS } from "@realmfall/shared";
 import { createWeatherSystems, updateWeather, type WeatherRefs } from "./weather.js";
 import { createRiftLightning, updateRiftLightning, type RiftLightningRefs } from "./riftLightning.js";
 import { createBreathFog, updateBreathFog } from "./breathFog.js";
+import { createShoulderSnow, updateShoulderSnow } from "./shoulderSnow.js";
 import { createLakeRipples, updateLakeRipples, type LakeRippleRefs } from "./lakeRipples.js";
+import { createEmberDrift } from "./emberDrift.js";
+import { createWildlife, updateWildlife, type WildlifeRefs } from "./wildlife.js";
+import { createFireMoths, updateFireMoths, type FireMothRefs } from "./fireMoths.js";
+import { createSledTracks } from "./sledTracks.js";
+import { createIcicleDrip, updateIcicleDrip, type IcicleDripRefs } from "./icicleDrip.js";
+import { createDistantCampSmoke, updateDistantCampSmoke, type DistantCampSmokeRefs } from "./distantCampSmoke.js";
+import { createSnowDrifts } from "./snowDrifts.js";
+import { createRavenPerch, updateRavenPerch, type RavenPerchRefs } from "./ravenPerch.js";
+import { createFrostRime, updateFrostRime, type FrostRimeRefs } from "./frostRime.js";
+import { createWindowGlow, updateWindowGlow, type WindowGlowRefs } from "./windowGlow.js";
+import { createPineNeedles, updatePineNeedles, type PineNeedleRefs } from "./pineNeedles.js";
+import { createSignpostSnowCaps } from "./signpostSnow.js";
+import { createChimneySparks, updateChimneySparks, type ChimneySparkRefs } from "./chimneySparks.js";
+import { createFenceFrostLace, updateFenceFrostLace, type FenceFrostRefs } from "./fenceFrost.js";
+import { createCreekSteam, updateCreekSteam, type CreekSteamRefs } from "./creekSteam.js";
+import { createPackTracks } from "./packTracks.js";
+import { createRopeSway, updateRopeSway, type RopeSwayRefs } from "./ropeSway.js";
+import { createRooftopSnow } from "./rooftopSnow.js";
+import { createPuddleFreeze, updatePuddleFreeze, type PuddleFreezeRefs } from "./puddleFreeze.js";
+import { createHangingMeat, updateHangingMeat, type HangingMeatRefs } from "./hangingMeat.js";
+import { createCandleSmoke, updateCandleSmoke, type CandleSmokeRefs } from "./candleSmoke.js";
+import { createRoofSnowSlide, updateRoofSnowSlide, type RoofSnowSlideRefs } from "./roofSnowSlide.js";
+import { createSignFrost, updateSignFrost, type SignFrostRefs } from "./signFrost.js";
+import { createWindowMoths, updateWindowMoths, type WindowMothRefs } from "./windowMoths.js";
+import { createBannerSnowDust, updateBannerSnowDust, type BannerSnowDustRefs } from "./bannerSnowDust.js";
+import { createCorniceDrip, updateCorniceDrip, type CorniceDripRefs } from "./corniceDrip.js";
+import { createHubBell, updateHubBell, type HubBellRefs } from "./hubBell.js";
+import { createSnowpackSettle, updateSnowpackSettle, type SnowpackSettleRefs } from "./snowpackSettle.js";
+import { createTorchResin, updateTorchResin, type TorchResinRefs } from "./torchResin.js";
+import { createLakeShore, updateLakeShore, type LakeShoreRefs } from "./lakeShore.js";
+import { createPineConeDrop, updatePineConeDrop, type PineConeDropRefs } from "./pineConeDrop.js";
+import { createWagonCreak, updateWagonCreak, type WagonCreakRefs } from "./wagonCreak.js";
+import { createCavernDrip, updateCavernDrip, type CavernDripRefs } from "./cavernDrip.js";
+import { createSledDogs, updateSledDogs, type SledDogRefs } from "./sledDogs.js";
+import { createWatchtowerShutters, updateWatchtowerShutters, type WatchtowerShutterRefs } from "./watchtowerShutter.js";
+import { createSnowDriftHiss, updateSnowDriftHiss, type SnowDriftHissRefs } from "./snowDriftHiss.js";
+import { createSnowmeltDrip, updateSnowmeltDrip, type SnowmeltDripRefs } from "./snowmeltDrip.js";
+import { createRiftSpores, updateRiftSpores, type RiftSporeRefs } from "./riftSpores.js";
+import { createCrevasseBreath, updateCrevasseBreath, type CrevasseBreathRefs } from "./crevasseBreath.js";
+import { createLakeFrostBloom, updateLakeFrostBloom, type LakeFrostBloomRefs } from "./lakeFrostBloom.js";
+import { initFlagSnapStates, updateFlagSnapGust, type FlagSnapState } from "./flagSnapGust.js";
+import { createForgeBellows, updateForgeBellows, type ForgeBellowsRefs } from "./forgeBellows.js";
+import { createRiftCrystalHum, updateRiftCrystalHum, type RiftCrystalHumRefs } from "./riftCrystalHum.js";
+import { createSnowOwl, updateSnowOwl, type SnowOwlRefs } from "./snowOwl.js";
+import { createHubCart, updateHubCart, type HubCartRefs } from "./hubCart.js";
+import { createDeepRiftPulse, updateDeepRiftPulse, type DeepRiftPulseRefs } from "./deepRiftPulse.js";
+import { createPineSnowDump, updatePineSnowDump, type PineSnowDumpRefs } from "./pineSnowDump.js";
+import { createHubWell, updateHubWell, type HubWellRefs } from "./hubWell.js";
+import { createAuroraSnowGlitter, updateAuroraSnowGlitter, type AuroraSnowGlitterRefs } from "./auroraSnowGlitter.js";
+import { createFrostmereGate, updateFrostmereGate, type FrostmereGateRefs } from "./frostmereGate.js";
+import { createTavernKettle, updateTavernKettle, type TavernKettleRefs } from "./tavernKettle.js";
+import { createGlacierIceShelf, updateGlacierIceShelf, type GlacierIceShelfRefs } from "./glacierIceShelf.js";
+import { createHubChickens, updateHubChickens, type HubChickenRefs } from "./hubChicken.js";
+import { createHubBroom, updateHubBroom, type HubBroomRefs } from "./hubBroom.js";
+import { createLakeFishHole, updateLakeFishHole, type LakeFishHoleRefs } from "./lakeFishHole.js";
+import { createWatchtowerHorn, updateWatchtowerHorn, type WatchtowerHornRefs } from "./watchtowerHorn.js";
+import { createHubWashbasin, updateHubWashbasin, type HubWashbasinRefs } from "./hubWashbasin.js";
+import { createPineWoodpecker, updatePineWoodpecker, type PineWoodpeckerRefs } from "./pineWoodpecker.js";
+import { createRiftIceChime, updateRiftIceChime, type RiftIceChimeRefs } from "./riftIceChime.js";
+import { createHubLaundry, updateHubLaundry, type HubLaundryRefs } from "./hubLaundry.js";
+import { createGlacierIceAxe, updateGlacierIceAxe, type GlacierIceAxeRefs } from "./glacierIceAxe.js";
+import { createOutskirtsSledBell, updateOutskirtsSledBell, type OutskirtsSledBellRefs } from "./outskirtsSledBell.js";
+import { createHubSpiceRack, updateHubSpiceRack, type HubSpiceRackRefs } from "./hubSpiceRack.js";
+import { createLakeSeal, updateLakeSeal, type LakeSealRefs } from "./lakeSeal.js";
+import { createRiftGlyphPulse, updateRiftGlyphPulse, type RiftGlyphPulseRefs } from "./riftGlyphPulse.js";
+import { createHubChoppingBlock, updateHubChoppingBlock, type HubChoppingBlockRefs } from "./hubChoppingBlock.js";
+import { createGlacierSnowBridge, updateGlacierSnowBridge, type GlacierSnowBridgeRefs } from "./glacierSnowBridge.js";
+import { createFrostmereRavenCaw, updateFrostmereRavenCaw, type FrostmereRavenCawRefs } from "./frostmereRavenCaw.js";
+import { createHubGrindstone, updateHubGrindstone, type HubGrindstoneRefs } from "./hubGrindstone.js";
+import { createLakeIceSkate, updateLakeIceSkate, type LakeIceSkateRefs } from "./lakeIceSkate.js";
+import { createRiftVoidWhisper, updateRiftVoidWhisper, type RiftVoidWhisperRefs } from "./riftVoidWhisper.js";
+import { createHubAnvil, updateHubAnvil, type HubAnvilRefs } from "./hubAnvil.js";
+import { createGlacierWindChime, updateGlacierWindChime, type GlacierWindChimeRefs } from "./glacierWindChime.js";
+import { createOutskirtsWolfHowl, updateOutskirtsWolfHowl, type OutskirtsWolfHowlRefs } from "./outskirtsWolfHowl.js";
+import { createHubBarrel, updateHubBarrel, type HubBarrelRefs } from "./hubBarrel.js";
+import { createLakeSnowman, updateLakeSnowman, type LakeSnowmanRefs } from "./lakeSnowman.js";
+import { createRiftCrystalCrack, updateRiftCrystalCrack, type RiftCrystalCrackRefs } from "./riftCrystalCrack.js";
+import { createHubDoorKnocker, updateHubDoorKnocker, type HubDoorKnockerRefs } from "./hubDoorKnocker.js";
+import { createGlacierFlagSnap, updateGlacierFlagSnap, type GlacierFlagSnapRefs } from "./glacierFlagSnap.js";
+import { createOutskirtsCampfire, updateOutskirtsCampfire, type OutskirtsCampfireRefs } from "./outskirtsCampfire.js";
+import { createHubHangingLantern, updateHubHangingLantern, type HubHangingLanternRefs } from "./hubHangingLantern.js";
+import { createLakeIceSaw, updateLakeIceSaw, type LakeIceSawRefs } from "./lakeIceSaw.js";
+import { createRiftMothSwarm, updateRiftMothSwarm, type RiftMothSwarmRefs } from "./riftMothSwarm.js";
+import { createHubWaterTrough, updateHubWaterTrough, type HubWaterTroughRefs } from "./hubWaterTrough.js";
+import { createGlacierPickaxe, updateGlacierPickaxe, type GlacierPickaxeRefs } from "./glacierPickaxe.js";
+import { createOutskirtsCrowFlap, updateOutskirtsCrowFlap, type OutskirtsCrowFlapRefs } from "./outskirtsCrowFlap.js";
+import { createHubBootRack, updateHubBootRack, type HubBootRackRefs } from "./hubBootRack.js";
+import { createLakeReedRustle, updateLakeReedRustle, type LakeReedRustleRefs } from "./lakeReedRustle.js";
+import { createRiftAshFall, updateRiftAshFall, type RiftAshFallRefs } from "./riftAshFall.js";
 
 const FLARE =
   "https://raw.githubusercontent.com/BabylonJS/Babylon.js/master/Playground/textures/flare.png";
@@ -146,10 +236,15 @@ function buildHubProps(scene: Scene, stoneMat: StandardMaterial) {
     const pole = MeshBuilder.CreateCylinder(`bannerPole_${x}`, { height: 4.5, diameter: 0.12 }, scene);
     pole.position = new Vector3(x, 2.25, z);
     pole.material = matMetal(scene, `poleMat_${x}`, "#6a5030", 0.1);
+    // Pivot at hang point so freeze-stiff sway reads from the top
+    const pivot = new TransformNode(`bannerPivot_${x}`, scene);
+    pivot.position = new Vector3(x + 0.35, 4.05, z);
+    pivot.rotation.y = ry;
     const cloth = MeshBuilder.CreateBox(`banner_${x}`, { width: 0.08, height: 1.8, depth: 1.1 }, scene);
-    cloth.position = new Vector3(x + 0.35, 3.2, z);
-    cloth.rotation.y = ry;
+    cloth.parent = pivot;
+    cloth.position = new Vector3(0, -0.85, 0);
     cloth.material = bannerMat;
+    cloth.metadata = { frozenBanner: true };
   }
 
   for (let i = 0; i < 4; i++) {
@@ -460,6 +555,12 @@ export function buildEnvironmentExtras(
     embers.direction2 = new Vector3(0.2, 2, 0.2);
     embers.start();
 
+    // Wind-blown spark trail from each pillar torch
+    createEmberDrift(scene, `torchEmberDrift_${i}`, new Vector3(px, 5.3, pz), {
+      rate: 8,
+      wind: new Vector3(0.9 + i * 0.15, 0.2, (i % 2 === 0 ? 1 : -1) * 0.5),
+    });
+
     // Soft woodsmoke rising from the hub braziers
     const smoke = new ParticleSystem(`torchSmoke_${i}`, 80, scene);
     smoke.particleTexture = new Texture(FLARE, scene);
@@ -581,6 +682,11 @@ export function buildEnvironmentExtras(
   buildRuins(scene, stoneMat, snowMat, shadowGen);
   buildGlacierRidge(scene, stoneMat, snowMat, shadowGen);
   buildParallaxMountains(scene);
+  createSledTracks(scene);
+  createSnowDrifts(scene, snowMat);
+  createSignpostSnowCaps(scene, snowMat);
+  createPackTracks(scene);
+  createRooftopSnow(scene, snowMat);
 }
 
 interface ParallaxPeak {
@@ -730,15 +836,103 @@ export interface WorldAnimRefs {
   auroraMeshes: Mesh[];
   pineCrowns: Mesh[];
   torchFlames: Mesh[];
+  torchLights: PointLight[];
   lanternPivots: TransformNode[];
+  lanternLights: PointLight[];
+  bannerPivots: TransformNode[];
   weather: WeatherRefs;
   riftLightning: RiftLightningRefs;
   riftDeepMist: ParticleSystem | null;
   breathFog: ParticleSystem | null;
+  shoulderSnow: ParticleSystem | null;
   parallaxPeaks: ParallaxPeak[];
   lakeSheenMat: StandardMaterial | null;
   lakeMat: StandardMaterial | null;
   lakeRipples: LakeRippleRefs | null;
+  wildlife: WildlifeRefs | null;
+  fireMoths: FireMothRefs | null;
+  icicleDrip: IcicleDripRefs | null;
+  campSmoke: DistantCampSmokeRefs | null;
+  ravens: RavenPerchRefs | null;
+  frostRime: FrostRimeRefs | null;
+  windowGlow: WindowGlowRefs | null;
+  pineNeedles: PineNeedleRefs | null;
+  chimneySparks: ChimneySparkRefs | null;
+  fenceFrost: FenceFrostRefs | null;
+  creekSteam: CreekSteamRefs | null;
+  ropeSway: RopeSwayRefs | null;
+  puddleFreeze: PuddleFreezeRefs | null;
+  hangingMeat: HangingMeatRefs | null;
+  candleSmoke: CandleSmokeRefs | null;
+  roofSnowSlide: RoofSnowSlideRefs | null;
+  signFrost: SignFrostRefs | null;
+  windowMoths: WindowMothRefs | null;
+  bannerSnowDust: BannerSnowDustRefs | null;
+  corniceDrip: CorniceDripRefs | null;
+  hubBell: HubBellRefs | null;
+  snowpackSettle: SnowpackSettleRefs | null;
+  torchResin: TorchResinRefs | null;
+  lakeShore: LakeShoreRefs | null;
+  pineConeDrop: PineConeDropRefs | null;
+  wagonCreak: WagonCreakRefs | null;
+  cavernDrip: CavernDripRefs | null;
+  sledDogs: SledDogRefs | null;
+  shutters: WatchtowerShutterRefs | null;
+  snowDriftHiss: SnowDriftHissRefs | null;
+  snowmeltDrip: SnowmeltDripRefs | null;
+  riftSpores: RiftSporeRefs | null;
+  crevasseBreath: CrevasseBreathRefs | null;
+  lakeFrostBloom: LakeFrostBloomRefs | null;
+  flagSnapStates: FlagSnapState[];
+  forgeBellows: ForgeBellowsRefs | null;
+  riftCrystalHum: RiftCrystalHumRefs | null;
+  snowOwl: SnowOwlRefs | null;
+  hubCart: HubCartRefs | null;
+  deepRiftPulse: DeepRiftPulseRefs | null;
+  pineSnowDump: PineSnowDumpRefs | null;
+  hubWell: HubWellRefs | null;
+  auroraSnowGlitter: AuroraSnowGlitterRefs | null;
+  frostmereGate: FrostmereGateRefs | null;
+  tavernKettle: TavernKettleRefs | null;
+  glacierIceShelf: GlacierIceShelfRefs | null;
+  hubChickens: HubChickenRefs | null;
+  hubBroom: HubBroomRefs | null;
+  lakeFishHole: LakeFishHoleRefs | null;
+  watchtowerHorn: WatchtowerHornRefs | null;
+  hubWashbasin: HubWashbasinRefs | null;
+  pineWoodpecker: PineWoodpeckerRefs | null;
+  riftIceChime: RiftIceChimeRefs | null;
+  hubLaundry: HubLaundryRefs | null;
+  glacierIceAxe: GlacierIceAxeRefs | null;
+  outskirtsSledBell: OutskirtsSledBellRefs | null;
+  hubSpiceRack: HubSpiceRackRefs | null;
+  lakeSeal: LakeSealRefs | null;
+  riftGlyphPulse: RiftGlyphPulseRefs | null;
+  hubChoppingBlock: HubChoppingBlockRefs | null;
+  glacierSnowBridge: GlacierSnowBridgeRefs | null;
+  frostmereRavenCaw: FrostmereRavenCawRefs | null;
+  hubGrindstone: HubGrindstoneRefs | null;
+  lakeIceSkate: LakeIceSkateRefs | null;
+  riftVoidWhisper: RiftVoidWhisperRefs | null;
+  hubAnvil: HubAnvilRefs | null;
+  glacierWindChime: GlacierWindChimeRefs | null;
+  outskirtsWolfHowl: OutskirtsWolfHowlRefs | null;
+  hubBarrel: HubBarrelRefs | null;
+  lakeSnowman: LakeSnowmanRefs | null;
+  riftCrystalCrack: RiftCrystalCrackRefs | null;
+  hubDoorKnocker: HubDoorKnockerRefs | null;
+  glacierFlagSnap: GlacierFlagSnapRefs | null;
+  outskirtsCampfire: OutskirtsCampfireRefs | null;
+  hubHangingLantern: HubHangingLanternRefs | null;
+  lakeIceSaw: LakeIceSawRefs | null;
+  riftMothSwarm: RiftMothSwarmRefs | null;
+  hubWaterTrough: HubWaterTroughRefs | null;
+  glacierPickaxe: GlacierPickaxeRefs | null;
+  outskirtsCrowFlap: OutskirtsCrowFlapRefs | null;
+  hubBootRack: HubBootRackRefs | null;
+  lakeReedRustle: LakeReedRustleRefs | null;
+  riftAshFall: RiftAshFallRefs | null;
+  lastAmbienceT: number;
   playerX: number;
   playerZ: number;
   playerY: number;
@@ -751,15 +945,103 @@ export function createWorldRefs(scene: Scene): WorldAnimRefs {
     auroraMeshes: [],
     pineCrowns: [],
     torchFlames: [],
+    torchLights: [],
     lanternPivots: [],
+    lanternLights: [],
+    bannerPivots: [],
     weather: createWeatherSystems(scene),
     riftLightning: createRiftLightning(scene),
     riftDeepMist: null,
     breathFog: null,
+    shoulderSnow: null,
     parallaxPeaks: [],
     lakeSheenMat: null,
     lakeMat: null,
     lakeRipples: null,
+    wildlife: null,
+    fireMoths: null,
+    icicleDrip: null,
+    campSmoke: null,
+    ravens: null,
+    frostRime: null,
+    windowGlow: null,
+    pineNeedles: null,
+    chimneySparks: null,
+    fenceFrost: null,
+    creekSteam: null,
+    ropeSway: null,
+    puddleFreeze: null,
+    hangingMeat: null,
+    candleSmoke: null,
+    roofSnowSlide: null,
+    signFrost: null,
+    windowMoths: null,
+    bannerSnowDust: null,
+    corniceDrip: null,
+    hubBell: null,
+    snowpackSettle: null,
+    torchResin: null,
+    lakeShore: null,
+    pineConeDrop: null,
+    wagonCreak: null,
+    cavernDrip: null,
+    sledDogs: null,
+    shutters: null,
+    snowDriftHiss: null,
+    snowmeltDrip: null,
+    riftSpores: null,
+    crevasseBreath: null,
+    lakeFrostBloom: null,
+    flagSnapStates: [],
+    forgeBellows: null,
+    riftCrystalHum: null,
+    snowOwl: null,
+    hubCart: null,
+    deepRiftPulse: null,
+    pineSnowDump: null,
+    hubWell: null,
+    auroraSnowGlitter: null,
+    frostmereGate: null,
+    tavernKettle: null,
+    glacierIceShelf: null,
+    hubChickens: null,
+    hubBroom: null,
+    lakeFishHole: null,
+    watchtowerHorn: null,
+    hubWashbasin: null,
+    pineWoodpecker: null,
+    riftIceChime: null,
+    hubLaundry: null,
+    glacierIceAxe: null,
+    outskirtsSledBell: null,
+    hubSpiceRack: null,
+    lakeSeal: null,
+    riftGlyphPulse: null,
+    hubChoppingBlock: null,
+    glacierSnowBridge: null,
+    frostmereRavenCaw: null,
+    hubGrindstone: null,
+    lakeIceSkate: null,
+    riftVoidWhisper: null,
+    hubAnvil: null,
+    glacierWindChime: null,
+    outskirtsWolfHowl: null,
+    hubBarrel: null,
+    lakeSnowman: null,
+    riftCrystalCrack: null,
+    hubDoorKnocker: null,
+    glacierFlagSnap: null,
+    outskirtsCampfire: null,
+    hubHangingLantern: null,
+    lakeIceSaw: null,
+    riftMothSwarm: null,
+    hubWaterTrough: null,
+    glacierPickaxe: null,
+    outskirtsCrowFlap: null,
+    hubBootRack: null,
+    lakeReedRustle: null,
+    riftAshFall: null,
+    lastAmbienceT: 0,
     playerX: 0,
     playerZ: 0,
     playerY: 0,
@@ -770,18 +1052,122 @@ export function createWorldRefs(scene: Scene): WorldAnimRefs {
 
 export function finalizeWorldRefs(scene: Scene, refs: WorldAnimRefs): WorldAnimRefs {
   refs.auroraMeshes = scene.meshes.filter((m) => m.name.startsWith("aurora_")) as Mesh[];
-  refs.torchFlames = scene.meshes.filter((m) => m.name.startsWith("flame_")) as Mesh[];
-  refs.lanternPivots = scene.transformNodes.filter((n) => n.name.startsWith("lanternPivot_"));
+  refs.torchFlames = scene.meshes
+    .filter((m) => m.name.startsWith("flame_"))
+    .sort((a, b) => a.name.localeCompare(b.name)) as Mesh[];
+  refs.torchLights = scene.lights
+    .filter((l) => l.name.startsWith("torchLight_"))
+    .sort((a, b) => a.name.localeCompare(b.name)) as PointLight[];
+  refs.lanternPivots = scene.transformNodes
+    .filter((n) => n.name.startsWith("lanternPivot_"))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  refs.lanternLights = scene.lights
+    .filter((l) => l.name.startsWith("lanternLight_"))
+    .sort((a, b) => a.name.localeCompare(b.name)) as PointLight[];
+  refs.bannerPivots = scene.transformNodes.filter((n) => n.name.startsWith("bannerPivot_"));
   refs.riftDeepMist = (scene.metadata?.riftDeepMist as ParticleSystem | undefined) ?? null;
   refs.parallaxPeaks = (scene.metadata?.parallaxPeaks as ParallaxPeak[] | undefined) ?? [];
   refs.lakeSheenMat = (scene.metadata?.lakeSheenMat as StandardMaterial | undefined) ?? null;
   refs.lakeMat = (scene.metadata?.lakeMat as StandardMaterial | undefined) ?? null;
   refs.breathFog = createBreathFog(scene);
+  refs.shoulderSnow = createShoulderSnow(scene);
   refs.lakeRipples = createLakeRipples(scene);
+  refs.wildlife = createWildlife(scene);
+  refs.fireMoths = createFireMoths(scene);
+  refs.icicleDrip = createIcicleDrip(scene);
+  refs.campSmoke = createDistantCampSmoke(scene);
+  refs.ravens = createRavenPerch(scene);
+  refs.frostRime = createFrostRime(scene);
+  refs.windowGlow = createWindowGlow(scene);
+  refs.pineNeedles = createPineNeedles(scene);
+  refs.chimneySparks = createChimneySparks(scene);
+  refs.fenceFrost = createFenceFrostLace(scene);
+  refs.creekSteam = createCreekSteam(scene);
+  refs.ropeSway = createRopeSway(scene);
+  refs.puddleFreeze = createPuddleFreeze(scene);
+  refs.hangingMeat = createHangingMeat(scene);
+  refs.candleSmoke = createCandleSmoke(scene);
+  refs.roofSnowSlide = createRoofSnowSlide(scene);
+  refs.signFrost = createSignFrost(scene);
+  refs.windowMoths = createWindowMoths(scene);
+  refs.bannerSnowDust = createBannerSnowDust(scene, refs.bannerPivots);
+  refs.corniceDrip = createCorniceDrip(scene);
+  refs.hubBell = createHubBell(scene);
+  refs.snowpackSettle = createSnowpackSettle(scene);
+  refs.torchResin = createTorchResin(scene, refs.torchFlames, refs.torchLights);
+  refs.lakeShore = createLakeShore(scene);
+  refs.pineConeDrop = createPineConeDrop(scene);
+  refs.wagonCreak = createWagonCreak(scene);
+  refs.cavernDrip = createCavernDrip(scene);
+  refs.sledDogs = createSledDogs(scene);
+  refs.shutters = createWatchtowerShutters(scene);
+  refs.snowDriftHiss = createSnowDriftHiss(scene);
+  refs.snowmeltDrip = createSnowmeltDrip(scene);
+  refs.riftSpores = createRiftSpores(scene);
+  refs.crevasseBreath = createCrevasseBreath(scene);
+  refs.lakeFrostBloom = createLakeFrostBloom(scene);
+  refs.flagSnapStates = initFlagSnapStates(refs.bannerPivots);
+  refs.forgeBellows = createForgeBellows(scene);
+  refs.riftCrystalHum = createRiftCrystalHum(scene);
+  refs.snowOwl = createSnowOwl(scene);
+  refs.hubCart = createHubCart(scene);
+  refs.deepRiftPulse = createDeepRiftPulse(scene);
+  refs.pineSnowDump = createPineSnowDump(scene);
+  refs.hubWell = createHubWell(scene);
+  refs.auroraSnowGlitter = createAuroraSnowGlitter(scene);
+  refs.frostmereGate = createFrostmereGate(scene);
+  refs.tavernKettle = createTavernKettle(scene);
+  refs.glacierIceShelf = createGlacierIceShelf(scene);
+  refs.hubChickens = createHubChickens(scene);
+  refs.hubBroom = createHubBroom(scene);
+  refs.lakeFishHole = createLakeFishHole(scene);
+  refs.watchtowerHorn = createWatchtowerHorn(scene);
+  refs.hubWashbasin = createHubWashbasin(scene);
+  refs.pineWoodpecker = createPineWoodpecker(scene);
+  refs.riftIceChime = createRiftIceChime(scene);
+  refs.hubLaundry = createHubLaundry(scene);
+  refs.glacierIceAxe = createGlacierIceAxe(scene);
+  refs.outskirtsSledBell = createOutskirtsSledBell(scene);
+  refs.hubSpiceRack = createHubSpiceRack(scene);
+  refs.lakeSeal = createLakeSeal(scene);
+  refs.riftGlyphPulse = createRiftGlyphPulse(scene);
+  refs.hubChoppingBlock = createHubChoppingBlock(scene);
+  refs.glacierSnowBridge = createGlacierSnowBridge(scene);
+  refs.frostmereRavenCaw = createFrostmereRavenCaw(scene);
+  refs.hubGrindstone = createHubGrindstone(scene);
+  refs.lakeIceSkate = createLakeIceSkate(scene);
+  refs.riftVoidWhisper = createRiftVoidWhisper(scene);
+  refs.hubAnvil = createHubAnvil(scene);
+  refs.glacierWindChime = createGlacierWindChime(scene);
+  refs.outskirtsWolfHowl = createOutskirtsWolfHowl(scene);
+  refs.hubBarrel = createHubBarrel(scene);
+  refs.lakeSnowman = createLakeSnowman(scene);
+  refs.riftCrystalCrack = createRiftCrystalCrack(scene);
+  refs.hubDoorKnocker = createHubDoorKnocker(scene);
+  refs.glacierFlagSnap = createGlacierFlagSnap(scene);
+  refs.outskirtsCampfire = createOutskirtsCampfire(scene);
+  refs.hubHangingLantern = createHubHangingLantern(scene);
+  refs.lakeIceSaw = createLakeIceSaw(scene);
+  refs.riftMothSwarm = createRiftMothSwarm(scene);
+  refs.hubWaterTrough = createHubWaterTrough(scene);
+  refs.glacierPickaxe = createGlacierPickaxe(scene);
+  refs.outskirtsCrowFlap = createOutskirtsCrowFlap(scene);
+  refs.hubBootRack = createHubBootRack(scene);
+  refs.lakeReedRustle = createLakeReedRustle(scene);
+  refs.riftAshFall = createRiftAshFall(scene);
   return refs;
 }
 
-export function updateWorldAmbience(scene: Scene, refs: WorldAnimRefs, t: number, blizzardSurge = false) {
+export function updateWorldAmbience(
+  scene: Scene,
+  refs: WorldAnimRefs,
+  t: number,
+  blizzardSurge = false,
+  auroraEvent = false,
+) {
+  const dtMs = refs.lastAmbienceT > 0 ? Math.min(50, t - refs.lastAmbienceT) : 16;
+  refs.lastAmbienceT = t;
+
   updateWeather(scene, refs.weather, refs.playerX, refs.playerZ, t, blizzardSurge);
   updateRiftLightning(scene, refs.riftLightning, refs.playerZ, t);
 
@@ -805,14 +1191,389 @@ export function updateWorldAmbience(scene: Scene, refs: WorldAnimRefs, t: number
     );
   }
 
-  // Wet ice shimmer — specular “glint” pulse on the lake
+  if (refs.shoulderSnow) {
+    updateShoulderSnow(
+      refs.shoulderSnow,
+      refs.playerX,
+      refs.playerY,
+      refs.playerZ,
+      refs.playerRotY,
+      refs.playerMoving,
+    );
+  }
+
+  if (refs.wildlife) {
+    updateWildlife(refs.wildlife, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.fireMoths) {
+    updateFireMoths(refs.fireMoths, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.icicleDrip) {
+    updateIcicleDrip(refs.icicleDrip, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.campSmoke) {
+    updateDistantCampSmoke(refs.campSmoke, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.ravens) {
+    updateRavenPerch(refs.ravens, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.frostRime) {
+    updateFrostRime(refs.frostRime, t);
+  }
+
+  if (refs.windowGlow) {
+    updateWindowGlow(refs.windowGlow, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.pineNeedles) {
+    const gust = blizzardSurge ? 1.6 : 1;
+    updatePineNeedles(refs.pineNeedles, refs.playerX, refs.playerZ, t, gust);
+  }
+
+  if (refs.chimneySparks) {
+    updateChimneySparks(refs.chimneySparks, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.fenceFrost) {
+    updateFenceFrostLace(refs.fenceFrost, t);
+  }
+
+  if (refs.creekSteam) {
+    updateCreekSteam(refs.creekSteam, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.ropeSway) {
+    const gust = blizzardSurge ? 1.7 : 1;
+    updateRopeSway(refs.ropeSway, t, refs.playerX, refs.playerZ, gust);
+  }
+
+  if (refs.puddleFreeze) {
+    updatePuddleFreeze(refs.puddleFreeze, t);
+  }
+
+  if (refs.hangingMeat) {
+    const gust = blizzardSurge ? 1.5 : 1;
+    updateHangingMeat(refs.hangingMeat, t, gust);
+  }
+
+  if (refs.candleSmoke) {
+    updateCandleSmoke(refs.candleSmoke, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.roofSnowSlide) {
+    updateRoofSnowSlide(refs.roofSnowSlide, t, refs.playerX, refs.playerZ, blizzardSurge);
+  }
+
+  if (refs.signFrost) {
+    updateSignFrost(refs.signFrost, t);
+  }
+
+  if (refs.windowMoths) {
+    updateWindowMoths(refs.windowMoths, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.bannerSnowDust) {
+    updateBannerSnowDust(refs.bannerSnowDust, refs.playerX, refs.playerZ, blizzardSurge);
+  }
+
+  if (refs.corniceDrip) {
+    updateCorniceDrip(refs.corniceDrip, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubBell) {
+    const nearBell = Math.hypot(refs.playerX + 5, refs.playerZ - 35) < 28;
+    const now = performance.now();
+    const tolling = nearBell && now >= refs.hubBell.nextTollVisualAt;
+    updateHubBell(refs.hubBell, t, tolling);
+  }
+
+  if (refs.snowpackSettle) {
+    updateSnowpackSettle(refs.snowpackSettle, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.torchResin) {
+    updateTorchResin(refs.torchResin, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeShore) {
+    updateLakeShore(refs.lakeShore, refs.playerX, refs.playerZ, t);
+  }
+
+  if (refs.pineConeDrop) {
+    updatePineConeDrop(refs.pineConeDrop, refs.playerX, refs.playerZ, dtMs);
+  }
+
+  if (refs.wagonCreak) {
+    updateWagonCreak(refs.wagonCreak, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.cavernDrip) {
+    updateCavernDrip(refs.cavernDrip, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.sledDogs) {
+    updateSledDogs(refs.sledDogs, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.shutters) {
+    const gust = blizzardSurge ? 1.6 : 1;
+    updateWatchtowerShutters(refs.shutters, t, refs.playerX, refs.playerZ, gust);
+  }
+
+  if (refs.snowDriftHiss) {
+    updateSnowDriftHiss(refs.snowDriftHiss, refs.playerX, refs.playerZ, blizzardSurge);
+  }
+
+  if (refs.snowmeltDrip) {
+    const nearWarmth =
+      Math.hypot(refs.playerX - HUB_CAMPFIRE.x, refs.playerZ - HUB_CAMPFIRE.z) < 14;
+    updateSnowmeltDrip(refs.snowmeltDrip, refs.playerX, refs.playerZ, nearWarmth);
+  }
+
+  if (refs.riftSpores) {
+    updateRiftSpores(refs.riftSpores, refs.playerX, refs.playerZ, t);
+  }
+
+  if (refs.crevasseBreath) {
+    updateCrevasseBreath(refs.crevasseBreath, refs.playerX, refs.playerZ, t);
+  }
+
+  if (refs.forgeBellows) {
+    updateForgeBellows(refs.forgeBellows, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftCrystalHum) {
+    updateRiftCrystalHum(refs.riftCrystalHum, refs.playerX, refs.playerZ, t);
+  }
+
+  if (refs.snowOwl) {
+    updateSnowOwl(refs.snowOwl, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubCart) {
+    updateHubCart(refs.hubCart, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.deepRiftPulse) {
+    updateDeepRiftPulse(refs.deepRiftPulse, refs.playerX, refs.playerZ, t);
+  }
+
+  if (refs.pineSnowDump) {
+    updatePineSnowDump(refs.pineSnowDump, refs.playerX, refs.playerZ, blizzardSurge);
+  }
+
+  if (refs.hubWell) {
+    updateHubWell(refs.hubWell, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.auroraSnowGlitter) {
+    updateAuroraSnowGlitter(
+      refs.auroraSnowGlitter,
+      refs.playerX,
+      refs.playerZ,
+      t,
+      auroraEvent,
+    );
+  }
+
+  if (refs.frostmereGate) {
+    const gust = 0.9 + (blizzardSurge ? 0.45 : 0) + Math.max(0, Math.sin(t * 0.0009)) * 0.25;
+    updateFrostmereGate(refs.frostmereGate, t, refs.playerX, refs.playerZ, gust);
+  }
+
+  if (refs.tavernKettle) {
+    updateTavernKettle(refs.tavernKettle, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.glacierIceShelf) {
+    updateGlacierIceShelf(refs.glacierIceShelf, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubChickens) {
+    updateHubChickens(refs.hubChickens, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubBroom) {
+    updateHubBroom(refs.hubBroom, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeFishHole) {
+    updateLakeFishHole(refs.lakeFishHole, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.watchtowerHorn) {
+    updateWatchtowerHorn(refs.watchtowerHorn, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubWashbasin) {
+    updateHubWashbasin(refs.hubWashbasin, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.pineWoodpecker) {
+    updatePineWoodpecker(refs.pineWoodpecker, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftIceChime) {
+    const gust = 0.9 + (blizzardSurge ? 0.4 : 0) + Math.max(0, Math.sin(t * 0.0009)) * 0.3;
+    updateRiftIceChime(refs.riftIceChime, t, refs.playerX, refs.playerZ, gust);
+  }
+
+  const windGust = 0.9 + (blizzardSurge ? 0.4 : 0) + Math.max(0, Math.sin(t * 0.0009)) * 0.3;
+
+  if (refs.hubLaundry) {
+    updateHubLaundry(refs.hubLaundry, t, refs.playerX, refs.playerZ, windGust);
+  }
+
+  if (refs.glacierIceAxe) {
+    updateGlacierIceAxe(refs.glacierIceAxe, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.outskirtsSledBell) {
+    updateOutskirtsSledBell(refs.outskirtsSledBell, t, refs.playerX, refs.playerZ, windGust);
+  }
+
+  if (refs.hubSpiceRack) {
+    updateHubSpiceRack(refs.hubSpiceRack, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeSeal) {
+    updateLakeSeal(refs.lakeSeal, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftGlyphPulse) {
+    updateRiftGlyphPulse(refs.riftGlyphPulse, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubChoppingBlock) {
+    updateHubChoppingBlock(refs.hubChoppingBlock, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.glacierSnowBridge) {
+    updateGlacierSnowBridge(refs.glacierSnowBridge, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.frostmereRavenCaw) {
+    updateFrostmereRavenCaw(refs.frostmereRavenCaw, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubGrindstone) {
+    updateHubGrindstone(refs.hubGrindstone, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeIceSkate) {
+    updateLakeIceSkate(refs.lakeIceSkate, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftVoidWhisper) {
+    updateRiftVoidWhisper(refs.riftVoidWhisper, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubAnvil) {
+    updateHubAnvil(refs.hubAnvil, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.glacierWindChime) {
+    updateGlacierWindChime(refs.glacierWindChime, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.outskirtsWolfHowl) {
+    updateOutskirtsWolfHowl(refs.outskirtsWolfHowl, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubBarrel) {
+    updateHubBarrel(refs.hubBarrel, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeSnowman) {
+    updateLakeSnowman(refs.lakeSnowman, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftCrystalCrack) {
+    updateRiftCrystalCrack(refs.riftCrystalCrack, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubDoorKnocker) {
+    updateHubDoorKnocker(refs.hubDoorKnocker, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.glacierFlagSnap) {
+    updateGlacierFlagSnap(refs.glacierFlagSnap, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.outskirtsCampfire) {
+    updateOutskirtsCampfire(refs.outskirtsCampfire, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubHangingLantern) {
+    updateHubHangingLantern(refs.hubHangingLantern, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeIceSaw) {
+    updateLakeIceSaw(refs.lakeIceSaw, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftMothSwarm) {
+    updateRiftMothSwarm(refs.riftMothSwarm, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubWaterTrough) {
+    updateHubWaterTrough(refs.hubWaterTrough, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.glacierPickaxe) {
+    updateGlacierPickaxe(refs.glacierPickaxe, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.outskirtsCrowFlap) {
+    updateOutskirtsCrowFlap(refs.outskirtsCrowFlap, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.hubBootRack) {
+    updateHubBootRack(refs.hubBootRack, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.lakeReedRustle) {
+    updateLakeReedRustle(refs.lakeReedRustle, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.riftAshFall) {
+    updateRiftAshFall(refs.riftAshFall, t, refs.playerX, refs.playerZ);
+  }
+
+  // Wet ice shimmer — specular “glint” pulse + aurora color bleed
   if (refs.lakeSheenMat) {
     const pulse = 0.16 + 0.1 * Math.sin(t * 0.0018);
     refs.lakeSheenMat.alpha = pulse;
-    refs.lakeSheenMat.emissiveColor = Color3.FromHexString("#a8d4f0").scale(0.06 + 0.05 * Math.sin(t * 0.0024));
+    const auroraShift = 0.5 + 0.5 * Math.sin(t * 0.00045);
+    const ice = Color3.FromHexString("#a8d4f0");
+    const aurA = Color3.FromHexString(theme.world.rift);
+    const aurB = Color3.FromHexString("#a78bfa");
+    const aurora = Color3.Lerp(aurA, aurB, auroraShift);
+    refs.lakeSheenMat.emissiveColor = Color3.Lerp(ice, aurora, 0.35 + 0.2 * Math.sin(t * 0.0007))
+      .scale(0.08 + 0.07 * Math.sin(t * 0.0024));
   }
+
+  if (refs.lakeFrostBloom) {
+    const sheenBoost = refs.lakeSheenMat ? { alpha: refs.lakeSheenMat.alpha } : undefined;
+    updateLakeFrostBloom(refs.lakeFrostBloom, refs.playerX, refs.playerZ, sheenBoost);
+    if (sheenBoost && refs.lakeSheenMat) {
+      refs.lakeSheenMat.alpha = sheenBoost.alpha;
+    }
+  }
+
   if (refs.lakeMat) {
     refs.lakeMat.specularPower = 200 + 60 * (0.5 + 0.5 * Math.sin(t * 0.0011));
+    // Soft aurora tint in the ice specular response
+    const shift = 0.5 + 0.5 * Math.sin(t * 0.0004);
+    const cold = Color3.FromHexString("#e8f4ff");
+    const aur = Color3.Lerp(Color3.FromHexString("#b8e8f8"), Color3.FromHexString("#c8b8f0"), shift);
+    refs.lakeMat.specularColor = Color3.Lerp(cold, aur, 0.4);
+    refs.lakeMat.emissiveColor = aur.scale(0.04 + 0.03 * Math.sin(t * 0.00055));
   }
 
   for (const p of refs.parallaxPeaks) {
@@ -824,30 +1585,39 @@ export function updateWorldAmbience(scene: Scene, refs: WorldAnimRefs, t: number
     const mat = mesh.material as StandardMaterial;
     if (!mat) return;
     const meta = mesh.metadata as {
-      baseX: number; baseY: number; baseZ: number; baseRotY: number; tint: string;
+      baseX: number; baseY: number; baseZ: number;
+      baseRotX?: number; baseRotY: number; tint: string;
     } | undefined;
     const baseY = meta?.baseY ?? 48 + i * 6;
     const baseX = meta?.baseX ?? mesh.position.x;
     const baseZ = meta?.baseZ ?? mesh.position.z;
+    const baseRotX = meta?.baseRotX ?? mesh.rotation.x;
     const baseRotY = meta?.baseRotY ?? 0;
     const tint = meta?.tint ?? theme.world.rift;
 
-    // Curtain sway — lateral drift, yaw, width pulse, cyan↔violet drift
+    // Curtain sway — deep folds: lateral drift, yaw/roll, width pulse, cyan↔violet
     const sway = Math.sin(t * 0.00055 + i * 1.1);
-    const yaw = Math.sin(t * 0.0004 + i * 0.7) * 0.18;
-    mesh.position.x = baseX + sway * (6 + i * 2);
-    mesh.position.y = baseY + Math.sin(t * 0.0005 + i) * 2.2;
-    mesh.position.z = baseZ + Math.cos(t * 0.00035 + i) * 3;
+    const fold = Math.sin(t * 0.0009 + i * 2.3);
+    const yaw = Math.sin(t * 0.0004 + i * 0.7) * 0.22;
+    const roll = Math.sin(t * 0.00065 + i * 1.4) * 0.08;
+    const pitch = Math.sin(t * 0.0005 + i * 0.9) * 0.05;
+    mesh.position.x = baseX + sway * (8 + i * 2.5) + fold * 2.2;
+    mesh.position.y = baseY + Math.sin(t * 0.0005 + i) * 2.8 + fold * 1.1;
+    mesh.position.z = baseZ + Math.cos(t * 0.00035 + i) * 4;
+    mesh.rotation.x = baseRotX + pitch;
     mesh.rotation.y = baseRotY + yaw;
-    mesh.scaling.x = 1 + Math.sin(t * 0.0007 + i * 0.9) * 0.08;
-    mesh.scaling.y = 1 + Math.cos(t * 0.0006 + i) * 0.05;
+    mesh.rotation.z = roll;
+    mesh.scaling.x = 1 + Math.sin(t * 0.0007 + i * 0.9) * 0.12 + fold * 0.04;
+    mesh.scaling.y = 1 + Math.cos(t * 0.0006 + i) * 0.08;
 
-    const pulse = 0.22 + i * 0.06 + Math.sin(t * 0.0008 + i * 1.2) * 0.1;
-    mat.alpha = Math.max(0.12, pulse);
+    const pulse = 0.2 + i * 0.06 + Math.sin(t * 0.0008 + i * 1.2) * 0.12 + fold * 0.04;
+    mat.alpha = Math.max(0.1, Math.min(0.48, pulse));
     const shift = 0.5 + 0.5 * Math.sin(t * 0.00045 + i * 2.1);
     const a = Color3.FromHexString(tint);
     const b = Color3.FromHexString(i === 1 ? "#a78bfa" : "#4dd0e1");
-    mat.emissiveColor = Color3.Lerp(a, b, shift).scale(0.2 + i * 0.05);
+    const c = Color3.FromHexString(i === 2 ? "#c4b5fd" : "#67e8f9");
+    mat.emissiveColor = Color3.Lerp(Color3.Lerp(a, b, shift), c, 0.15 + fold * 0.1)
+      .scale(0.2 + i * 0.05 + Math.abs(fold) * 0.04);
   });
 
   if (refs.lakeRipples) {
@@ -862,15 +1632,64 @@ export function updateWorldAmbience(scene: Scene, refs: WorldAnimRefs, t: number
   refs.torchFlames.forEach((flame, i) => {
     const mat = flame.material as StandardMaterial;
     if (!mat) return;
-    const pulse = 0.85 + Math.sin(t * 0.008 + i * 1.7) * 0.15;
-    mat.emissiveColor = Color3.FromHexString("#ff9944").scale(pulse);
-    flame.scaling.setAll(0.9 + Math.sin(t * 0.01 + i) * 0.12);
+    // Shared phase drives flame mesh + point light together
+    const flicker =
+      0.82
+      + Math.sin(t * 0.008 + i * 1.7) * 0.12
+      + Math.sin(t * 0.021 + i * 3.1) * 0.06
+      + Math.sin(t * 0.047 + i) * 0.04;
+    mat.emissiveColor = Color3.FromHexString("#ff9944").scale(flicker);
+    flame.scaling.setAll(0.88 + flicker * 0.18);
+    const light = refs.torchLights[i];
+    if (light) {
+      light.intensity = 0.75 + flicker * 0.55;
+      light.diffuse = Color3.FromHexString(flicker > 1.0 ? "#ffc080" : "#ffb070");
+    }
   });
 
   refs.lanternPivots.forEach((pivot, i) => {
-    const sway = Math.sin(t * 0.0022 + i * 1.9) * 0.14;
-    const swayZ = Math.cos(t * 0.0017 + i * 1.3) * 0.08;
-    pivot.rotation.z = sway;
+    // Watchtower lamp sway — deeper pendulum + gust kicks in blizzard
+    const gust = blizzardSurge ? 1.85 : 1;
+    const sway =
+      Math.sin(t * 0.0022 + i * 1.9) * 0.18 * gust
+      + Math.sin(t * 0.0055 + i * 3.1) * 0.05 * gust;
+    const swayZ =
+      Math.cos(t * 0.0017 + i * 1.3) * 0.11 * gust
+      + Math.sin(t * 0.004 + i * 2.4) * 0.04 * gust;
+    // Occasional wind catch — sharp kick then settle
+    const catchWind = Math.sin(t * 0.00055 + i * 0.8) > 0.93 ? 0.07 * gust : 0;
+    pivot.rotation.z = sway + catchWind;
     pivot.rotation.x = swayZ;
+    pivot.rotation.y = Math.sin(t * 0.0011 + i) * 0.04 * gust;
+    const lamp = refs.lanternLights[i];
+    if (lamp) {
+      const flicker =
+        0.65
+        + Math.sin(t * 0.006 + i * 2.2) * 0.1
+        + Math.sin(t * 0.019 + i * 1.4) * 0.06
+        + Math.abs(sway) * 0.15;
+      lamp.intensity = flicker * (blizzardSurge ? 0.85 : 1);
+      lamp.diffuse = Color3.FromHexString(flicker > 0.85 ? "#ffc878" : "#ffb060");
+    }
   });
+
+  // Hub flags — frozen sway + sharp cloth snap gusts
+  if (refs.flagSnapStates.length > 0) {
+    updateFlagSnapGust(
+      refs.bannerPivots,
+      refs.flagSnapStates,
+      t,
+      refs.playerX,
+      refs.playerZ,
+      blizzardSurge,
+    );
+  } else {
+    refs.bannerPivots.forEach((pivot, i) => {
+      const base = Math.sin(t * 0.0009 + i * 2.1) * 0.055;
+      const catchIce = Math.sin(t * 0.00035 + i) > 0.92 ? 0.025 : 0;
+      const gust = Math.sin(t * 0.0018 + i * 0.7) * 0.02;
+      pivot.rotation.z = base + catchIce + gust;
+      pivot.rotation.x = Math.cos(t * 0.0007 + i) * 0.03;
+    });
+  }
 }

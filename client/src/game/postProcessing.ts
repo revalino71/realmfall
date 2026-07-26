@@ -7,6 +7,10 @@ export interface FxPipeline {
   main: DefaultRenderingPipeline;
   ssao: SSAO2RenderingPipeline;
   applyPreset(preset: VisualPresetId): void;
+  /** Extra snow grit on the lens — 0..1 from zone/blizzard. */
+  setSnowGrit(amount: number): void;
+  /** Open-snow glare + occasional eye-blink crush — amount 0..1, blink 0..1. */
+  setSnowGlare(amount: number, blink?: number): void;
   dispose(): void;
 }
 
@@ -44,10 +48,10 @@ export function setupPostProcessing(scene: Scene, cameras: Camera[]): FxPipeline
 
   const applyPreset = (preset: VisualPresetId) => {
     const realism = preset === "realism";
-    main.bloomWeight = realism ? 0.28 : 0.32;
-    main.bloomThreshold = realism ? 0.82 : 0.78;
-    ip.contrast = realism ? 1.12 : 1.08;
-    ip.exposure = realism ? 1.06 : 1.08;
+    main.bloomWeight = realism ? 0.2 : 0.32;
+    main.bloomThreshold = realism ? 0.88 : 0.78;
+    ip.contrast = realism ? 1.18 : 1.08;
+    ip.exposure = realism ? 1.08 : 1.12;
     ip.vignetteEnabled = true;
     // Cool navy vignette — less muddy grey crush
     ip.vignetteWeight = realism ? 1.8 : 1.4;
@@ -63,10 +67,45 @@ export function setupPostProcessing(scene: Scene, cameras: Camera[]): FxPipeline
 
   applyPreset("realism");
 
+  let baseGrain = 8;
+  let grit = 0;
+  let baseBloom = 0.28;
+  let baseExposure = 1.06;
+  let baseVignette = 1.8;
+
+  const applyGrain = () => {
+    main.grainEnabled = true;
+    main.grain.intensity = baseGrain + grit * 14;
+    main.grain.animated = true;
+  };
+
   return {
     main,
     ssao,
-    applyPreset,
+    applyPreset(preset: VisualPresetId) {
+      applyPreset(preset);
+      baseGrain = preset === "realism" ? 7 : 6;
+      baseBloom = preset === "realism" ? 0.2 : 0.32;
+      baseExposure = preset === "realism" ? 1.08 : 1.12;
+      baseVignette = preset === "realism" ? 1.9 : 1.4;
+      applyGrain();
+    },
+    setSnowGrit(amount: number) {
+      grit = Math.max(0, Math.min(1, amount));
+      applyGrain();
+    },
+    setSnowGlare(amount: number, blink = 0) {
+      const g = Math.max(0, Math.min(1, amount));
+      const b = Math.max(0, Math.min(1, blink));
+      // Glare lifts bloom/exposure gently; blink crushes then recovers
+      main.bloomWeight = baseBloom + g * 0.12 - b * 0.12;
+      main.bloomThreshold = Math.max(0.62, 0.88 - g * 0.12 + b * 0.08);
+      ip.exposure = baseExposure + g * 0.12 - b * 0.45;
+      ip.vignetteWeight = baseVignette + g * 0.35 + b * 1.4;
+      ip.vignetteColor = b > 0.05
+        ? new Color4(0.08, 0.1, 0.14, 0)
+        : new Color4(0.02, 0.05, 0.12, 0);
+    },
     dispose() {
       main.dispose();
       ssao.dispose();

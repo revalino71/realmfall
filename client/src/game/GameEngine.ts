@@ -4,7 +4,7 @@ import {
   ParticleSystem, Texture, Mesh, Color4, Matrix, TransformNode,
   CubeTexture,
 } from "@babylonjs/core";
-import { theme } from "@realmfall/shared";
+import { theme, OUTSKIRTS_MIN_Z, inFrozenLake, inRiftVortexZone } from "@realmfall/shared";
 import { buildCharacter, applyCharacterColor } from "./meshes.js";
 import { createSnowGroundTexture, createStoneTexture, createSnowBumpTexture, createSnowRoughnessTexture, matMetal, matIce } from "./materials.js";
 import {
@@ -17,6 +17,7 @@ import { spawnWorldPickups, tickWorldPickups, type WorldPickupRefs } from "./wor
 import { applyVisualEnvironment, type VisualEnvironmentRefs } from "./visualEnvironment.js";
 import { loadVisualPreset, type VisualPresetId } from "./visualPreset.js";
 import { createHeatHaze } from "./heatHaze.js";
+import { createEmberDrift } from "./emberDrift.js";
 
 export interface NameplateTarget {
   sessionId: string;
@@ -41,11 +42,20 @@ export class GameEngine {
   private worldRefs!: WorldAnimRefs;
   private questGiver: QuestGiverNpc | null = null;
   private blizzardSurge = false;
+  private auroraEvent = false;
+  private nextGlareBlinkAt = 0;
+  private glareBlinkUntil = 0;
   worldPickups!: WorldPickupRefs;
   private shakeUntil = 0;
   private shakeMag = 0;
+  private shakeDuration = 160;
+  private punchUntil = 0;
+  private punchMag = 0;
+  private punchBaseRadius = 12;
+  private freezeUntil = 0;
   private locoBob = 0;
   private locoPhase = 0;
+  private snowSink = 0;
   private visualRefs!: VisualEnvironmentRefs;
   private visualPreset: VisualPresetId = loadVisualPreset();
 
@@ -119,6 +129,7 @@ export class GameEngine {
         baseX: aurora.position.x,
         baseY: aurora.position.y,
         baseZ: aurora.position.z,
+        baseRotX: aurora.rotation.x,
         baseRotY: aurora.rotation.y,
         tint: auroraTints[i],
       };
@@ -174,7 +185,7 @@ export class GameEngine {
     snowMat.roughness = 0.95;
     snowMat.microSurface = 0.08;
     snowMat.environmentIntensity = 0.85;
-    snowMat.albedoColor = Color3.FromHexString("#eef4fa");
+    snowMat.albedoColor = Color3.FromHexString("#d4e2f0");
     ground.material = snowMat;
     ground.receiveShadows = true;
     deformGround(ground);
@@ -202,10 +213,10 @@ export class GameEngine {
     platform.position.y = 0.22;
     const stoneMat = new StandardMaterial("stone", this.scene);
     stoneMat.diffuseTexture = stoneTex;
-    stoneMat.diffuseColor = Color3.FromHexString("#c8d4e4");
-    stoneMat.specularColor = Color3.FromHexString("#b8d0e8");
+    stoneMat.diffuseColor = Color3.FromHexString("#9aabbc");
+    stoneMat.specularColor = Color3.FromHexString("#a8c0d8");
     stoneMat.specularPower = 48;
-    stoneMat.emissiveColor = Color3.FromHexString("#6a90b0").scale(0.12);
+    stoneMat.emissiveColor = Color3.FromHexString("#4a6a88").scale(0.1);
     platform.material = stoneMat;
 
     const rim = MeshBuilder.CreateTorus("hubRim", { diameter: 16.4, thickness: 0.18, tessellation: 48 }, this.scene);
@@ -247,6 +258,11 @@ export class GameEngine {
     embers.direction1 = new Vector3(-0.5, 2, -0.5);
     embers.direction2 = new Vector3(0.5, 3, 0.5);
     embers.start();
+
+    createEmberDrift(this.scene, "brazierEmberDrift", new Vector3(0, 1.6, 0), {
+      rate: 18,
+      wind: new Vector3(1.4, 0.25, 0.6),
+    });
 
     // Packed snow bank ringing the hub platform
     for (let i = 0; i < 14; i++) {
@@ -396,6 +412,8 @@ export class GameEngine {
     this.worldPickups = spawnWorldPickups(this.scene);
     finalizeWorldRefs(this.scene, this.worldRefs);
     applyVisualEnvironment(this.scene, this.visualRefs, this.visualPreset);
+    this.worldRefs.weather.baseFog = this.scene.fogDensity;
+    this.scene.environmentIntensity = this.visualPreset === "realism" ? 0.82 : 0.95;
   }
 
   setEnvironmentPosition(x: number, z: number, y = 0, rotY = 0, moving = false) {
@@ -414,12 +432,18 @@ export class GameEngine {
     this.visualPreset = preset;
     applyVisualEnvironment(this.scene, this.visualRefs, preset);
     this.fxPipeline?.applyPreset(preset);
+    // Keep weather fog baseline in sync with the preset (prevents white wash)
+    this.worldRefs.weather.baseFog = this.scene.fogDensity;
     // Realism: cooler, dimmer IBL; fantasy: punchier reflections
-    this.scene.environmentIntensity = preset === "realism" ? 0.68 : 0.92;
+    this.scene.environmentIntensity = preset === "realism" ? 0.82 : 0.95;
   }
 
   setBlizzardSurge(active: boolean) {
     this.blizzardSurge = active;
+  }
+
+  setAuroraEvent(active: boolean) {
+    this.auroraEvent = active;
   }
 
   registerShadowCasters(node: TransformNode) {
@@ -485,28 +509,134 @@ export class GameEngine {
     }
   }
 
+  /** How deep the camera/boots sink into soft snow this frame (0..~0.15). */
+  getSnowSink(): number {
+    return this.snowSink;
+  }
+
   updateCameraTarget() {
+    const px = this.worldRefs.playerX;
+    const pz = this.worldRefs.playerZ;
+    const deepSnow =
+      this.locoBob > 0.01
+      && pz > OUTSKIRTS_MIN_Z
+      && !inFrozenLake(px, pz)
+      && Math.hypot(px, pz) > 11;
+    const pack = pz > 55 || px < -35 ? 1.35 : 1;
+    this.snowSink = deepSnow
+      ? Math.abs(Math.sin(this.locoPhase)) * 0.11 * this.locoBob * pack
+      : this.snowSink * 0.85;
+
     let target = this.localMesh.position.add(new Vector3(0, 1.5, 0));
     if (this.locoBob > 0.01) {
       const bobY = Math.abs(Math.sin(this.locoPhase)) * 0.1 * this.locoBob;
       const bobX = Math.sin(this.locoPhase * 2) * 0.035 * this.locoBob;
-      target = target.add(new Vector3(bobX, bobY, 0));
+      // Snowshoe sink — dip into soft pack instead of bouncing on crust
+      target = target.add(new Vector3(bobX, bobY - this.snowSink, 0));
+    } else if (this.snowSink > 0.002) {
+      target = target.add(new Vector3(0, -this.snowSink * 0.5, 0));
+    }
+    // Rift vortex — subtle inward pull + swirl on the look target
+    if (inRiftVortexZone(px, pz)) {
+      const swirl = performance.now() * 0.003;
+      const pull = 0.22 + 0.08 * Math.sin(swirl * 1.7);
+      target = target.add(new Vector3(
+        Math.cos(swirl) * pull,
+        -0.12 + Math.sin(swirl * 0.8) * 0.06,
+        Math.sin(swirl) * pull,
+      ));
+      const pullRadius = Math.max(
+        this.camera.lowerRadiusLimit ?? 6,
+        this.camera.radius - 0.035,
+      );
+      this.camera.radius += (pullRadius - this.camera.radius) * 0.08;
     }
     const now = performance.now();
     if (now < this.shakeUntil) {
-      const fade = (this.shakeUntil - now) / 160;
+      const fade = Math.max(0, (this.shakeUntil - now) / Math.max(1, this.shakeDuration));
       target = target.add(new Vector3(
         (Math.random() - 0.5) * this.shakeMag * fade,
         (Math.random() - 0.5) * this.shakeMag * 0.35 * fade,
         0,
       ));
     }
+    // Crit zoom punch — snap in then ease out
+    if (now < this.punchUntil) {
+      const u = 1 - (this.punchUntil - now) / 180;
+      const kick = this.punchMag * Math.sin(Math.min(1, u) * Math.PI);
+      this.camera.radius = Math.max(
+        this.camera.lowerRadiusLimit ?? 6,
+        this.punchBaseRadius - kick,
+      );
+    } else if (this.punchMag > 0) {
+      this.camera.radius += (this.punchBaseRadius - this.camera.radius) * 0.12;
+      if (Math.abs(this.camera.radius - this.punchBaseRadius) < 0.02) {
+        this.camera.radius = this.punchBaseRadius;
+        this.punchMag = 0;
+      }
+    }
     this.camera.setTarget(target);
+
+    // Micro hit-stop — exposure spike reads as a freeze flash
+    const ip = this.fxPipeline?.main.imageProcessing;
+    if (ip) {
+      if (now < this.freezeUntil) {
+        const u = (this.freezeUntil - now) / 70;
+        ip.exposure = 1.05 + 0.45 * Math.min(1, u);
+      } else if (ip.exposure > 1.06) {
+        ip.exposure += (1.05 - ip.exposure) * 0.35;
+      }
+    }
+
+    // Snow grit on the lens — stronger in wild cold / blizzard
+    const outskirts = pz > 42 ? Math.min(1, (pz - 42) / 30) : 0;
+    const glacier = px < -40 && pz > 45 ? 1 : 0;
+    const lake = px > 48 && pz > 40 && pz < 78 ? 0.7 : 0;
+    const rift = pz < -32 ? Math.min(1, (-pz - 32) / 28) : 0;
+    const grit = Math.min(
+      1,
+      outskirts * 0.45 + glacier * 0.75 + lake * 0.4 + rift * 0.35 + (this.blizzardSurge ? 0.55 : 0),
+    );
+    this.fxPipeline?.setSnowGrit(grit);
+
+    // Open-snow glare — capped so hub/world stay readable (was washing to white)
+    const glare = Math.min(
+      0.45,
+      outskirts * 0.28 + glacier * 0.42 + lake * 0.32 + (this.blizzardSurge ? 0.18 : 0),
+    );
+    if (glare > 0.35 && now >= this.nextGlareBlinkAt) {
+      this.glareBlinkUntil = now + 120;
+      this.nextGlareBlinkAt = now + 8000 + Math.random() * 14000;
+    } else if (glare <= 0.35 && this.nextGlareBlinkAt < now) {
+      this.nextGlareBlinkAt = now + 4000 + Math.random() * 6000;
+    }
+    let blink = 0;
+    if (now < this.glareBlinkUntil) {
+      const u = 1 - (this.glareBlinkUntil - now) / 120;
+      blink = Math.sin(Math.min(1, Math.max(0, u)) * Math.PI);
+    }
+    // Don't fight hit-stop exposure spikes
+    if (!(ip && now < this.freezeUntil)) {
+      this.fxPipeline?.setSnowGlare(glare, blink);
+    }
   }
 
   shakeCamera(magnitude = 0.12, durationMs = 160) {
     this.shakeUntil = performance.now() + durationMs;
     this.shakeMag = magnitude;
+    this.shakeDuration = durationMs;
+  }
+
+  /** Brief inward zoom punch — used for crits. */
+  punchCamera(magnitude = 1.2, durationMs = 180) {
+    this.punchBaseRadius = this.camera.radius;
+    this.punchMag = magnitude;
+    this.punchUntil = performance.now() + durationMs;
+  }
+
+  /** Tiny hit-stop flash for impact readability. */
+  freezeFrame(durationMs = 55) {
+    this.freezeUntil = Math.max(this.freezeUntil, performance.now() + durationMs);
   }
 
   projectToScreen(worldPos: Vector3): { x: number; y: number; visible: boolean } {
@@ -537,7 +667,13 @@ export class GameEngine {
     this.engine.runRenderLoop(() => {
       if (this.disposed) return;
       this.frameTime = performance.now();
-      updateWorldAmbience(this.scene, this.worldRefs, this.frameTime, this.blizzardSurge);
+      updateWorldAmbience(
+        this.scene,
+        this.worldRefs,
+        this.frameTime,
+        this.blizzardSurge,
+        this.auroraEvent,
+      );
       tickWorldPickups(this.worldPickups, this.frameTime);
       this.questGiver?.tick(this.frameTime);
       this.updateCameraTarget();

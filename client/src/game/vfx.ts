@@ -1,6 +1,6 @@
 import {
   Scene, Vector3, ParticleSystem, Texture, Color4, MeshBuilder,
-  StandardMaterial, Color3, TransformNode,
+  StandardMaterial, Color3, TransformNode, Mesh,
 } from "@babylonjs/core";
 import { theme, type Rarity } from "@realmfall/shared";
 
@@ -91,6 +91,182 @@ export function spawnFootstep(scene: Scene, pos: Vector3) {
   setTimeout(() => ps.dispose(), 500);
 }
 
+/** Thin radial frost cracks when boots break surface crust. */
+export function spawnFrostCrack(scene: Scene, pos: Vector3) {
+  const id = Date.now();
+  const mat = new StandardMaterial(`frostCrackMat_${id}`, scene);
+  mat.diffuseColor = Color3.FromHexString("#c8e4f8");
+  mat.emissiveColor = Color3.FromHexString("#a8d8f0").scale(0.45);
+  mat.alpha = 0.75;
+  mat.disableLighting = true;
+  mat.backFaceCulling = false;
+
+  const arms = 3 + Math.floor(Math.random() * 2);
+  const meshes: Mesh[] = [];
+  for (let i = 0; i < arms; i++) {
+    const ang = (i / arms) * Math.PI * 2 + Math.random() * 0.4;
+    const len = 0.18 + Math.random() * 0.22;
+    const arm = MeshBuilder.CreateBox(`frostCrack_${id}_${i}`, {
+      width: 0.025, height: 0.02, depth: len,
+    }, scene);
+    arm.position = pos.add(new Vector3(
+      Math.sin(ang) * len * 0.45,
+      0.04,
+      Math.cos(ang) * len * 0.45,
+    ));
+    arm.rotation.y = ang;
+    arm.material = mat;
+    arm.isPickable = false;
+    meshes.push(arm);
+  }
+
+  const ps = new ParticleSystem(`frostCrackDust_${id}`, 10, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(0, 0.06, 0));
+  ps.minLifeTime = 0.15;
+  ps.maxLifeTime = 0.4;
+  ps.minSize = 0.04;
+  ps.maxSize = 0.12;
+  ps.manualEmitCount = 8;
+  ps.color1 = new Color4(0.8, 0.92, 1, 0.7);
+  ps.color2 = new Color4(0.6, 0.8, 0.95, 0);
+  ps.minEmitPower = 0.2;
+  ps.maxEmitPower = 0.7;
+  ps.gravity = new Vector3(0, -0.3, 0);
+  ps.direction1 = new Vector3(-0.4, 0.2, -0.4);
+  ps.direction2 = new Vector3(0.4, 0.8, 0.4);
+  ps.blendMode = ParticleSystem.BLENDMODE_ADD;
+  ps.start();
+  setTimeout(() => ps.stop(), 40);
+  setTimeout(() => {
+    ps.dispose();
+    for (const m of meshes) m.dispose();
+    mat.dispose();
+  }, 480);
+}
+
+/** Boot kick-up spray — snow (or ice dust) flung opposite facing while running. */
+export function spawnSnowKickup(scene: Scene, pos: Vector3, rotY: number, icy = false) {
+  const backX = -Math.sin(rotY);
+  const backZ = -Math.cos(rotY);
+  const ps = new ParticleSystem(`kick_${Date.now()}_${Math.random()}`, 18, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(0, 0.08, 0));
+  ps.minEmitBox = new Vector3(-0.12, 0, -0.08);
+  ps.maxEmitBox = new Vector3(0.12, 0.05, 0.08);
+  ps.minLifeTime = 0.25;
+  ps.maxLifeTime = 0.65;
+  ps.minSize = icy ? 0.06 : 0.1;
+  ps.maxSize = icy ? 0.18 : 0.32;
+  ps.emitRate = 80;
+  ps.manualEmitCount = 14;
+  ps.color1 = icy
+    ? new Color4(0.75, 0.9, 1, 0.65)
+    : new Color4(0.95, 0.97, 1, 0.75);
+  ps.color2 = icy
+    ? new Color4(0.55, 0.75, 0.9, 0)
+    : new Color4(0.85, 0.9, 0.95, 0);
+  ps.minEmitPower = 0.6;
+  ps.maxEmitPower = 1.6;
+  ps.gravity = new Vector3(0, -0.8, 0);
+  ps.direction1 = new Vector3(backX * 0.8 - 0.25, 0.6, backZ * 0.8 - 0.25);
+  ps.direction2 = new Vector3(backX * 1.6 + 0.25, 1.5, backZ * 1.6 + 0.25);
+  ps.blendMode = ParticleSystem.BLENDMODE_STANDARD;
+  ps.start();
+  setTimeout(() => ps.stop(), 40);
+  setTimeout(() => ps.dispose(), 700);
+}
+
+/** Wider snow/ice plume kicked up behind a mounted runner. */
+export function spawnMountTrailDust(scene: Scene, pos: Vector3, rotY: number, icy = false) {
+  const backX = -Math.sin(rotY);
+  const backZ = -Math.cos(rotY);
+  const ps = new ParticleSystem(`mountTrail_${Date.now()}_${Math.random()}`, 40, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(backX * 0.55, 0.1, backZ * 0.55));
+  ps.minEmitBox = new Vector3(-0.28, 0, -0.18);
+  ps.maxEmitBox = new Vector3(0.28, 0.08, 0.18);
+  ps.minLifeTime = 0.35;
+  ps.maxLifeTime = 0.95;
+  ps.minSize = icy ? 0.1 : 0.16;
+  ps.maxSize = icy ? 0.35 : 0.55;
+  ps.emitRate = 140;
+  ps.manualEmitCount = 26;
+  ps.color1 = icy
+    ? new Color4(0.7, 0.88, 1, 0.7)
+    : new Color4(0.92, 0.95, 1, 0.8);
+  ps.color2 = icy
+    ? new Color4(0.5, 0.7, 0.85, 0)
+    : new Color4(0.8, 0.85, 0.92, 0);
+  ps.minEmitPower = 0.8;
+  ps.maxEmitPower = 2.2;
+  ps.gravity = new Vector3(0, -0.9, 0);
+  ps.direction1 = new Vector3(backX * 1.2 - 0.4, 0.5, backZ * 1.2 - 0.4);
+  ps.direction2 = new Vector3(backX * 2.4 + 0.4, 1.8, backZ * 2.4 + 0.4);
+  ps.blendMode = ParticleSystem.BLENDMODE_STANDARD;
+  ps.start();
+  setTimeout(() => ps.stop(), 50);
+  setTimeout(() => ps.dispose(), 900);
+}
+
+/** Soft snow dust ring when landing from a dodge / run stop. */
+export function spawnLandingDust(scene: Scene, pos: Vector3, icy = false) {
+  const ps = new ParticleSystem(`land_${Date.now()}_${Math.random()}`, 36, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(0, 0.06, 0));
+  ps.minEmitBox = new Vector3(-0.2, 0, -0.2);
+  ps.maxEmitBox = new Vector3(0.2, 0.05, 0.2);
+  ps.minLifeTime = 0.3;
+  ps.maxLifeTime = 0.8;
+  ps.minSize = icy ? 0.08 : 0.14;
+  ps.maxSize = icy ? 0.28 : 0.45;
+  ps.emitRate = 120;
+  ps.manualEmitCount = 28;
+  ps.color1 = icy
+    ? new Color4(0.7, 0.88, 1, 0.7)
+    : new Color4(0.95, 0.97, 1, 0.8);
+  ps.color2 = icy
+    ? new Color4(0.5, 0.7, 0.9, 0)
+    : new Color4(0.85, 0.9, 0.95, 0);
+  ps.minEmitPower = 0.5;
+  ps.maxEmitPower = 1.8;
+  ps.gravity = new Vector3(0, -0.4, 0);
+  ps.direction1 = new Vector3(-1.2, 0.4, -1.2);
+  ps.direction2 = new Vector3(1.2, 1.2, 1.2);
+  ps.blendMode = ParticleSystem.BLENDMODE_STANDARD;
+  ps.start();
+  setTimeout(() => ps.stop(), 50);
+  setTimeout(() => ps.dispose(), 900);
+}
+
+/** Short frost-breath puff from a mob snout/face. */
+export function spawnMobFrostBreath(scene: Scene, pos: Vector3, rotY: number, scale = 1) {
+  const fwdX = Math.sin(rotY);
+  const fwdZ = Math.cos(rotY);
+  const ps = new ParticleSystem(`mobBreath_${Date.now()}_${Math.random()}`, 20, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(fwdX * 0.35 * scale, 1.1 * scale, fwdZ * 0.35 * scale));
+  ps.minEmitBox = new Vector3(-0.04, -0.02, -0.04);
+  ps.maxEmitBox = new Vector3(0.04, 0.04, 0.04);
+  ps.minLifeTime = 0.35;
+  ps.maxLifeTime = 0.85;
+  ps.minSize = 0.12 * scale;
+  ps.maxSize = 0.4 * scale;
+  ps.emitRate = 60;
+  ps.manualEmitCount = 12;
+  ps.color1 = new Color4(0.8, 0.92, 1, 0.45);
+  ps.color2 = new Color4(0.55, 0.75, 0.9, 0);
+  ps.minEmitPower = 0.25;
+  ps.maxEmitPower = 0.7;
+  ps.gravity = new Vector3(0, 0.12, 0);
+  ps.direction1 = new Vector3(fwdX * 0.4 - 0.1, 0.05, fwdZ * 0.4 - 0.1);
+  ps.direction2 = new Vector3(fwdX * 1.1 + 0.1, 0.35, fwdZ * 1.1 + 0.1);
+  ps.blendMode = ParticleSystem.BLENDMODE_ADD;
+  ps.start();
+  setTimeout(() => ps.stop(), 80);
+  setTimeout(() => ps.dispose(), 1000);
+}
+
 /** Green burst on heal */
 export function spawnHealBurst(scene: Scene, pos: Vector3) {
   const ps = new ParticleSystem(`heal_${Date.now()}`, 20, scene);
@@ -113,45 +289,74 @@ export function spawnHealBurst(scene: Scene, pos: Vector3) {
   setTimeout(() => ps.dispose(), 800);
 }
 
-/** Vertical loot beam when rare+ item drops */
+/** Vertical loot beam when rare+ item drops — taller pillar + ground ring by rarity. */
 export function spawnLootBeam(scene: Scene, pos: Vector3, rarity: Rarity) {
   const c = rarityColor(rarity);
   const col = new Color4(c.r, c.g, c.b, 1);
-  const ps = new ParticleSystem(`loot_${Date.now()}`, 40, scene);
-  ps.particleTexture = flare(scene);
-  ps.emitter = pos.add(new Vector3(0, 0.2, 0));
-  ps.minEmitBox = new Vector3(-0.2, 0, -0.2);
-  ps.maxEmitBox = new Vector3(0.2, 0, 0.2);
-  ps.minLifeTime = 0.4;
-  ps.maxLifeTime = 1.1;
-  ps.minSize = rarity === "epic" ? 0.2 : 0.12;
-  ps.maxSize = rarity === "epic" ? 0.45 : 0.28;
-  ps.emitRate = 80;
-  ps.manualEmitCount = 40;
-  ps.color1 = col;
-  ps.color2 = new Color4(c.r * 0.5, c.g * 0.5, c.b * 0.5, 0);
-  ps.minEmitPower = 1.2;
-  ps.maxEmitPower = 3.5;
-  ps.gravity = new Vector3(0, -0.2, 0);
-  ps.direction1 = new Vector3(-0.2, 3, -0.2);
-  ps.direction2 = new Vector3(0.2, 6, 0.2);
-  ps.start();
-  setTimeout(() => ps.stop(), 100);
-  setTimeout(() => ps.dispose(), 1200);
+  const weight = rarity === "epic" ? 3 : rarity === "rare" ? 2 : rarity === "uncommon" ? 1.4 : 1;
+  const count = Math.floor(36 * weight);
 
-  const pillar = MeshBuilder.CreateCylinder(`lootPillar_${Date.now()}`, { height: 4, diameter: 0.15, tessellation: 8 }, scene);
-  pillar.position = pos.add(new Vector3(0, 2, 0));
-  const mat = new StandardMaterial("lootPillarMat", scene);
-  mat.emissiveColor = c.scale(0.85);
-  mat.alpha = 0.55;
+  const ps = new ParticleSystem(`loot_${Date.now()}_${Math.random()}`, count, scene);
+  ps.particleTexture = flare(scene);
+  ps.emitter = pos.add(new Vector3(0, 0.15, 0));
+  ps.minEmitBox = new Vector3(-0.15, 0, -0.15);
+  ps.maxEmitBox = new Vector3(0.15, 0.1, 0.15);
+  ps.minLifeTime = 0.5;
+  ps.maxLifeTime = 1.4;
+  ps.minSize = 0.1 * weight;
+  ps.maxSize = 0.28 * weight;
+  ps.emitRate = 100 * weight;
+  ps.manualEmitCount = count;
+  ps.color1 = col;
+  ps.color2 = new Color4(c.r * 0.4, c.g * 0.4, c.b * 0.4, 0);
+  ps.minEmitPower = 1.4;
+  ps.maxEmitPower = 4.2;
+  ps.gravity = new Vector3(0, -0.15, 0);
+  ps.direction1 = new Vector3(-0.15, 4, -0.15);
+  ps.direction2 = new Vector3(0.15, 8, 0.15);
+  ps.blendMode = ParticleSystem.BLENDMODE_ADD;
+  ps.start();
+  setTimeout(() => ps.stop(), 120);
+  setTimeout(() => ps.dispose(), 1600);
+
+  const pillarH = 3.5 + weight * 1.2;
+  const pillar = MeshBuilder.CreateCylinder(`lootPillar_${Date.now()}`, {
+    height: pillarH, diameter: 0.12 + weight * 0.04, tessellation: 10,
+  }, scene);
+  pillar.position = pos.add(new Vector3(0, pillarH / 2, 0));
+  const mat = new StandardMaterial(`lootPillarMat_${Date.now()}`, scene);
+  mat.emissiveColor = c.scale(0.95);
+  mat.alpha = 0.65;
   mat.disableLighting = true;
   pillar.material = mat;
+
+  const ring = MeshBuilder.CreateTorus(`lootRing_${Date.now()}`, {
+    diameter: 0.9 + weight * 0.25, thickness: 0.05, tessellation: 28,
+  }, scene);
+  ring.position = pos.add(new Vector3(0, 0.08, 0));
+  ring.rotation.x = Math.PI / 2;
+  const ringMat = new StandardMaterial(`lootRingMat_${Date.now()}`, scene);
+  ringMat.emissiveColor = c.scale(0.9);
+  ringMat.alpha = 0.7;
+  ringMat.disableLighting = true;
+  ring.material = ringMat;
+
   const start = performance.now();
+  const life = 1100 + weight * 200;
   const tick = () => {
-    const t = (performance.now() - start) / 900;
-    if (t >= 1) { pillar.dispose(); return; }
-    mat.alpha = 0.55 * (1 - t);
-    pillar.scaling.y = 1 + t * 0.3;
+    const t = (performance.now() - start) / life;
+    if (t >= 1) {
+      pillar.dispose();
+      ring.dispose();
+      mat.dispose();
+      ringMat.dispose();
+      return;
+    }
+    mat.alpha = 0.65 * (1 - t);
+    ringMat.alpha = 0.7 * (1 - t);
+    pillar.scaling.y = 1 + t * 0.45;
+    ring.scaling.setAll(1 + t * 1.8);
+    ring.rotation.z = t * Math.PI * 2;
     requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
@@ -394,6 +599,42 @@ export function spawnQuestTurnIn(scene: Scene, pos: Vector3) {
   ps.direction2 = new Vector3(0.8, 2.5, 0.8);
   ps.start();
   setTimeout(() => { ps.stop(); setTimeout(() => ps.dispose(), 800); }, 80);
+
+  spawnQuestConfetti(scene, pos);
+}
+
+/** Multicolor confetti burst for quest turn-ins. */
+export function spawnQuestConfetti(scene: Scene, pos: Vector3) {
+  const colors = [
+    new Color4(1, 0.85, 0.3, 1),
+    new Color4(0.45, 0.85, 1, 1),
+    new Color4(1, 0.45, 0.55, 1),
+    new Color4(0.55, 1, 0.55, 1),
+    new Color4(0.85, 0.55, 1, 1),
+  ];
+  colors.forEach((col, i) => {
+    const ps = new ParticleSystem(`questConfetti_${Date.now()}_${i}`, 28, scene);
+    ps.particleTexture = flare(scene);
+    ps.emitter = pos.add(new Vector3(0, 0.4, 0));
+    ps.minEmitBox = new Vector3(-0.3, 0, -0.3);
+    ps.maxEmitBox = new Vector3(0.3, 0.4, 0.3);
+    ps.minLifeTime = 0.7;
+    ps.maxLifeTime = 1.6;
+    ps.minSize = 0.08;
+    ps.maxSize = 0.22;
+    ps.manualEmitCount = 22;
+    ps.color1 = col;
+    ps.color2 = new Color4(col.r, col.g, col.b, 0);
+    ps.minEmitPower = 1.2;
+    ps.maxEmitPower = 3.5;
+    ps.gravity = new Vector3(0, -1.8, 0);
+    ps.direction1 = new Vector3(-1.5, 2.2, -1.5);
+    ps.direction2 = new Vector3(1.5, 4.5, 1.5);
+    ps.blendMode = ParticleSystem.BLENDMODE_ADD;
+    ps.start();
+    setTimeout(() => ps.stop(), 90);
+    setTimeout(() => ps.dispose(), 1800);
+  });
 }
 
 /** XP motes rising on kill */

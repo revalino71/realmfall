@@ -6,6 +6,8 @@ interface MinimapEntity {
   z: number;
   color: string;
   size?: number;
+  /** Pulse elite/boss dots on the map */
+  pulse?: boolean;
 }
 
 export interface MinimapLandmark {
@@ -144,11 +146,17 @@ export function Minimap({
       )}
       {entities.map((e) => {
         const p = toMap(e.x, e.z);
+        const s = e.size || 5;
+        const shouldPulse = e.pulse || s >= 7;
+        const pulse = shouldPulse ? 0.55 + Math.sin(pulseTick * 0.011 + s) * 0.45 : 1;
+        const glow = shouldPulse ? 4 + pulse * 10 : 4;
         return (
           <div key={e.id} style={{
-            position: "absolute", left: p.px, top: p.py, width: e.size || 5, height: e.size || 5,
-            margin: -((e.size || 5) / 2), borderRadius: "50%", background: e.color,
-            boxShadow: `0 0 4px ${e.color}`,
+            position: "absolute", left: p.px, top: p.py, width: s, height: s,
+            margin: -(s / 2), borderRadius: "50%", background: e.color,
+            opacity: shouldPulse ? 0.55 + pulse * 0.45 : 0.95,
+            boxShadow: `0 0 ${glow}px ${e.color}`,
+            transform: shouldPulse ? `scale(${0.85 + pulse * 0.35})` : undefined,
           }} />
         );
       })}

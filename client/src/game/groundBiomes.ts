@@ -9,8 +9,8 @@ const BIOMES = {
   rift: Color3.FromHexString("#2a3a4a"),
   glacier: Color3.FromHexString("#8ab0c8"),
   lake: Color3.FromHexString("#7aa8c0"),
-  // Bright icy snow base
-  snow: Color3.FromHexString("#e8f0f8"),
+  // Cool snow — ice-readable without blasting to white
+  snow: Color3.FromHexString("#c8d6e4"),
 } as const;
 
 function smoothstep(edge0: number, edge1: number, x: number): number {
