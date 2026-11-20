@@ -99,6 +99,12 @@ import { createOutskirtsCrowFlap, updateOutskirtsCrowFlap, type OutskirtsCrowFla
 import { createHubBootRack, updateHubBootRack, type HubBootRackRefs } from "./hubBootRack.js";
 import { createLakeReedRustle, updateLakeReedRustle, type LakeReedRustleRefs } from "./lakeReedRustle.js";
 import { createRiftAshFall, updateRiftAshFall, type RiftAshFallRefs } from "./riftAshFall.js";
+import {
+  createFeelAmbience,
+  updateFeelAmbience,
+  bindFeelAmbienceAudio,
+  type FeelAmbienceRefs,
+} from "./feelAmbience.js";
 
 const FLARE =
   "https://raw.githubusercontent.com/BabylonJS/Babylon.js/master/Playground/textures/flare.png";
@@ -932,6 +938,7 @@ export interface WorldAnimRefs {
   hubBootRack: HubBootRackRefs | null;
   lakeReedRustle: LakeReedRustleRefs | null;
   riftAshFall: RiftAshFallRefs | null;
+  feelAmbience: FeelAmbienceRefs | null;
   lastAmbienceT: number;
   playerX: number;
   playerZ: number;
@@ -1041,6 +1048,7 @@ export function createWorldRefs(scene: Scene): WorldAnimRefs {
     hubBootRack: null,
     lakeReedRustle: null,
     riftAshFall: null,
+    feelAmbience: null,
     lastAmbienceT: 0,
     playerX: 0,
     playerZ: 0,
@@ -1155,6 +1163,8 @@ export function finalizeWorldRefs(scene: Scene, refs: WorldAnimRefs): WorldAnimR
   refs.hubBootRack = createHubBootRack(scene);
   refs.lakeReedRustle = createLakeReedRustle(scene);
   refs.riftAshFall = createRiftAshFall(scene);
+  refs.feelAmbience = createFeelAmbience(scene);
+  bindFeelAmbienceAudio(refs.feelAmbience);
   return refs;
 }
 
@@ -1543,6 +1553,10 @@ export function updateWorldAmbience(
 
   if (refs.riftAshFall) {
     updateRiftAshFall(refs.riftAshFall, t, refs.playerX, refs.playerZ);
+  }
+
+  if (refs.feelAmbience) {
+    updateFeelAmbience(refs.feelAmbience, scene, t, refs.playerX, refs.playerZ);
   }
 
   // Wet ice shimmer — specular “glint” pulse + aurora color bleed

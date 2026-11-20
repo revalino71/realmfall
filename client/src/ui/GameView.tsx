@@ -6,6 +6,7 @@ const ShopPanel = lazy(() => import("./ShopPanel").then((m) => ({ default: m.Sho
 const AchievementsPanel = lazy(() => import("./AchievementsPanel").then((m) => ({ default: m.AchievementsPanel })));
 import { theme, MOB_TYPES, xpProgress, SHOP_BY_ID, ACHIEVEMENTS, streakMultiplier, KILL_STREAK_TIERS, MAX_LEVEL, attackRangeForClass, attackCooldownForClass, abilityForClass, abilityCooldownForClass, ATTACK_RANGE, OUTSKIRTS_MIN_Z, inFrostmereZone, inRiftZone, inRiftHazardZone, inDeepRiftZone, inDeepRiftStormZone, inGlacierPass, inFrozenLake, inFrozenLakeHazardZone, inGlacierHazardZone, inRiftVortexZone, inFrostmereBlizzardAlley, inGlacierBlizzardRidge, inFrozenLakeAuroraZone, inFrozenLakeWhirlpoolZone, inOutskirtsNightfallChill, inDeepRiftNightfallWhisper, inFrostmereWhiteoutFrost, inOutskirtsAuroraBloom, sellValueForRarity, PLAYER_RESPAWN_MS, nearWorldSign, nextQuestWaypoint, waypointBearing, waypointDistance, ALLY_REGEN_RANGE, OUT_OF_COMBAT_REGEN_MS, ICE_SHARD_SPAWNS, nearIceShard, nearTreasureChest, nearFrostOilForge, nearRuneAltar, nearWarBanner, nearSoulEmber, nearGlacierCrystal, nearFrozenShrine, nearWatchtowerSanctum, nearRiftBeacon, nearAuroraCairn, nearGlacierAnvil, nearRiftObelisk, nearShatterMonolith, nearVeilFont, nearTyrantBrazier, nearPermafrostSigil, nearRimeCrown, nearAuroraPrism, inCampfireZone, HUB_CAMPFIRE, FROST_OIL_FORGE, bountyLabel, PARTY_RANGE, RUNE_BUFF_DURATION_MS, COMBO_LEGEND_HITS, COMBO_ASCENDANT_HITS, COMBO_GODLIKE_HITS, COMBO_TRANSCENDENT_HITS, COMBO_CELESTIAL_HITS, COMBO_DIVINE_HITS, COMBO_ETERNAL_HITS, COMBO_IMMORTAL_HITS, COMBO_ZENITH_HITS, COMBO_SUPREME_HITS, COMBO_PARAGON_HITS, COMBO_EXALTED_HITS, COMBO_RADIANT_HITS, TYRANT_ROAR_MS, ARCHON_SHACKLE_MS, nearWatchtower, type CharacterClass, type MobType, type Rarity, type Inventory, MAX_INVENTORY_SLOTS } from "@realmfall/shared";
 import { classAppearance, playSfx, playFootstep, resumeAudio, startAmbient, stopAmbient, updateZoneAmbience, glacierStingIntensity, iceGroanIntensity, packHowlEchoIntensity, hornEchoIntensity, iceChimeIntensity, glyphPulseIntensity, voidWhisperIntensity, crystalCrackIntensity, mothFlutterIntensity, ashHissIntensity } from "../game/audio";
+import { feelWashLayers, type FeelWashLayer } from "../game/feelAmbience";
 import { buildCharacter, buildMobMesh, applyCharacterLook, setMobAlpha, pulseBossEmissive, pulseEliteEmissive, flashMobHit, updateDeathDissolve, setMountVisual, applyEmotePose, animateMobIdle, animateCharacterMove } from "../game/meshes";
 import { hideShard, hideTreasureChest } from "../game/worldPickups";
 import { spawnHitSparks, spawnSlashArc, spawnFootstep, spawnFrostCrack, spawnSnowKickup, spawnLandingDust, spawnMountTrailDust, spawnMobFrostBreath, spawnHealBurst, spawnLootBeam, spawnDeathBurst, spawnXpMotes, spawnAbilityVfx, spawnQuestTurnIn, spawnLevelUpBurst, spawnRespawnBurst } from "../game/vfx";
@@ -315,6 +316,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
   const [crystalCrackFlash, setCrystalCrackFlash] = useState(0);
   const [mothFlutterWash, setMothFlutterWash] = useState(0);
   const [ashHissWash, setAshHissWash] = useState(0);
+  const [feelWashes, setFeelWashes] = useState<FeelWashLayer[]>([]);
   const [worldInteractHint, setWorldInteractHint] = useState<string | null>(null);
   const treasureOpenedRef = useRef(false);
   const frostbiteAccRef = useRef(0);
@@ -1354,6 +1356,7 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
             const prox = riftAshFallStrength(me.x, me.z);
             setAshHissWash(Math.max(hiss, prox * 0.3));
           }
+          setFeelWashes(feelWashLayers(me.x, me.z, 3));
           let interactHint: string | null = null;
           for (const sp of ICE_SHARD_SPAWNS) {
             if (nearIceShard(me.x, me.z, sp)) { interactHint = "Press E — collect Ice Shard"; break; }
@@ -2898,6 +2901,21 @@ export function GameView({ token, characterId, name, characterClass, onDisconnec
           style={{ opacity: 0.14 + ashHissWash * 0.4 }}
         />
       )}
+      {feelWashes.map((w, i) => (
+        <div
+          key={`feel-wash-${i}`}
+          className="feel-catalog-wash"
+          style={{
+            opacity: 0.13 + w.opacity * 0.42,
+            ["--feel-r1" as string]: w.h1[0],
+            ["--feel-g1" as string]: w.h1[1],
+            ["--feel-b1" as string]: w.h1[2],
+            ["--feel-r2" as string]: w.h2[0],
+            ["--feel-g2" as string]: w.h2[1],
+            ["--feel-b2" as string]: w.h2[2],
+          }}
+        />
+      ))}
       {frostbiteStacks > 0 && (
         <>
           <div

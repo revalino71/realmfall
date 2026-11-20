@@ -1,0 +1,842 @@
+[
+  {
+    "file": "hubLyeThermometer",
+    "camel": "HubLyeThermometer",
+    "prox": "hubLyeThermometer",
+    "audio": "lyeThermometer",
+    "css": "hub-lye-thermometer",
+    "anim": "hubLyeThermometerAnim",
+    "title": "lye thermometer",
+    "x": 4.1,
+    "z": 1.7,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 713,
+    "gap0": 8013,
+    "gap1": 14513,
+    "kind": "probe",
+    "sfx": "clink",
+    "h1": [
+      200,
+      220,
+      200
+    ],
+    "h2": [
+      160,
+      180,
+      160
+    ]
+  },
+  {
+    "file": "glacierIceScrewPadOil",
+    "camel": "GlacierIceScrewPadOil",
+    "prox": "glacierIceScrewPadOil",
+    "audio": "iceScrewPadOil",
+    "css": "glacier-ice-screw-pad-oil",
+    "anim": "glacierIceScrewPadOilAnim",
+    "title": "ice screw pad oil",
+    "x": -46.0,
+    "z": 84.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 768,
+    "gap0": 7368,
+    "gap1": 13868,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      160,
+      190,
+      220
+    ],
+    "h2": [
+      120,
+      150,
+      180
+    ]
+  },
+  {
+    "file": "lakeFishScalerOil",
+    "camel": "LakeFishScalerOil",
+    "prox": "lakeFishScalerOil",
+    "audio": "fishScalerOil",
+    "css": "lake-fish-scaler-oil",
+    "anim": "lakeFishScalerOilAnim",
+    "title": "fish scaler oil",
+    "x": 71.5,
+    "z": 59.5,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 755,
+    "gap0": 6905,
+    "gap1": 13405,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      160,
+      120,
+      80
+    ],
+    "h2": [
+      120,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "hubInkQuill",
+    "camel": "HubInkQuill",
+    "prox": "hubInkQuill",
+    "audio": "inkQuill",
+    "css": "hub-ink-quill",
+    "anim": "hubInkQuillAnim",
+    "title": "ink quill",
+    "x": -2.2,
+    "z": 7.8,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 740,
+    "gap0": 6790,
+    "gap1": 11290,
+    "kind": "probe",
+    "sfx": "tap",
+    "h1": [
+      40,
+      40,
+      60
+    ],
+    "h2": [
+      80,
+      80,
+      100
+    ]
+  },
+  {
+    "file": "glacierSnowGaugeOil",
+    "camel": "GlacierSnowGaugeOil",
+    "prox": "glacierSnowGaugeOil",
+    "audio": "snowGaugeOil",
+    "css": "glacier-snow-gauge-oil",
+    "anim": "glacierSnowGaugeOilAnim",
+    "title": "snow gauge oil",
+    "x": -41.5,
+    "z": 69.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 796,
+    "gap0": 7196,
+    "gap1": 11696,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      180,
+      200,
+      220
+    ],
+    "h2": [
+      140,
+      170,
+      200
+    ]
+  },
+  {
+    "file": "lakeIceMalletOil",
+    "camel": "LakeIceMalletOil",
+    "prox": "lakeIceMalletOil",
+    "audio": "iceMalletOil",
+    "css": "lake-ice-mallet-oil",
+    "anim": "lakeIceMalletOilAnim",
+    "title": "ice mallet oil",
+    "x": 58.0,
+    "z": 40.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 652,
+    "gap0": 7152,
+    "gap1": 11652,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      140,
+      120,
+      90
+    ],
+    "h2": [
+      110,
+      150,
+      180
+    ]
+  },
+  {
+    "file": "hubPepperFunnel",
+    "camel": "HubPepperFunnel",
+    "prox": "hubPepperFunnel",
+    "audio": "pepperFunnel",
+    "css": "hub-pepper-funnel",
+    "anim": "hubPepperFunnelAnim",
+    "title": "pepper funnel",
+    "x": -3.2,
+    "z": 5.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 684,
+    "gap0": 6984,
+    "gap1": 13484,
+    "kind": "scoop",
+    "sfx": "sift",
+    "h1": [
+      80,
+      50,
+      30
+    ],
+    "h2": [
+      60,
+      40,
+      20
+    ]
+  },
+  {
+    "file": "glacierIceBoltOil",
+    "camel": "GlacierIceBoltOil",
+    "prox": "glacierIceBoltOil",
+    "audio": "iceBoltOil",
+    "css": "glacier-ice-bolt-oil",
+    "anim": "glacierIceBoltOilAnim",
+    "title": "ice bolt oil",
+    "x": -69.0,
+    "z": 81.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 761,
+    "gap0": 7911,
+    "gap1": 14411,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      170,
+      180,
+      190
+    ],
+    "h2": [
+      200,
+      210,
+      220
+    ]
+  },
+  {
+    "file": "lakeDecoyPaint",
+    "camel": "LakeDecoyPaint",
+    "prox": "lakeDecoyPaint",
+    "audio": "decoyPaint",
+    "css": "lake-decoy-paint",
+    "anim": "lakeDecoyPaintAnim",
+    "title": "decoy paint",
+    "x": 47.5,
+    "z": 36.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 768,
+    "gap0": 7168,
+    "gap1": 11668,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      180,
+      140,
+      90
+    ],
+    "h2": [
+      120,
+      180,
+      210
+    ]
+  },
+  {
+    "file": "hubBeeswaxFilter",
+    "camel": "HubBeeswaxFilter",
+    "prox": "hubBeeswaxFilter",
+    "audio": "beeswaxFilter",
+    "css": "hub-beeswax-filter",
+    "anim": "hubBeeswaxFilterAnim",
+    "title": "beeswax filter",
+    "x": 0.6,
+    "z": 2.9,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 700,
+    "gap0": 7000,
+    "gap1": 11500,
+    "kind": "cover",
+    "sfx": "sift",
+    "h1": [
+      220,
+      190,
+      100
+    ],
+    "h2": [
+      180,
+      150,
+      70
+    ]
+  },
+  {
+    "file": "glacierSnowShovelOil",
+    "camel": "GlacierSnowShovelOil",
+    "prox": "glacierSnowShovelOil",
+    "audio": "snowShovelOil",
+    "css": "glacier-snow-shovel-oil",
+    "anim": "glacierSnowShovelOilAnim",
+    "title": "snow shovel oil",
+    "x": -58.0,
+    "z": 57.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 679,
+    "gap0": 7129,
+    "gap1": 11629,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      180,
+      200,
+      220
+    ],
+    "h2": [
+      140,
+      170,
+      200
+    ]
+  },
+  {
+    "file": "lakeIceCleatBrush",
+    "camel": "LakeIceCleatBrush",
+    "prox": "lakeIceCleatBrush",
+    "audio": "iceCleatBrush",
+    "css": "lake-ice-cleat-brush",
+    "anim": "lakeIceCleatBrushAnim",
+    "title": "ice cleat brush",
+    "x": 56.0,
+    "z": 48.5,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 790,
+    "gap0": 7590,
+    "gap1": 12090,
+    "kind": "probe",
+    "sfx": "sift",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      110,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubTwineWax",
+    "camel": "HubTwineWax",
+    "prox": "hubTwineWax",
+    "audio": "twineWax",
+    "css": "hub-twine-wax",
+    "anim": "hubTwineWaxAnim",
+    "title": "twine wax",
+    "x": 1.0,
+    "z": 2.6,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 753,
+    "gap0": 7803,
+    "gap1": 14303,
+    "kind": "box",
+    "sfx": "tap",
+    "h1": [
+      180,
+      150,
+      100
+    ],
+    "h2": [
+      140,
+      110,
+      70
+    ]
+  },
+  {
+    "file": "glacierIceScrewBagOil",
+    "camel": "GlacierIceScrewBagOil",
+    "prox": "glacierIceScrewBagOil",
+    "audio": "iceScrewBagOil",
+    "css": "glacier-ice-screw-bag-oil",
+    "anim": "glacierIceScrewBagOilAnim",
+    "title": "ice screw bag oil",
+    "x": -48.5,
+    "z": 82.5,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 651,
+    "gap0": 7951,
+    "gap1": 12451,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      160,
+      190,
+      220
+    ],
+    "h2": [
+      120,
+      150,
+      180
+    ]
+  },
+  {
+    "file": "lakeTipUpFlagOil",
+    "camel": "LakeTipUpFlagOil",
+    "prox": "lakeTipUpFlagOil",
+    "audio": "tipUpFlagOil",
+    "css": "lake-tip-up-flag-oil",
+    "anim": "lakeTipUpFlagOilAnim",
+    "title": "tip-up flag oil",
+    "x": 59.0,
+    "z": 61.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 671,
+    "gap0": 7971,
+    "gap1": 14471,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      200,
+      80,
+      80
+    ],
+    "h2": [
+      140,
+      180,
+      210
+    ]
+  },
+  {
+    "file": "hubSaltFunnel",
+    "camel": "HubSaltFunnel",
+    "prox": "hubSaltFunnel",
+    "audio": "saltFunnel",
+    "css": "hub-salt-funnel",
+    "anim": "hubSaltFunnelAnim",
+    "title": "salt funnel",
+    "x": -1.2,
+    "z": 4.4,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 745,
+    "gap0": 7745,
+    "gap1": 12245,
+    "kind": "scoop",
+    "sfx": "sift",
+    "h1": [
+      230,
+      230,
+      235
+    ],
+    "h2": [
+      190,
+      190,
+      200
+    ]
+  },
+  {
+    "file": "glacierRopeBagOil",
+    "camel": "GlacierRopeBagOil",
+    "prox": "glacierRopeBagOil",
+    "audio": "ropeBagOil",
+    "css": "glacier-rope-bag-oil",
+    "anim": "glacierRopeBagOilAnim",
+    "title": "rope bag oil",
+    "x": -53.0,
+    "z": 77.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 751,
+    "gap0": 7451,
+    "gap1": 13951,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      160,
+      120,
+      70
+    ],
+    "h2": [
+      120,
+      90,
+      50
+    ]
+  },
+  {
+    "file": "lakeMinnowNetOil",
+    "camel": "LakeMinnowNetOil",
+    "prox": "lakeMinnowNetOil",
+    "audio": "minnowNetOil",
+    "css": "lake-minnow-net-oil",
+    "anim": "lakeMinnowNetOilAnim",
+    "title": "minnow net oil",
+    "x": 53.0,
+    "z": 45.5,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 714,
+    "gap0": 7764,
+    "gap1": 12264,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      140,
+      160,
+      120
+    ],
+    "h2": [
+      100,
+      130,
+      160
+    ]
+  },
+  {
+    "file": "hubAshSieve",
+    "camel": "HubAshSieve",
+    "prox": "hubAshSieve",
+    "audio": "ashSieve",
+    "css": "hub-ash-sieve",
+    "anim": "hubAshSieveAnim",
+    "title": "ash sieve",
+    "x": -5.2,
+    "z": 2.6,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 725,
+    "gap0": 6625,
+    "gap1": 11125,
+    "kind": "scoop",
+    "sfx": "sift",
+    "h1": [
+      100,
+      100,
+      100
+    ],
+    "h2": [
+      70,
+      70,
+      70
+    ]
+  },
+  {
+    "file": "glacierIceShelfBraceOil",
+    "camel": "GlacierIceShelfBraceOil",
+    "prox": "glacierIceShelfBraceOil",
+    "audio": "iceShelfBraceOil",
+    "css": "glacier-ice-shelf-brace-oil",
+    "anim": "glacierIceShelfBraceOilAnim",
+    "title": "ice shelf brace oil",
+    "x": -44.0,
+    "z": 74.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 757,
+    "gap0": 8257,
+    "gap1": 14757,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      150,
+      190,
+      220
+    ],
+    "h2": [
+      190,
+      220,
+      240
+    ]
+  },
+  {
+    "file": "lakeBobberBoxOil",
+    "camel": "LakeBobberBoxOil",
+    "prox": "lakeBobberBoxOil",
+    "audio": "bobberBoxOil",
+    "css": "lake-bobber-box-oil",
+    "anim": "lakeBobberBoxOilAnim",
+    "title": "bobber box oil",
+    "x": 74.0,
+    "z": 43.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 787,
+    "gap0": 7637,
+    "gap1": 14137,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      200,
+      80,
+      80
+    ],
+    "h2": [
+      140,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "hubSoapShelfHook",
+    "camel": "HubSoapShelfHook",
+    "prox": "hubSoapShelfHook",
+    "audio": "soapShelfHook",
+    "css": "hub-soap-shelf-hook",
+    "anim": "hubSoapShelfHookAnim",
+    "title": "soap shelf hook",
+    "x": 5.7,
+    "z": 1.9,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 766,
+    "gap0": 6616,
+    "gap1": 11116,
+    "kind": "gaff",
+    "sfx": "clack",
+    "h1": [
+      220,
+      220,
+      230
+    ],
+    "h2": [
+      180,
+      180,
+      190
+    ]
+  },
+  {
+    "file": "glacierSnowProbeOil",
+    "camel": "GlacierSnowProbeOil",
+    "prox": "glacierSnowProbeOil",
+    "audio": "snowProbeOil",
+    "css": "glacier-snow-probe-oil",
+    "anim": "glacierSnowProbeOilAnim",
+    "title": "snow probe oil",
+    "x": -43.5,
+    "z": 60.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 760,
+    "gap0": 7810,
+    "gap1": 12310,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      180,
+      200,
+      220
+    ],
+    "h2": [
+      140,
+      170,
+      200
+    ]
+  },
+  {
+    "file": "lakeHoleBrushOil",
+    "camel": "LakeHoleBrushOil",
+    "prox": "lakeHoleBrushOil",
+    "audio": "holeBrushOil",
+    "css": "lake-hole-brush-oil",
+    "anim": "lakeHoleBrushOilAnim",
+    "title": "hole brush oil",
+    "x": 67.0,
+    "z": 51.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 665,
+    "gap0": 6665,
+    "gap1": 11165,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      140,
+      160,
+      180
+    ],
+    "h2": [
+      100,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubDryingLineOil",
+    "camel": "HubDryingLineOil",
+    "prox": "hubDryingLineOil",
+    "audio": "dryingLineOil",
+    "css": "hub-drying-line-oil",
+    "anim": "hubDryingLineOilAnim",
+    "title": "drying line oil",
+    "x": 3.4,
+    "z": 2.2,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 659,
+    "gap0": 6509,
+    "gap1": 11009,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      200,
+      200,
+      210
+    ],
+    "h2": [
+      160,
+      160,
+      170
+    ]
+  },
+  {
+    "file": "glacierIceAxeOil",
+    "camel": "GlacierIceAxeOil",
+    "prox": "glacierIceAxeOil",
+    "audio": "iceAxeOil",
+    "css": "glacier-ice-axe-oil",
+    "anim": "glacierIceAxeOilAnim",
+    "title": "ice axe oil",
+    "x": -50.0,
+    "z": 64.5,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 777,
+    "gap0": 6527,
+    "gap1": 13027,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      160,
+      190,
+      220
+    ]
+  },
+  {
+    "file": "lakeIceCleaverOil",
+    "camel": "LakeIceCleaverOil",
+    "prox": "lakeIceCleaverOil",
+    "audio": "iceCleaverOil",
+    "css": "lake-ice-cleaver-oil",
+    "anim": "lakeIceCleaverOilAnim",
+    "title": "ice cleaver oil",
+    "x": 77.0,
+    "z": 42.5,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 702,
+    "gap0": 7502,
+    "gap1": 14002,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      110,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubBreadPeelOil",
+    "camel": "HubBreadPeelOil",
+    "prox": "hubBreadPeelOil",
+    "audio": "breadPeelOil",
+    "css": "hub-bread-peel-oil",
+    "anim": "hubBreadPeelOilAnim",
+    "title": "bread peel oil",
+    "x": 1.0,
+    "z": 5.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 688,
+    "gap0": 6988,
+    "gap1": 11488,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      190,
+      150,
+      100
+    ],
+    "h2": [
+      150,
+      110,
+      70
+    ]
+  },
+  {
+    "file": "glacierCramponBrush",
+    "camel": "GlacierCramponBrush",
+    "prox": "glacierCramponBrush",
+    "audio": "cramponBrush",
+    "css": "glacier-crampon-brush",
+    "anim": "glacierCramponBrushAnim",
+    "title": "crampon brush",
+    "x": -52.5,
+    "z": 73.5,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 705,
+    "gap0": 7605,
+    "gap1": 12105,
+    "kind": "probe",
+    "sfx": "sift",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      190,
+      200,
+      210
+    ]
+  },
+  {
+    "file": "lakeDepthSounderOil",
+    "camel": "LakeDepthSounderOil",
+    "prox": "lakeDepthSounderOil",
+    "audio": "depthSounderOil",
+    "css": "lake-depth-sounder-oil",
+    "anim": "lakeDepthSounderOilAnim",
+    "title": "depth sounder oil",
+    "x": 47.0,
+    "z": 38.5,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 701,
+    "gap0": 7301,
+    "gap1": 13801,
+    "kind": "jar",
+    "sfx": "slosh",
+    "h1": [
+      100,
+      140,
+      180
+    ],
+    "h2": [
+      140,
+      180,
+      210
+    ]
+  }
+]

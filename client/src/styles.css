@@ -625,3 +625,29 @@ button, input, select { font-family: inherit; }
   color: #e8eef6;
   text-shadow: 0 1px 3px #000, 0 0 12px rgba(180, 220, 255, 0.25);
 }
+
+.feel-catalog-wash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  background:
+    radial-gradient(
+      ellipse 28% 22% at 50% 52%,
+      rgba(var(--feel-r1, 160), var(--feel-g1, 120), var(--feel-b1, 70), 0.15) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse 14% 12% at 52% 50%,
+      rgba(var(--feel-r2, 120), var(--feel-g2, 90), var(--feel-b2, 50), 0.1) 0%,
+      transparent 40%
+    );
+  mix-blend-mode: screen;
+  animation: feelCatalogWashAnim 0.75s ease-out;
+}
+
+@keyframes feelCatalogWashAnim {
+  0% { opacity: 0; transform: scale(1.02); }
+  35% { opacity: 1; }
+  100% { opacity: 1; transform: scale(1); }
+}

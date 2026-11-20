@@ -1,6 +1,7 @@
 import type { CharacterClass } from "@realmfall/shared";
 import { OUTSKIRTS_MIN_Z, inFrozenLake, inGlacierPass, inGlacierHazardZone, inRiftVortexZone, HUB_CAMPFIRE, FROST_OIL_FORGE } from "@realmfall/shared";
 import { nearFenceIce } from "./fenceFrost.js";
+import { tickFeelAudio, resetFeelAudio } from "./feelAmbience.js";
 import { sledTrackProximity } from "./sledTracks.js";
 import { icicleProximity } from "./icicleDrip.js";
 import { onFrostCrust } from "./puddleFreeze.js";
@@ -4411,6 +4412,9 @@ export function updateZoneAmbience(playerX: number, playerZ: number, moving = fa
       nextAshHissAt = performance.now() + 3500 + Math.random() * 5000;
     }
 
+    // Catalog feel ambience (stages 1000401–1100000)
+    tickFeelAudio(playerX, playerZ);
+
     // Rift whisper bed + occasional hiss syllables
     if (riftWhisperNode) {
       const riftStrength =
@@ -4639,6 +4643,7 @@ export function stopAmbient() {
   crystalCrackUntil = 0;
   mothFlutterUntil = 0;
   ashHissUntil = 0;
+  resetFeelAudio();
   nextHubBellAt = 0;
   nextSnowpackThudAt = 0;
   nextTorchSpitAt = 0;

@@ -1,0 +1,338 @@
+[
+  {
+    "file": "hubFinalBell",
+    "camel": "HubFinalBell",
+    "prox": "hubFinalBell",
+    "audio": "finalBell",
+    "css": "hub-final-bell",
+    "anim": "hubFinalBellAnim",
+    "title": "final bell",
+    "x": -3.8,
+    "z": -3.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 734,
+    "gap0": 7034,
+    "gap1": 13534,
+    "kind": "belay",
+    "sfx": "clink",
+    "h1": [
+      200,
+      180,
+      80
+    ],
+    "h2": [
+      160,
+      140,
+      50
+    ]
+  },
+  {
+    "file": "glacierFinalFlag",
+    "camel": "GlacierFinalFlag",
+    "prox": "glacierFinalFlag",
+    "audio": "finalFlag",
+    "css": "glacier-final-flag",
+    "anim": "glacierFinalFlagAnim",
+    "title": "final flag",
+    "x": -72.0,
+    "z": 85.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 715,
+    "gap0": 7315,
+    "gap1": 13815,
+    "kind": "stake",
+    "sfx": "flutter",
+    "h1": [
+      200,
+      80,
+      80
+    ],
+    "h2": [
+      160,
+      200,
+      220
+    ]
+  },
+  {
+    "file": "lakeFinalBuoy",
+    "camel": "LakeFinalBuoy",
+    "prox": "lakeFinalBuoy",
+    "audio": "finalBuoy",
+    "css": "lake-final-buoy",
+    "anim": "lakeFinalBuoyAnim",
+    "title": "final buoy",
+    "x": 78.0,
+    "z": 60.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 745,
+    "gap0": 6795,
+    "gap1": 13295,
+    "kind": "sounder",
+    "sfx": "plunk",
+    "h1": [
+      200,
+      80,
+      80
+    ],
+    "h2": [
+      140,
+      180,
+      210
+    ]
+  },
+  {
+    "file": "hubFinalMug",
+    "camel": "HubFinalMug",
+    "prox": "hubFinalMug",
+    "audio": "finalMug",
+    "css": "hub-final-mug",
+    "anim": "hubFinalMugAnim",
+    "title": "final mug",
+    "x": 2.0,
+    "z": 7.8,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 792,
+    "gap0": 7042,
+    "gap1": 11542,
+    "kind": "pail",
+    "sfx": "clink",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "glacierFinalCairn",
+    "camel": "GlacierFinalCairn",
+    "prox": "glacierFinalCairn",
+    "audio": "finalCairn",
+    "css": "glacier-final-cairn",
+    "anim": "glacierFinalCairnAnim",
+    "title": "final cairn",
+    "x": -40.0,
+    "z": 58.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 761,
+    "gap0": 7961,
+    "gap1": 14461,
+    "kind": "bollard",
+    "sfx": "thud",
+    "h1": [
+      180,
+      190,
+      200
+    ],
+    "h2": [
+      140,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "lakeFinalHole",
+    "camel": "LakeFinalHole",
+    "prox": "lakeFinalHole",
+    "audio": "finalHole",
+    "css": "lake-final-hole",
+    "anim": "lakeFinalHoleAnim",
+    "title": "final hole",
+    "x": 45.0,
+    "z": 35.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 780,
+    "gap0": 7280,
+    "gap1": 13780,
+    "kind": "cover",
+    "sfx": "scrape",
+    "h1": [
+      120,
+      150,
+      180
+    ],
+    "h2": [
+      90,
+      120,
+      150
+    ]
+  },
+  {
+    "file": "hubFinalLantern",
+    "camel": "HubFinalLantern",
+    "prox": "hubFinalLantern",
+    "audio": "finalLantern",
+    "css": "hub-final-lantern",
+    "anim": "hubFinalLanternAnim",
+    "title": "final lantern",
+    "x": -0.5,
+    "z": 8.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 673,
+    "gap0": 6873,
+    "gap1": 11373,
+    "kind": "lantern",
+    "sfx": "hiss",
+    "h1": [
+      220,
+      160,
+      80
+    ],
+    "h2": [
+      180,
+      120,
+      40
+    ]
+  },
+  {
+    "file": "glacierFinalScrew",
+    "camel": "GlacierFinalScrew",
+    "prox": "glacierFinalScrew",
+    "audio": "finalScrew",
+    "css": "glacier-final-screw",
+    "anim": "glacierFinalScrewAnim",
+    "title": "final screw",
+    "x": -73.0,
+    "z": 70.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 745,
+    "gap0": 7945,
+    "gap1": 12445,
+    "kind": "screw",
+    "sfx": "twist",
+    "h1": [
+      160,
+      190,
+      220
+    ],
+    "h2": [
+      200,
+      220,
+      240
+    ]
+  },
+  {
+    "file": "lakeFinalTipUp",
+    "camel": "LakeFinalTipUp",
+    "prox": "lakeFinalTipUp",
+    "audio": "finalTipUp",
+    "css": "lake-final-tip-up",
+    "anim": "lakeFinalTipUpAnim",
+    "title": "final tip-up",
+    "x": 80.0,
+    "z": 50.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 680,
+    "gap0": 7280,
+    "gap1": 13780,
+    "kind": "stake",
+    "sfx": "snap",
+    "h1": [
+      200,
+      80,
+      80
+    ],
+    "h2": [
+      140,
+      180,
+      210
+    ]
+  },
+  {
+    "file": "hubFinalBroom",
+    "camel": "HubFinalBroom",
+    "prox": "hubFinalBroom",
+    "audio": "finalBroom",
+    "css": "hub-final-broom",
+    "anim": "hubFinalBroomAnim",
+    "title": "final broom",
+    "x": 8.0,
+    "z": 7.5,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 715,
+    "gap0": 8365,
+    "gap1": 14865,
+    "kind": "probe",
+    "sfx": "scrape",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "glacierFinalRope",
+    "camel": "GlacierFinalRope",
+    "prox": "glacierFinalRope",
+    "audio": "finalRope",
+    "css": "glacier-final-rope",
+    "anim": "glacierFinalRopeAnim",
+    "title": "final rope",
+    "x": -74.0,
+    "z": 65.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 720,
+    "gap0": 8170,
+    "gap1": 14670,
+    "kind": "coil",
+    "sfx": "settle",
+    "h1": [
+      160,
+      120,
+      70
+    ],
+    "h2": [
+      120,
+      90,
+      50
+    ]
+  },
+  {
+    "file": "lakeFinalGaff",
+    "camel": "LakeFinalGaff",
+    "prox": "lakeFinalGaff",
+    "audio": "finalGaff",
+    "css": "lake-final-gaff",
+    "anim": "lakeFinalGaffAnim",
+    "title": "final gaff",
+    "x": 82.0,
+    "z": 48.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 746,
+    "gap0": 8496,
+    "gap1": 12996,
+    "kind": "gaff",
+    "sfx": "clack",
+    "h1": [
+      140,
+      170,
+      200
+    ],
+    "h2": [
+      100,
+      130,
+      160
+    ]
+  }
+]

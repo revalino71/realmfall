@@ -1,0 +1,842 @@
+[
+  {
+    "file": "hubCopperLadle",
+    "camel": "HubCopperLadle",
+    "prox": "hubCopperLadle",
+    "audio": "copperLadle",
+    "css": "hub-copper-ladle",
+    "anim": "hubCopperLadleAnim",
+    "title": "copper ladle",
+    "x": -3.2,
+    "z": -1.2,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 794,
+    "gap0": 7494,
+    "gap1": 13994,
+    "kind": "gaff",
+    "sfx": "clink",
+    "h1": [
+      180,
+      120,
+      60
+    ],
+    "h2": [
+      140,
+      90,
+      40
+    ]
+  },
+  {
+    "file": "glacierIceScrewWandHolster",
+    "camel": "GlacierIceScrewWandHolster",
+    "prox": "glacierIceScrewWandHolster",
+    "audio": "iceScrewWandHolster",
+    "css": "glacier-ice-screw-wand-holster",
+    "anim": "glacierIceScrewWandHolsterAnim",
+    "title": "ice screw wand holster",
+    "x": -58.0,
+    "z": 84.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 711,
+    "gap0": 8161,
+    "gap1": 14661,
+    "kind": "bin",
+    "sfx": "clink",
+    "h1": [
+      160,
+      190,
+      220
+    ],
+    "h2": [
+      200,
+      220,
+      240
+    ]
+  },
+  {
+    "file": "lakeFishGutBucket",
+    "camel": "LakeFishGutBucket",
+    "prox": "lakeFishGutBucket",
+    "audio": "fishGutBucket",
+    "css": "lake-fish-gut-bucket",
+    "anim": "lakeFishGutBucketAnim",
+    "title": "fish gut bucket",
+    "x": 76.0,
+    "z": 54.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 662,
+    "gap0": 7412,
+    "gap1": 13912,
+    "kind": "pail",
+    "sfx": "slosh",
+    "h1": [
+      160,
+      120,
+      80
+    ],
+    "h2": [
+      120,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "hubButterPaddleLean",
+    "camel": "HubButterPaddleLean",
+    "prox": "hubButterPaddleLean",
+    "audio": "butterPaddleLean",
+    "css": "hub-butter-paddle-lean",
+    "anim": "hubButterPaddleLeanAnim",
+    "title": "butter paddle lean",
+    "x": 7.0,
+    "z": 6.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 686,
+    "gap0": 7636,
+    "gap1": 12136,
+    "kind": "crook",
+    "sfx": "tap",
+    "h1": [
+      220,
+      190,
+      130
+    ],
+    "h2": [
+      170,
+      140,
+      80
+    ]
+  },
+  {
+    "file": "glacierSnowWallPeg",
+    "camel": "GlacierSnowWallPeg",
+    "prox": "glacierSnowWallPeg",
+    "audio": "snowWallPeg",
+    "css": "glacier-snow-wall-peg",
+    "anim": "glacierSnowWallPegAnim",
+    "title": "snow wall peg",
+    "x": -70.0,
+    "z": 73.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 746,
+    "gap0": 8246,
+    "gap1": 12746,
+    "kind": "stake",
+    "sfx": "thud",
+    "h1": [
+      180,
+      190,
+      200
+    ],
+    "h2": [
+      140,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "lakeIcePickBag",
+    "camel": "LakeIcePickBag",
+    "prox": "lakeIcePickBag",
+    "audio": "icePickBag",
+    "css": "lake-ice-pick-bag",
+    "anim": "lakeIcePickBagAnim",
+    "title": "ice pick bag",
+    "x": 64.5,
+    "z": 61.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 758,
+    "gap0": 7058,
+    "gap1": 11558,
+    "kind": "bin",
+    "sfx": "clink",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      110,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubYarnBasketLid",
+    "camel": "HubYarnBasketLid",
+    "prox": "hubYarnBasketLid",
+    "audio": "yarnBasketLid",
+    "css": "hub-yarn-basket-lid",
+    "anim": "hubYarnBasketLidAnim",
+    "title": "yarn basket lid",
+    "x": 5.9,
+    "z": 4.4,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 650,
+    "gap0": 8300,
+    "gap1": 14800,
+    "kind": "cover",
+    "sfx": "settle",
+    "h1": [
+      180,
+      100,
+      120
+    ],
+    "h2": [
+      140,
+      70,
+      90
+    ]
+  },
+  {
+    "file": "glacierIceScrewWandClip",
+    "camel": "GlacierIceScrewWandClip",
+    "prox": "glacierIceScrewWandClip",
+    "audio": "iceScrewWandClip",
+    "css": "glacier-ice-screw-wand-clip",
+    "anim": "glacierIceScrewWandClipAnim",
+    "title": "ice screw wand clip",
+    "x": -61.5,
+    "z": 82.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 701,
+    "gap0": 8101,
+    "gap1": 14601,
+    "kind": "belay",
+    "sfx": "clink",
+    "h1": [
+      160,
+      190,
+      220
+    ],
+    "h2": [
+      120,
+      150,
+      180
+    ]
+  },
+  {
+    "file": "lakeTipUpSpring",
+    "camel": "LakeTipUpSpring",
+    "prox": "lakeTipUpSpring",
+    "audio": "tipUpSpring",
+    "css": "lake-tip-up-spring",
+    "anim": "lakeTipUpSpringAnim",
+    "title": "tip-up spring",
+    "x": 59.5,
+    "z": 55.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 749,
+    "gap0": 7799,
+    "gap1": 14299,
+    "kind": "belay",
+    "sfx": "snap",
+    "h1": [
+      140,
+      120,
+      90
+    ],
+    "h2": [
+      100,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubKnifeRoll",
+    "camel": "HubKnifeRoll",
+    "prox": "hubKnifeRoll",
+    "audio": "knifeRoll",
+    "css": "hub-knife-roll",
+    "anim": "hubKnifeRollAnim",
+    "title": "knife roll",
+    "x": 3.6,
+    "z": 4.6,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 772,
+    "gap0": 8422,
+    "gap1": 12922,
+    "kind": "coil",
+    "sfx": "settle",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "glacierIceScrewSleeveBag",
+    "camel": "GlacierIceScrewSleeveBag",
+    "prox": "glacierIceScrewSleeveBag",
+    "audio": "iceScrewSleeveBag",
+    "css": "glacier-ice-screw-sleeve-bag",
+    "anim": "glacierIceScrewSleeveBagAnim",
+    "title": "ice screw sleeve bag",
+    "x": -56.5,
+    "z": 79.5,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 714,
+    "gap0": 7964,
+    "gap1": 14464,
+    "kind": "bin",
+    "sfx": "rattle",
+    "h1": [
+      160,
+      190,
+      220
+    ],
+    "h2": [
+      200,
+      220,
+      240
+    ]
+  },
+  {
+    "file": "lakeFishCreelStrap",
+    "camel": "LakeFishCreelStrap",
+    "prox": "lakeFishCreelStrap",
+    "audio": "fishCreelStrap",
+    "css": "lake-fish-creel-strap",
+    "anim": "lakeFishCreelStrapAnim",
+    "title": "fish creel strap",
+    "x": 53.0,
+    "z": 52.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 769,
+    "gap0": 7119,
+    "gap1": 11619,
+    "kind": "coil",
+    "sfx": "cinch",
+    "h1": [
+      140,
+      120,
+      90
+    ],
+    "h2": [
+      100,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubLinenClamp",
+    "camel": "HubLinenClamp",
+    "prox": "hubLinenClamp",
+    "audio": "linenClamp",
+    "css": "hub-linen-clamp",
+    "anim": "hubLinenClampAnim",
+    "title": "linen clamp",
+    "x": 4.8,
+    "z": 3.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 735,
+    "gap0": 8335,
+    "gap1": 14835,
+    "kind": "belay",
+    "sfx": "clack",
+    "h1": [
+      200,
+      200,
+      210
+    ],
+    "h2": [
+      160,
+      160,
+      170
+    ]
+  },
+  {
+    "file": "glacierSnowFenceWedge",
+    "camel": "GlacierSnowFenceWedge",
+    "prox": "glacierSnowFenceWedge",
+    "audio": "snowFenceWedge",
+    "css": "glacier-snow-fence-wedge",
+    "anim": "glacierSnowFenceWedgeAnim",
+    "title": "snow fence wedge",
+    "x": -41.0,
+    "z": 74.5,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 652,
+    "gap0": 7052,
+    "gap1": 11552,
+    "kind": "anchor",
+    "sfx": "thud",
+    "h1": [
+      180,
+      190,
+      200
+    ],
+    "h2": [
+      140,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "lakeIceSawOilCan",
+    "camel": "LakeIceSawOilCan",
+    "prox": "lakeIceSawOilCan",
+    "audio": "iceSawOilCan",
+    "css": "lake-ice-saw-oil-can",
+    "anim": "lakeIceSawOilCanAnim",
+    "title": "ice saw oil can",
+    "x": 70.0,
+    "z": 46.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 691,
+    "gap0": 8491,
+    "gap1": 12991,
+    "kind": "pail",
+    "sfx": "slosh",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      110,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubHoneyCombPress",
+    "camel": "HubHoneyCombPress",
+    "prox": "hubHoneyCombPress",
+    "audio": "honeyCombPress",
+    "css": "hub-honey-comb-press",
+    "anim": "hubHoneyCombPressAnim",
+    "title": "honeycomb press",
+    "x": 0.2,
+    "z": 5.4,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 741,
+    "gap0": 7091,
+    "gap1": 13591,
+    "kind": "box",
+    "sfx": "creak",
+    "h1": [
+      220,
+      180,
+      80
+    ],
+    "h2": [
+      180,
+      140,
+      50
+    ]
+  },
+  {
+    "file": "glacierIceScrewClipBag",
+    "camel": "GlacierIceScrewClipBag",
+    "prox": "glacierIceScrewClipBag",
+    "audio": "iceScrewClipBag",
+    "css": "glacier-ice-screw-clip-bag",
+    "anim": "glacierIceScrewClipBagAnim",
+    "title": "ice screw clip bag",
+    "x": -59.5,
+    "z": 74.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 687,
+    "gap0": 7987,
+    "gap1": 14487,
+    "kind": "bin",
+    "sfx": "rattle",
+    "h1": [
+      170,
+      180,
+      190
+    ],
+    "h2": [
+      200,
+      210,
+      220
+    ]
+  },
+  {
+    "file": "lakeBobberTray",
+    "camel": "LakeBobberTray",
+    "prox": "lakeBobberTray",
+    "audio": "bobberTray",
+    "css": "lake-bobber-tray",
+    "anim": "lakeBobberTrayAnim",
+    "title": "bobber tray",
+    "x": 72.0,
+    "z": 52.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 751,
+    "gap0": 7701,
+    "gap1": 12201,
+    "kind": "box",
+    "sfx": "rattle",
+    "h1": [
+      200,
+      80,
+      80
+    ],
+    "h2": [
+      140,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "hubSoapCutter",
+    "camel": "HubSoapCutter",
+    "prox": "hubSoapCutter",
+    "audio": "soapCutter",
+    "css": "hub-soap-cutter",
+    "anim": "hubSoapCutterAnim",
+    "title": "soap cutter",
+    "x": 5.8,
+    "z": 2.7,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 798,
+    "gap0": 7248,
+    "gap1": 13748,
+    "kind": "cleaver",
+    "sfx": "chop",
+    "h1": [
+      220,
+      220,
+      230
+    ],
+    "h2": [
+      180,
+      180,
+      190
+    ]
+  },
+  {
+    "file": "glacierIceShelfCleat",
+    "camel": "GlacierIceShelfCleat",
+    "prox": "glacierIceShelfCleat",
+    "audio": "iceShelfCleat",
+    "css": "glacier-ice-shelf-cleat",
+    "anim": "glacierIceShelfCleatAnim",
+    "title": "ice shelf cleat",
+    "x": -43.0,
+    "z": 82.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 766,
+    "gap0": 6516,
+    "gap1": 13016,
+    "kind": "belay",
+    "sfx": "clink",
+    "h1": [
+      150,
+      190,
+      220
+    ],
+    "h2": [
+      190,
+      220,
+      240
+    ]
+  },
+  {
+    "file": "lakeIceAugerBitBag",
+    "camel": "LakeIceAugerBitBag",
+    "prox": "lakeIceAugerBitBag",
+    "audio": "iceAugerBitBag",
+    "css": "lake-ice-auger-bit-bag",
+    "anim": "lakeIceAugerBitBagAnim",
+    "title": "ice auger bit bag",
+    "x": 67.0,
+    "z": 53.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 726,
+    "gap0": 7626,
+    "gap1": 14126,
+    "kind": "bin",
+    "sfx": "rattle",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "hubChurnBandSpare",
+    "camel": "HubChurnBandSpare",
+    "prox": "hubChurnBandSpare",
+    "audio": "churnBandSpare",
+    "css": "hub-churn-band-spare",
+    "anim": "hubChurnBandSpareAnim",
+    "title": "churn band spare",
+    "x": 6.4,
+    "z": 5.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 742,
+    "gap0": 7542,
+    "gap1": 12042,
+    "kind": "coil",
+    "sfx": "clink",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "glacierSnowBrushBag",
+    "camel": "GlacierSnowBrushBag",
+    "prox": "glacierSnowBrushBag",
+    "audio": "snowBrushBag",
+    "css": "glacier-snow-brush-bag",
+    "anim": "glacierSnowBrushBagAnim",
+    "title": "snow brush bag",
+    "x": -51.5,
+    "z": 59.5,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 775,
+    "gap0": 7325,
+    "gap1": 11825,
+    "kind": "bin",
+    "sfx": "sift",
+    "h1": [
+      200,
+      210,
+      220
+    ],
+    "h2": [
+      160,
+      180,
+      200
+    ]
+  },
+  {
+    "file": "lakeLineSinkerTin",
+    "camel": "LakeLineSinkerTin",
+    "prox": "lakeLineSinkerTin",
+    "audio": "lineSinkerTin",
+    "css": "lake-line-sinker-tin",
+    "anim": "lakeLineSinkerTinAnim",
+    "title": "line sinker tin",
+    "x": 73.5,
+    "z": 56.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 761,
+    "gap0": 8161,
+    "gap1": 12661,
+    "kind": "box",
+    "sfx": "rattle",
+    "h1": [
+      100,
+      100,
+      110
+    ],
+    "h2": [
+      140,
+      160,
+      180
+    ]
+  },
+  {
+    "file": "hubTallowWickSpool",
+    "camel": "HubTallowWickSpool",
+    "prox": "hubTallowWickSpool",
+    "audio": "tallowWickSpool",
+    "css": "hub-tallow-wick-spool",
+    "anim": "hubTallowWickSpoolAnim",
+    "title": "tallow wick spool",
+    "x": 2.2,
+    "z": 6.0,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 793,
+    "gap0": 7743,
+    "gap1": 14243,
+    "kind": "winder",
+    "sfx": "whirr",
+    "h1": [
+      200,
+      180,
+      120
+    ],
+    "h2": [
+      160,
+      140,
+      80
+    ]
+  },
+  {
+    "file": "glacierIceScrewWrenchBag",
+    "camel": "GlacierIceScrewWrenchBag",
+    "prox": "glacierIceScrewWrenchBag",
+    "audio": "iceScrewWrenchBag",
+    "css": "glacier-ice-screw-wrench-bag",
+    "anim": "glacierIceScrewWrenchBagAnim",
+    "title": "ice screw wrench bag",
+    "x": -62.0,
+    "z": 78.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 713,
+    "gap0": 8263,
+    "gap1": 12763,
+    "kind": "bin",
+    "sfx": "clink",
+    "h1": [
+      160,
+      160,
+      170
+    ],
+    "h2": [
+      200,
+      210,
+      220
+    ]
+  },
+  {
+    "file": "lakeIceSkimmerBag",
+    "camel": "LakeIceSkimmerBag",
+    "prox": "lakeIceSkimmerBag",
+    "audio": "iceSkimmerBag",
+    "css": "lake-ice-skimmer-bag",
+    "anim": "lakeIceSkimmerBagAnim",
+    "title": "ice skimmer bag",
+    "x": 58.0,
+    "z": 39.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 770,
+    "gap0": 8020,
+    "gap1": 14520,
+    "kind": "bin",
+    "sfx": "clack",
+    "h1": [
+      140,
+      180,
+      210
+    ],
+    "h2": [
+      100,
+      140,
+      180
+    ]
+  },
+  {
+    "file": "hubMealBinScoop",
+    "camel": "HubMealBinScoop",
+    "prox": "hubMealBinScoop",
+    "audio": "mealBinScoop",
+    "css": "hub-meal-bin-scoop",
+    "anim": "hubMealBinScoopAnim",
+    "title": "meal bin scoop",
+    "x": 6.0,
+    "z": 6.4,
+    "near": 10,
+    "hear": 18,
+    "cue_ms": 680,
+    "gap0": 6830,
+    "gap1": 13330,
+    "kind": "scoop",
+    "sfx": "sift",
+    "h1": [
+      200,
+      180,
+      140
+    ],
+    "h2": [
+      160,
+      140,
+      100
+    ]
+  },
+  {
+    "file": "glacierPrusikBag",
+    "camel": "GlacierPrusikBag",
+    "prox": "glacierPrusikBag",
+    "audio": "prusikBag",
+    "css": "glacier-prusik-bag",
+    "anim": "glacierPrusikBagAnim",
+    "title": "prusik bag",
+    "x": -63.0,
+    "z": 69.0,
+    "near": 13,
+    "hear": 22,
+    "cue_ms": 791,
+    "gap0": 7941,
+    "gap1": 12441,
+    "kind": "bin",
+    "sfx": "cinch",
+    "h1": [
+      150,
+      110,
+      70
+    ],
+    "h2": [
+      180,
+      200,
+      220
+    ]
+  },
+  {
+    "file": "lakeHoleCoverRope",
+    "camel": "LakeHoleCoverRope",
+    "prox": "lakeHoleCoverRope",
+    "audio": "holeCoverRope",
+    "css": "lake-hole-cover-rope",
+    "anim": "lakeHoleCoverRopeAnim",
+    "title": "hole cover rope",
+    "x": 61.0,
+    "z": 48.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 775,
+    "gap0": 6975,
+    "gap1": 11475,
+    "kind": "coil",
+    "sfx": "settle",
+    "h1": [
+      120,
+      150,
+      180
+    ],
+    "h2": [
+      90,
+      120,
+      150
+    ]
+  }
+]

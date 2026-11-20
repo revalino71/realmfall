@@ -1645,6 +1645,2007 @@
 - [x] 999275: REALISM.md + slim client rebuild
 - [x] Build verified
 
+### Stages 999276–999280 (Whetstone, ladder & sled)
+- [x] 999276: Hub sharpening stone (whetstone + scrape SFX)
+- [x] 999277: Glacier ice ladder (ladder + creak SFX)
+- [x] 999278: Outskirts sled run (sled + squeak SFX)
+- [x] 999279: Whet/ladder/sled polish
+- [x] 999280: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999281–999285 (Mortar, ice plate & skull)
+- [x] 999281: Hub spice mortar (mortar + grind SFX)
+- [x] 999282: Lake ice crack plate (plate + crack SFX + HUD)
+- [x] 999283: Rift whispering skull (skull + whisper + HUD)
+- [x] 999284: Mortar/plate/skull polish
+- [x] 999285: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999286–999290 (Churn, ice spike & scarecrow)
+- [x] 999286: Hub butter churn (churn + plunge SFX)
+- [x] 999287: Glacier ice spike (spikes + ring SFX + HUD)
+- [x] 999288: Outskirts scarecrow (scarecrow + flap SFX)
+- [x] 999289: Churn/spike/scarecrow polish
+- [x] 999290: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999291–999295 (Stool, buoy & bone chime)
+- [x] 999291: Hub milking stool (stool + scoot SFX)
+- [x] 999292: Lake ice buoy (buoy + groan SFX + HUD)
+- [x] 999293: Rift bone wind-chime (bones + clack SFX + HUD)
+- [x] 999294: Stool/buoy/chime polish
+- [x] 999295: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999296–999300 (Sack, prayer wheel & fox den)
+- [x] 999296: Hub grain sack (sacks + settle SFX)
+- [x] 999297: Glacier prayer wheel (wheel + spin drone + HUD)
+- [x] 999298: Outskirts fox den (den + yip SFX + HUD)
+- [x] 999299: Sack/wheel/fox polish
+- [x] 999300: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999301–999305 (Honey, ice lantern & void bell)
+- [x] 999301: Hub honey pot (pot + drip SFX)
+- [x] 999302: Lake ice lantern (lantern + cold hiss + HUD)
+- [x] 999303: Rift void bell (bell + hollow ring + HUD)
+- [x] 999304: Honey/lantern/bell polish
+- [x] 999305: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999306–999310 (Oven, cairn & rabbit hutch)
+- [x] 999306: Hub bread oven (oven + crackle SFX + HUD)
+- [x] 999307: Glacier snow cairn (cairn + pebble clack + HUD)
+- [x] 999308: Outskirts rabbit hutch (hutch + thump SFX + HUD)
+- [x] 999309: Oven/cairn/hutch polish
+- [x] 999310: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999311–999315 (Cider press, ice bench & soul lantern)
+- [x] 999311: Hub cider press (press + squelch SFX + HUD)
+- [x] 999312: Lake ice bench (bench + groan SFX + HUD)
+- [x] 999313: Rift soul lantern (lantern + pulse SFX + HUD)
+- [x] 999314: Cider/bench/soul polish
+- [x] 999315: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999316–999320 (Smokehouse, ice throne & windmill)
+- [x] 999316: Hub smokehouse (shed + vent SFX + HUD)
+- [x] 999317: Glacier ice throne (throne + ring SFX + HUD)
+- [x] 999318: Outskirts windmill (mill + creak SFX + HUD)
+- [x] 999319: Smoke/throne/mill polish
+- [x] 999320: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999321–999325 (Loom, fishing hut & void mirror)
+- [x] 999321: Hub loom (loom + weave click + HUD)
+- [x] 999322: Lake ice fishing hut (hut + door bang + HUD)
+- [x] 999323: Rift void mirror (mirror + ripple chime + HUD)
+- [x] 999324: Loom/hut/mirror polish
+- [x] 999325: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999326–999330 (Pottery, ice totem & beehive)
+- [x] 999326: Hub pottery wheel (wheel + clay hum + HUD)
+- [x] 999327: Glacier ice totem (totem + glyph pulse + HUD)
+- [x] 999328: Outskirts beehive (hive + buzz SFX + HUD)
+- [x] 999329: Pottery/totem/hive polish
+- [x] 999330: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999331–999335 (Quench, ice pier & shadow gate)
+- [x] 999331: Hub quench tub (tub + hiss SFX + HUD)
+- [x] 999332: Lake ice pier (pier + creak SFX + HUD)
+- [x] 999333: Rift shadow gate (gate + void hum + HUD)
+- [x] 999334: Quench/pier/gate polish
+- [x] 999335: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999336–999340 (Herb rack, ice sled & scare lantern)
+- [x] 999336: Hub herb drying rack (rack + rustle SFX + HUD)
+- [x] 999337: Glacier ice sled (sled + scrape SFX + HUD)
+- [x] 999338: Outskirts scare-crow lantern (lantern + rattle SFX + HUD)
+- [x] 999339: Herb/sled/lantern polish
+- [x] 999340: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999341–999345 (Cheese, pick cache & reed whistle)
+- [x] 999341: Hub cheese wheel (wheel + cut scrape SFX + HUD)
+- [x] 999342: Glacier ice pick cache (cache + clink SFX + HUD)
+- [x] 999343: Lake reed whistle (whistle + wind-note SFX + HUD)
+- [x] 999344: Cheese/pick/whistle polish
+- [x] 999345: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999346–999350 (Candle mold, snow shovel & fence gate)
+- [x] 999346: Hub candle mold (mold + wax pour SFX + HUD)
+- [x] 999347: Glacier snow shovel (shovel + scrape SFX + HUD)
+- [x] 999348: Outskirts fence gate (gate + latch rattle SFX + HUD)
+- [x] 999349: Candle/shovel/gate polish
+- [x] 999350: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999351–999355 (Kettle lid, ice bucket & fishing stool)
+- [x] 999351: Hub kettle lid (lid + rattle SFX + HUD)
+- [x] 999352: Glacier ice bucket (bucket + clink SFX + HUD)
+- [x] 999353: Lake fishing stool (stool + creak SFX + HUD)
+- [x] 999354: Lid/bucket/stool polish
+- [x] 999355: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999356–999360 (Spice jar, snow stake & wood pile)
+- [x] 999356: Hub spice jar (jar + seed rattle SFX + HUD)
+- [x] 999357: Glacier snow stake (stake + cloth snap SFX + HUD)
+- [x] 999358: Outskirts wood pile (pile + settle thud SFX + HUD)
+- [x] 999359: Jar/stake/pile polish
+- [x] 999360: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999361–999365 (Water ladle, ice tongs & bait bucket)
+- [x] 999361: Hub water ladle (ladle + dip splash SFX + HUD)
+- [x] 999362: Glacier ice tongs (tongs + clack SFX + HUD)
+- [x] 999363: Lake bait bucket (bucket + slosh SFX + HUD)
+- [x] 999364: Ladle/tongs/bait polish
+- [x] 999365: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999366–999370 (Broom lean, snow shoes & birdhouse)
+- [x] 999366: Hub lean broom (broom + slip clack SFX + HUD)
+- [x] 999367: Glacier snow shoes (shoes + frame clack SFX + HUD)
+- [x] 999368: Outskirts birdhouse (house + chirp SFX + HUD)
+- [x] 999369: Lean/shoes/bird polish
+- [x] 999370: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999371–999375 (Washboard, ladder rung & ice auger)
+- [x] 999371: Hub washboard (board + scrub scrape SFX + HUD)
+- [x] 999372: Glacier ladder rung (rung + ice groan SFX + HUD)
+- [x] 999373: Lake ice auger (auger + bit scrape SFX + HUD)
+- [x] 999374: Wash/rung/auger polish
+- [x] 999375: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999376–999380 (Butter paddle, ice piton & tip-up)
+- [x] 999376: Hub butter paddle (paddle + slap SFX + HUD)
+- [x] 999377: Glacier ice piton (piton + ring SFX + HUD)
+- [x] 999378: Lake ice tip-up (tip-up + flag snap SFX + HUD)
+- [x] 999379: Paddle/piton/tip-up polish
+- [x] 999380: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999381–999385 (dough bowl, ice screw, ice gaff)
+- [x] 999381: Hub dough bowl (dough bowl + SFX + HUD)
+- [x] 999382: Glacier ice screw (ice screw + SFX + HUD)
+- [x] 999383: Lake ice gaff (ice gaff + SFX + HUD)
+- [x] 999384: dough/ice/ice polish
+- [x] 999385: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999386–999390 (rolling pin, belay plate, jig stick)
+- [x] 999386: Hub rolling pin (rolling pin + SFX + HUD)
+- [x] 999387: Glacier belay plate (belay plate + SFX + HUD)
+- [x] 999388: Lake jig stick (jig stick + SFX + HUD)
+- [x] 999389: rolling/belay/jig polish
+- [x] 999390: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999391–999395 (milk pail, rope coil, minnow trap)
+- [x] 999391: Hub milk pail (milk pail + SFX + HUD)
+- [x] 999392: Glacier rope coil (rope coil + SFX + HUD)
+- [x] 999393: Lake minnow trap (minnow trap + SFX + HUD)
+- [x] 999394: milk/rope/minnow polish
+- [x] 999395: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999396–999400 (flour scoop, ice bollard, ice chisel)
+- [x] 999396: Hub flour scoop (flour scoop + SFX + HUD)
+- [x] 999397: Glacier ice bollard (ice bollard + SFX + HUD)
+- [x] 999398: Lake ice chisel (ice chisel + SFX + HUD)
+- [x] 999399: flour/ice/ice polish
+- [x] 999400: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999401–999405 (yeast jar, snow anchor, hole cover)
+- [x] 999401: Hub yeast jar (yeast jar + SFX + HUD)
+- [x] 999402: Glacier snow anchor (snow anchor + SFX + HUD)
+- [x] 999403: Lake hole cover (hole cover + SFX + HUD)
+- [x] 999404: yeast/snow/hole polish
+- [x] 999405: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999406–999410 (butter crook, crampon rack, ice skimmer)
+- [x] 999406: Hub butter crook (butter crook + SFX + HUD)
+- [x] 999407: Glacier crampon rack (crampon rack + SFX + HUD)
+- [x] 999408: Lake ice skimmer (ice skimmer + SFX + HUD)
+- [x] 999409: butter/crampon/ice polish
+- [x] 999410: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999411–999415 (salt box, ice screw rack, bait board)
+- [x] 999411: Hub salt box (salt box + SFX + HUD)
+- [x] 999412: Glacier ice screw rack (ice screw rack + SFX + HUD)
+- [x] 999413: Lake bait board (bait board + SFX + HUD)
+- [x] 999414: salt/ice/bait polish
+- [x] 999415: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999416–999420 (herb pestle, snow probe, line winder)
+- [x] 999416: Hub herb pestle (herb pestle + SFX + HUD)
+- [x] 999417: Glacier snow probe (snow probe + SFX + HUD)
+- [x] 999418: Lake line winder (line winder + SFX + HUD)
+- [x] 999419: herb/snow/line polish
+- [x] 999420: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999421–999425 (cutting board, ice axe leash, ice cleaver)
+- [x] 999421: Hub cutting board (cutting board + SFX + HUD)
+- [x] 999422: Glacier ice axe leash (ice axe leash + SFX + HUD)
+- [x] 999423: Lake ice cleaver (ice cleaver + SFX + HUD)
+- [x] 999424: cutting/ice/ice polish
+- [x] 999425: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999426–999430 (bread peel, prusik coil, depth sounder)
+- [x] 999426: Hub bread peel (bread peel + SFX + HUD)
+- [x] 999427: Glacier prusik coil (prusik coil + SFX + HUD)
+- [x] 999428: Lake depth sounder (depth sounder + SFX + HUD)
+- [x] 999429: bread/prusik/depth polish
+- [x] 999430: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999431–999435 (copper kettle, ice screw bin, tip-up sled)
+- [x] 999431: Hub copper kettle (copper kettle + SFX + HUD)
+- [x] 999432: Glacier ice screw bin (ice screw bin + SFX + HUD)
+- [x] 999433: Lake tip-up sled (tip-up sled + SFX + HUD)
+- [x] 999434: polish
+- [x] 999435: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999436–999440 (spice crate, marker stake, fish crate)
+- [x] 999436: Hub spice crate (spice crate + SFX + HUD)
+- [x] 999437: Glacier marker stake (marker stake + SFX + HUD)
+- [x] 999438: Lake fish crate (fish crate + SFX + HUD)
+- [x] 999439: polish
+- [x] 999440: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999441–999445 (lantern pole, snow fence, ice sawhorse)
+- [x] 999441: Hub lantern pole (lantern pole + SFX + HUD)
+- [x] 999442: Glacier snow fence (snow fence + SFX + HUD)
+- [x] 999443: Lake ice sawhorse (ice sawhorse + SFX + HUD)
+- [x] 999444: polish
+- [x] 999445: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999446–999450 (wash bucket, ice maul, drying net)
+- [x] 999446: Hub wash bucket (wash bucket + SFX + HUD)
+- [x] 999447: Glacier ice maul (ice maul + SFX + HUD)
+- [x] 999448: Lake drying net (drying net + SFX + HUD)
+- [x] 999449: polish
+- [x] 999450: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999451–999455 (firewood crib, ice pick belt, ice block)
+- [x] 999451: Hub firewood crib (firewood crib + SFX + HUD)
+- [x] 999452: Glacier ice pick belt (ice pick belt + SFX + HUD)
+- [x] 999453: Lake ice block (ice block + SFX + HUD)
+- [x] 999454: polish
+- [x] 999455: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999456–999460 (tallow pot, snow brush, spear rack)
+- [x] 999456: Hub tallow pot (tallow pot + SFX + HUD)
+- [x] 999457: Glacier snow brush (snow brush + SFX + HUD)
+- [x] 999458: Lake spear rack (spear rack + SFX + HUD)
+- [x] 999459: polish
+- [x] 999460: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999461–999465 (meal bin, carabiner chain, ice tongs lean)
+- [x] 999461: Hub meal bin (meal bin + SFX + HUD)
+- [x] 999462: Glacier carabiner chain (carabiner chain + SFX + HUD)
+- [x] 999463: Lake ice tongs lean (ice tongs lean + SFX + HUD)
+- [x] 999464: polish
+- [x] 999465: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999466–999470 (ash bucket, ice shelf brace, bobber box)
+- [x] 999466: Hub ash bucket (ash bucket + SFX + HUD)
+- [x] 999467: Glacier ice shelf brace (ice shelf brace + SFX + HUD)
+- [x] 999468: Lake bobber box (bobber box + SFX + HUD)
+- [x] 999469: polish
+- [x] 999470: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999471–999475 (soap dish, snow gauge, ice mallet)
+- [x] 999471: Hub soap dish (soap dish + SFX + HUD)
+- [x] 999472: Glacier snow gauge (snow gauge + SFX + HUD)
+- [x] 999473: Lake ice mallet (ice mallet + SFX + HUD)
+- [x] 999474: polish
+- [x] 999475: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999476–999480 (drying rack, ice screw wand, hole brush)
+- [x] 999476: Hub drying rack (drying rack + SFX + HUD)
+- [x] 999477: Glacier ice screw wand (ice screw wand + SFX + HUD)
+- [x] 999478: Lake hole brush (hole brush + SFX + HUD)
+- [x] 999479: polish
+- [x] 999480: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999481–999485 (nail keg, ice screw wand lean, ice scoop)
+- [x] 999481: Hub nail keg (nail keg + SFX + HUD)
+- [x] 999482: Glacier ice screw wand lean (ice screw wand lean + SFX + HUD)
+- [x] 999483: Lake ice scoop (ice scoop + SFX + HUD)
+- [x] 999484: polish
+- [x] 999485: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999486–999490 (twine spool, snow shovel lean, fish scaler)
+- [x] 999486: Hub twine spool (twine spool + SFX + HUD)
+- [x] 999487: Glacier snow shovel lean (snow shovel lean + SFX + HUD)
+- [x] 999488: Lake fish scaler (fish scaler + SFX + HUD)
+- [x] 999489: polish
+- [x] 999490: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999491–999495 (ink pot, ice bolt, decoy duck)
+- [x] 999491: Hub ink pot (ink pot + SFX + HUD)
+- [x] 999492: Glacier ice bolt (ice bolt + SFX + HUD)
+- [x] 999493: Lake decoy duck (decoy duck + SFX + HUD)
+- [x] 999494: polish
+- [x] 999495: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999496–999500 (beeswax brick, snow stake lean, ice saw lean)
+- [x] 999496: Hub beeswax brick (beeswax brick + SFX + HUD)
+- [x] 999497: Glacier snow stake lean (snow stake lean + SFX + HUD)
+- [x] 999498: Lake ice saw lean (ice saw lean + SFX + HUD)
+- [x] 999499: polish
+- [x] 999500: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999501–999505 (ladle hook, ice screw bag, tip-up flag spare)
+- [x] 999501: Hub ladle hook (ladle hook + SFX + HUD)
+- [x] 999502: Glacier ice screw bag (ice screw bag + SFX + HUD)
+- [x] 999503: Lake tip-up flag spare (tip-up flag spare + SFX + HUD)
+- [x] 999504: polish
+- [x] 999505: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999506–999510 (salt crock, rope bag, minnow bucket)
+- [x] 999506: Hub salt crock (salt crock + SFX + HUD)
+- [x] 999507: Glacier rope bag (rope bag + SFX + HUD)
+- [x] 999508: Lake minnow bucket (minnow bucket + SFX + HUD)
+- [x] 999509: polish
+- [x] 999510: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999511–999515 (bellows lean, ice screw sleeve, ice chisel lean)
+- [x] 999511: Hub bellows lean (bellows lean + SFX + HUD)
+- [x] 999512: Glacier ice screw sleeve (ice screw sleeve + SFX + HUD)
+- [x] 999513: Lake ice chisel lean (ice chisel lean + SFX + HUD)
+- [x] 999514: polish
+- [x] 999515: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999516–999520 (herb bundle, deadman anchor, line cutter)
+- [x] 999516: Hub herb bundle (herb bundle + SFX + HUD)
+- [x] 999517: Glacier deadman anchor (deadman anchor + SFX + HUD)
+- [x] 999518: Lake line cutter (line cutter + SFX + HUD)
+- [x] 999519: polish
+- [x] 999520: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999521–999525 (tinder box, ice axe lean, hole skimmer)
+- [x] 999521: Hub tinder box (tinder box + SFX + HUD)
+- [x] 999522: Glacier ice axe lean (ice axe lean + SFX + HUD)
+- [x] 999523: Lake hole skimmer (hole skimmer + SFX + HUD)
+- [x] 999524: polish
+- [x] 999525: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999526–999530 (candle stub, snow probe lean, ice cleat)
+- [x] 999526: Hub candle stub (candle stub + SFX + HUD)
+- [x] 999527: Glacier snow probe lean (snow probe lean + SFX + HUD)
+- [x] 999528: Lake ice cleat (ice cleat + SFX + HUD)
+- [x] 999529: polish
+- [x] 999530: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999531–999535 (marinade jar, ice screw clip, bait knife)
+- [x] 999531: Hub marinade jar (marinade jar + SFX + HUD)
+- [x] 999532: Glacier ice screw clip (ice screw clip + SFX + HUD)
+- [x] 999533: Lake bait knife (bait knife + SFX + HUD)
+- [x] 999534: polish
+- [x] 999535: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999536–999540 (flour dustpan, snow wall stake, ice auger bit)
+- [x] 999536: Hub flour dustpan (flour dustpan + SFX + HUD)
+- [x] 999537: Glacier snow wall stake (snow wall stake + SFX + HUD)
+- [x] 999538: Lake ice auger bit (ice auger bit + SFX + HUD)
+- [x] 999539: polish
+- [x] 999540: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999541–999545 (oil lamp, ice shelf hook, fish stringer)
+- [x] 999541: Hub oil lamp (oil lamp + SFX + HUD)
+- [x] 999542: Glacier ice shelf hook (ice shelf hook + SFX + HUD)
+- [x] 999543: Lake fish stringer (fish stringer + SFX + HUD)
+- [x] 999544: polish
+- [x] 999545: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999546–999550 (cheese cloth, belay loop, ice push bar)
+- [x] 999546: Hub cheese cloth (cheese cloth + SFX + HUD)
+- [x] 999547: Glacier belay loop (belay loop + SFX + HUD)
+- [x] 999548: Lake ice push bar (ice push bar + SFX + HUD)
+- [x] 999549: polish
+- [x] 999550: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999551–999555 (smoker hook, ice screw brush, tip-up spool)
+- [x] 999551: Hub smoker hook (smoker hook + SFX + HUD)
+- [x] 999552: Glacier ice screw brush (ice screw brush + SFX + HUD)
+- [x] 999553: Lake tip-up spool (tip-up spool + SFX + HUD)
+- [x] 999554: polish
+- [x] 999555: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999556–999560 (vinegar jug, snow saw, ice block tong)
+- [x] 999556: Hub vinegar jug (vinegar jug + SFX + HUD)
+- [x] 999557: Glacier snow saw (snow saw + SFX + HUD)
+- [x] 999558: Lake ice block tong (ice block tong + SFX + HUD)
+- [x] 999559: polish
+- [x] 999560: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999561–999565 (pepper mill, ice screw wrench, depth line)
+- [x] 999561: Hub pepper mill (pepper mill + SFX + HUD)
+- [x] 999562: Glacier ice screw wrench (ice screw wrench + SFX + HUD)
+- [x] 999563: Lake depth line (depth line + SFX + HUD)
+- [x] 999564: polish
+- [x] 999565: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999566–999570 (bread board, crampon bag, ice hole lid)
+- [x] 999566: Hub bread board (bread board + SFX + HUD)
+- [x] 999567: Glacier crampon bag (crampon bag + SFX + HUD)
+- [x] 999568: Lake ice hole lid (ice hole lid + SFX + HUD)
+- [x] 999569: polish
+- [x] 999570: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999571–999575 (lye jar, ice screw pad, reed bundle)
+- [x] 999571: Hub lye jar (lye jar + SFX + HUD)
+- [x] 999572: Glacier ice screw pad (ice screw pad + SFX + HUD)
+- [x] 999573: Lake reed bundle (reed bundle + SFX + HUD)
+- [x] 999574: polish
+- [x] 999575: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999576–999580 (smoke hook, snow pit kit, ice gaff lean)
+- [x] 999576: Hub smoke hook (smoke hook + SFX + HUD)
+- [x] 999577: Glacier snow pit kit (snow pit kit + SFX + HUD)
+- [x] 999578: Lake ice gaff lean (ice gaff lean + SFX + HUD)
+- [x] 999579: polish
+- [x] 999580: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999581–999585 (soap kettle, ice screw rack lean, fish gut board)
+- [x] 999581: Hub soap kettle (soap kettle + SFX + HUD)
+- [x] 999582: Glacier ice screw rack lean (ice screw rack lean + SFX + HUD)
+- [x] 999583: Lake fish gut board (fish gut board + SFX + HUD)
+- [x] 999584: polish
+- [x] 999585: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999586–999590 (butter mold, snow wall brace, ice pick lean)
+- [x] 999586: Hub butter mold (butter mold + SFX + HUD)
+- [x] 999587: Glacier snow wall brace (snow wall brace + SFX + HUD)
+- [x] 999588: Lake ice pick lean (ice pick lean + SFX + HUD)
+- [x] 999589: polish
+- [x] 999590: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999591–999595 (yarn basket, ice screw wand bag, tip-up base)
+- [x] 999591: Hub yarn basket (yarn basket + SFX + HUD)
+- [x] 999592: Glacier ice screw wand bag (ice screw wand bag + SFX + HUD)
+- [x] 999593: Lake tip-up base (tip-up base + SFX + HUD)
+- [x] 999594: polish
+- [x] 999595: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999596–999600 (knife block, ice screw sleeve lean, fish creel)
+- [x] 999596: Hub knife block (knife block + SFX + HUD)
+- [x] 999597: Glacier ice screw sleeve lean (ice screw sleeve lean + SFX + HUD)
+- [x] 999598: Lake fish creel (fish creel + SFX + HUD)
+- [x] 999599: polish
+- [x] 999600: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999601–999605 (linen press, snow fence post, ice saw blade)
+- [x] 999601: Hub linen press (linen press + SFX + HUD)
+- [x] 999602: Glacier snow fence post (snow fence post + SFX + HUD)
+- [x] 999603: Lake ice saw blade (ice saw blade + SFX + HUD)
+- [x] 999604: polish
+- [x] 999605: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999606–999610 (honey dipper, ice screw clip lean, bobber rack)
+- [x] 999606: Hub honey dipper (honey dipper + SFX + HUD)
+- [x] 999607: Glacier ice screw clip lean (ice screw clip lean + SFX + HUD)
+- [x] 999608: Lake bobber rack (bobber rack + SFX + HUD)
+- [x] 999609: polish
+- [x] 999610: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999611–999615 (soap bar, ice shelf post, ice auger handle)
+- [x] 999611: Hub soap bar (soap bar + SFX + HUD)
+- [x] 999612: Glacier ice shelf post (ice shelf post + SFX + HUD)
+- [x] 999613: Lake ice auger handle (ice auger handle + SFX + HUD)
+- [x] 999614: polish
+- [x] 999615: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999616–999620 (churn dasher spare, snow brush lean, line sinker box)
+- [x] 999616: Hub churn dasher spare (churn dasher spare + SFX + HUD)
+- [x] 999617: Glacier snow brush lean (snow brush lean + SFX + HUD)
+- [x] 999618: Lake line sinker box (line sinker box + SFX + HUD)
+- [x] 999619: polish
+- [x] 999620: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999621–999625 (tallow candle mold, ice screw wrench lean, ice skimmer lean)
+- [x] 999621: Hub tallow candle mold (tallow candle mold + SFX + HUD)
+- [x] 999622: Glacier ice screw wrench lean (ice screw wrench lean + SFX + HUD)
+- [x] 999623: Lake ice skimmer lean (ice skimmer lean + SFX + HUD)
+- [x] 999624: polish
+- [x] 999625: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999626–999630 (meal scoop, prusik spare, hole cover lean)
+- [x] 999626: Hub meal scoop (meal scoop + SFX + HUD)
+- [x] 999627: Glacier prusik spare (prusik spare + SFX + HUD)
+- [x] 999628: Lake hole cover lean (hole cover lean + SFX + HUD)
+- [x] 999629: polish
+- [x] 999630: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999631–999635 (lye bucket, ice screw pad lean, fish scaler lean)
+- [x] 999631: Hub lye bucket (lye bucket + SFX + HUD)
+- [x] 999632: Glacier ice screw pad lean (ice screw pad lean + SFX + HUD)
+- [x] 999633: Lake fish scaler lean (fish scaler lean + SFX + HUD)
+- [x] 999634: polish
+- [x] 999635: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999636–999640 (ink well, snow gauge lean, ice mallet lean)
+- [x] 999636: Hub ink well (ink well + SFX + HUD)
+- [x] 999637: Glacier snow gauge lean (snow gauge lean + SFX + HUD)
+- [x] 999638: Lake ice mallet lean (ice mallet lean + SFX + HUD)
+- [x] 999639: polish
+- [x] 999640: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999641–999645 (pepper pot, ice bolt lean, decoy rack)
+- [x] 999641: Hub pepper pot (pepper pot + SFX + HUD)
+- [x] 999642: Glacier ice bolt lean (ice bolt lean + SFX + HUD)
+- [x] 999643: Lake decoy rack (decoy rack + SFX + HUD)
+- [x] 999644: polish
+- [x] 999645: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999646–999650 (beeswax pot, snow shovel rack, ice cleat pair)
+- [x] 999646: Hub beeswax pot (beeswax pot + SFX + HUD)
+- [x] 999647: Glacier snow shovel rack (snow shovel rack + SFX + HUD)
+- [x] 999648: Lake ice cleat pair (ice cleat pair + SFX + HUD)
+- [x] 999649: polish
+- [x] 999650: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999651–999655 (twine ball, ice screw bag lean, tip-up flag box)
+- [x] 999651: Hub twine ball (twine ball + SFX + HUD)
+- [x] 999652: Glacier ice screw bag lean (ice screw bag lean + SFX + HUD)
+- [x] 999653: Lake tip-up flag box (tip-up flag box + SFX + HUD)
+- [x] 999654: polish
+- [x] 999655: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999656–999660 (salt scoop, rope bag lean, minnow net)
+- [x] 999656: Hub salt scoop (salt scoop + SFX + HUD)
+- [x] 999657: Glacier rope bag lean (rope bag lean + SFX + HUD)
+- [x] 999658: Lake minnow net (minnow net + SFX + HUD)
+- [x] 999659: polish
+- [x] 999660: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999661–999665 (ash pan, ice shelf brace lean, bobber box lean)
+- [x] 999661: Hub ash pan (ash pan + SFX + HUD)
+- [x] 999662: Glacier ice shelf brace lean (ice shelf brace lean + SFX + HUD)
+- [x] 999663: Lake bobber box lean (bobber box lean + SFX + HUD)
+- [x] 999664: polish
+- [x] 999665: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999666–999670 (soap rack, snow probe rack, hole brush lean)
+- [x] 999666: Hub soap rack (soap rack + SFX + HUD)
+- [x] 999667: Glacier snow probe rack (snow probe rack + SFX + HUD)
+- [x] 999668: Lake hole brush lean (hole brush lean + SFX + HUD)
+- [x] 999669: polish
+- [x] 999670: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999671–999675 (drying pegs, ice axe rack, ice cleaver lean)
+- [x] 999671: Hub drying pegs (drying pegs + SFX + HUD)
+- [x] 999672: Glacier ice axe rack (ice axe rack + SFX + HUD)
+- [x] 999673: Lake ice cleaver lean (ice cleaver lean + SFX + HUD)
+- [x] 999674: polish
+- [x] 999675: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999676–999680 (bread peel lean, crampon pair, depth sounder lean)
+- [x] 999676: Hub bread peel lean (bread peel lean + SFX + HUD)
+- [x] 999677: Glacier crampon pair (crampon pair + SFX + HUD)
+- [x] 999678: Lake depth sounder lean (depth sounder lean + SFX + HUD)
+- [x] 999679: polish
+- [x] 999680: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999681–999685 (copper pan, ice screw wand rack, fish gut knife)
+- [x] 999681: Hub copper pan (copper pan + SFX + HUD)
+- [x] 999682: Glacier ice screw wand rack (ice screw wand rack + SFX + HUD)
+- [x] 999683: Lake fish gut knife (fish gut knife + SFX + HUD)
+- [x] 999684: polish
+- [x] 999685: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999686–999690 (butter crook lean, snow wall ladder, ice pick rack)
+- [x] 999686: Hub butter crook lean (butter crook lean + SFX + HUD)
+- [x] 999687: Glacier snow wall ladder (snow wall ladder + SFX + HUD)
+- [x] 999688: Lake ice pick rack (ice pick rack + SFX + HUD)
+- [x] 999689: polish
+- [x] 999690: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999691–999695 (yarn spindle, ice screw wand case, tip-up arm)
+- [x] 999691: Hub yarn spindle (yarn spindle + SFX + HUD)
+- [x] 999692: Glacier ice screw wand case (ice screw wand case + SFX + HUD)
+- [x] 999693: Lake tip-up arm (tip-up arm + SFX + HUD)
+- [x] 999694: polish
+- [x] 999695: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999696–999700 (knife steel, ice screw sleeve rack, fish creel lean)
+- [x] 999696: Hub knife steel (knife steel + SFX + HUD)
+- [x] 999697: Glacier ice screw sleeve rack (ice screw sleeve rack + SFX + HUD)
+- [x] 999698: Lake fish creel lean (fish creel lean + SFX + HUD)
+- [x] 999699: polish
+- [x] 999700: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999701–999705 (linen roll, snow fence rail, ice saw frame)
+- [x] 999701: Hub linen roll (linen roll + SFX + HUD)
+- [x] 999702: Glacier snow fence rail (snow fence rail + SFX + HUD)
+- [x] 999703: Lake ice saw frame (ice saw frame + SFX + HUD)
+- [x] 999704: polish
+- [x] 999705: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999706–999710 (honeycomb tray, ice screw clip rack, bobber crate)
+- [x] 999706: Hub honeycomb tray (honeycomb tray + SFX + HUD)
+- [x] 999707: Glacier ice screw clip rack (ice screw clip rack + SFX + HUD)
+- [x] 999708: Lake bobber crate (bobber crate + SFX + HUD)
+- [x] 999709: polish
+- [x] 999710: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999711–999715 (soap shavings, ice shelf rail, ice auger cradle)
+- [x] 999711: Hub soap shavings (soap shavings + SFX + HUD)
+- [x] 999712: Glacier ice shelf rail (ice shelf rail + SFX + HUD)
+- [x] 999713: Lake ice auger cradle (ice auger cradle + SFX + HUD)
+- [x] 999714: polish
+- [x] 999715: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999716–999720 (churn lid spare, snow brush rack, line sinker pouch)
+- [x] 999716: Hub churn lid spare (churn lid spare + SFX + HUD)
+- [x] 999717: Glacier snow brush rack (snow brush rack + SFX + HUD)
+- [x] 999718: Lake line sinker pouch (line sinker pouch + SFX + HUD)
+- [x] 999719: polish
+- [x] 999720: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999721–999725 (tallow dip tray, ice screw wrench rack, ice skimmer rack)
+- [x] 999721: Hub tallow dip tray (tallow dip tray + SFX + HUD)
+- [x] 999722: Glacier ice screw wrench rack (ice screw wrench rack + SFX + HUD)
+- [x] 999723: Lake ice skimmer rack (ice skimmer rack + SFX + HUD)
+- [x] 999724: polish
+- [x] 999725: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999726–999730 (meal bin lid, prusik rack, hole cover rack)
+- [x] 999726: Hub meal bin lid (meal bin lid + SFX + HUD)
+- [x] 999727: Glacier prusik rack (prusik rack + SFX + HUD)
+- [x] 999728: Lake hole cover rack (hole cover rack + SFX + HUD)
+- [x] 999729: polish
+- [x] 999730: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999731–999735 (lye scoop, ice screw pad rack, fish scaler rack)
+- [x] 999731: Hub lye scoop (lye scoop + SFX + HUD)
+- [x] 999732: Glacier ice screw pad rack (ice screw pad rack + SFX + HUD)
+- [x] 999733: Lake fish scaler rack (fish scaler rack + SFX + HUD)
+- [x] 999734: polish
+- [x] 999735: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999736–999740 (ink stand, snow gauge rack, ice mallet rack)
+- [x] 999736: Hub ink stand (ink stand + SFX + HUD)
+- [x] 999737: Glacier snow gauge rack (snow gauge rack + SFX + HUD)
+- [x] 999738: Lake ice mallet rack (ice mallet rack + SFX + HUD)
+- [x] 999739: polish
+- [x] 999740: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999741–999745 (pepper grinder, ice bolt rack, decoy crate)
+- [x] 999741: Hub pepper grinder (pepper grinder + SFX + HUD)
+- [x] 999742: Glacier ice bolt rack (ice bolt rack + SFX + HUD)
+- [x] 999743: Lake decoy crate (decoy crate + SFX + HUD)
+- [x] 999744: polish
+- [x] 999745: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999746–999750 (beeswax block, snow shovel cradle, ice cleat bag)
+- [x] 999746: Hub beeswax block (beeswax block + SFX + HUD)
+- [x] 999747: Glacier snow shovel cradle (snow shovel cradle + SFX + HUD)
+- [x] 999748: Lake ice cleat bag (ice cleat bag + SFX + HUD)
+- [x] 999749: polish
+- [x] 999750: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999751–999755 (twine hook, ice screw bag rack, tip-up flag pole)
+- [x] 999751: Hub twine hook (twine hook + SFX + HUD)
+- [x] 999752: Glacier ice screw bag rack (ice screw bag rack + SFX + HUD)
+- [x] 999753: Lake tip-up flag pole (tip-up flag pole + SFX + HUD)
+- [x] 999754: polish
+- [x] 999755: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999756–999760 (salt cellar, rope bag rack, minnow net lean)
+- [x] 999756: Hub salt cellar (salt cellar + SFX + HUD)
+- [x] 999757: Glacier rope bag rack (rope bag rack + SFX + HUD)
+- [x] 999758: Lake minnow net lean (minnow net lean + SFX + HUD)
+- [x] 999759: polish
+- [x] 999760: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999761–999765 (ash rake, ice shelf brace rack, bobber box rack)
+- [x] 999761: Hub ash rake (ash rake + SFX + HUD)
+- [x] 999762: Glacier ice shelf brace rack (ice shelf brace rack + SFX + HUD)
+- [x] 999763: Lake bobber box rack (bobber box rack + SFX + HUD)
+- [x] 999764: polish
+- [x] 999765: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999766–999770 (soap shelf, snow probe bag, hole brush rack)
+- [x] 999766: Hub soap shelf (soap shelf + SFX + HUD)
+- [x] 999767: Glacier snow probe bag (snow probe bag + SFX + HUD)
+- [x] 999768: Lake hole brush rack (hole brush rack + SFX + HUD)
+- [x] 999769: polish
+- [x] 999770: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999771–999775 (drying line peg, ice axe bag, ice cleaver rack)
+- [x] 999771: Hub drying line peg (drying line peg + SFX + HUD)
+- [x] 999772: Glacier ice axe bag (ice axe bag + SFX + HUD)
+- [x] 999773: Lake ice cleaver rack (ice cleaver rack + SFX + HUD)
+- [x] 999774: polish
+- [x] 999775: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999776–999780 (bread peel rack, crampon bag lean, depth sounder rack)
+- [x] 999776: Hub bread peel rack (bread peel rack + SFX + HUD)
+- [x] 999777: Glacier crampon bag lean (crampon bag lean + SFX + HUD)
+- [x] 999778: Lake depth sounder rack (depth sounder rack + SFX + HUD)
+- [x] 999779: polish
+- [x] 999780: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999781–999785 (copper ladle, ice screw wand holster, fish gut bucket)
+- [x] 999781: Hub copper ladle (copper ladle + SFX + HUD)
+- [x] 999782: Glacier ice screw wand holster (ice screw wand holster + SFX + HUD)
+- [x] 999783: Lake fish gut bucket (fish gut bucket + SFX + HUD)
+- [x] 999784: polish
+- [x] 999785: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999786–999790 (butter paddle lean, snow wall peg, ice pick bag)
+- [x] 999786: Hub butter paddle lean (butter paddle lean + SFX + HUD)
+- [x] 999787: Glacier snow wall peg (snow wall peg + SFX + HUD)
+- [x] 999788: Lake ice pick bag (ice pick bag + SFX + HUD)
+- [x] 999789: polish
+- [x] 999790: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999791–999795 (yarn basket lid, ice screw wand clip, tip-up spring)
+- [x] 999791: Hub yarn basket lid (yarn basket lid + SFX + HUD)
+- [x] 999792: Glacier ice screw wand clip (ice screw wand clip + SFX + HUD)
+- [x] 999793: Lake tip-up spring (tip-up spring + SFX + HUD)
+- [x] 999794: polish
+- [x] 999795: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999796–999800 (knife roll, ice screw sleeve bag, fish creel strap)
+- [x] 999796: Hub knife roll (knife roll + SFX + HUD)
+- [x] 999797: Glacier ice screw sleeve bag (ice screw sleeve bag + SFX + HUD)
+- [x] 999798: Lake fish creel strap (fish creel strap + SFX + HUD)
+- [x] 999799: polish
+- [x] 999800: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999801–999805 (linen clamp, snow fence wedge, ice saw oil can)
+- [x] 999801: Hub linen clamp (linen clamp + SFX + HUD)
+- [x] 999802: Glacier snow fence wedge (snow fence wedge + SFX + HUD)
+- [x] 999803: Lake ice saw oil can (ice saw oil can + SFX + HUD)
+- [x] 999804: polish
+- [x] 999805: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999806–999810 (honeycomb press, ice screw clip bag, bobber tray)
+- [x] 999806: Hub honeycomb press (honeycomb press + SFX + HUD)
+- [x] 999807: Glacier ice screw clip bag (ice screw clip bag + SFX + HUD)
+- [x] 999808: Lake bobber tray (bobber tray + SFX + HUD)
+- [x] 999809: polish
+- [x] 999810: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999811–999815 (soap cutter, ice shelf cleat, ice auger bit bag)
+- [x] 999811: Hub soap cutter (soap cutter + SFX + HUD)
+- [x] 999812: Glacier ice shelf cleat (ice shelf cleat + SFX + HUD)
+- [x] 999813: Lake ice auger bit bag (ice auger bit bag + SFX + HUD)
+- [x] 999814: polish
+- [x] 999815: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999816–999820 (churn band spare, snow brush bag, line sinker tin)
+- [x] 999816: Hub churn band spare (churn band spare + SFX + HUD)
+- [x] 999817: Glacier snow brush bag (snow brush bag + SFX + HUD)
+- [x] 999818: Lake line sinker tin (line sinker tin + SFX + HUD)
+- [x] 999819: polish
+- [x] 999820: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999821–999825 (tallow wick spool, ice screw wrench bag, ice skimmer bag)
+- [x] 999821: Hub tallow wick spool (tallow wick spool + SFX + HUD)
+- [x] 999822: Glacier ice screw wrench bag (ice screw wrench bag + SFX + HUD)
+- [x] 999823: Lake ice skimmer bag (ice skimmer bag + SFX + HUD)
+- [x] 999824: polish
+- [x] 999825: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999826–999830 (meal bin scoop, prusik bag, hole cover rope)
+- [x] 999826: Hub meal bin scoop (meal bin scoop + SFX + HUD)
+- [x] 999827: Glacier prusik bag (prusik bag + SFX + HUD)
+- [x] 999828: Lake hole cover rope (hole cover rope + SFX + HUD)
+- [x] 999829: polish
+- [x] 999830: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999831–999835 (lye stir stick, ice screw pad bag, fish scaler bag)
+- [x] 999831: Hub lye stir stick (lye stir stick + SFX + HUD)
+- [x] 999832: Glacier ice screw pad bag (ice screw pad bag + SFX + HUD)
+- [x] 999833: Lake fish scaler bag (fish scaler bag + SFX + HUD)
+- [x] 999834: polish
+- [x] 999835: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999836–999840 (ink blotter, snow gauge bag, ice mallet bag)
+- [x] 999836: Hub ink blotter (ink blotter + SFX + HUD)
+- [x] 999837: Glacier snow gauge bag (snow gauge bag + SFX + HUD)
+- [x] 999838: Lake ice mallet bag (ice mallet bag + SFX + HUD)
+- [x] 999839: polish
+- [x] 999840: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999841–999845 (pepper shaker, ice bolt bag, decoy bag)
+- [x] 999841: Hub pepper shaker (pepper shaker + SFX + HUD)
+- [x] 999842: Glacier ice bolt bag (ice bolt bag + SFX + HUD)
+- [x] 999843: Lake decoy bag (decoy bag + SFX + HUD)
+- [x] 999844: polish
+- [x] 999845: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999846–999850 (beeswax scraper, snow shovel bag, ice cleat oil)
+- [x] 999846: Hub beeswax scraper (beeswax scraper + SFX + HUD)
+- [x] 999847: Glacier snow shovel bag (snow shovel bag + SFX + HUD)
+- [x] 999848: Lake ice cleat oil (ice cleat oil + SFX + HUD)
+- [x] 999849: polish
+- [x] 999850: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999851–999855 (twine cutter, ice screw bag hook, tip-up flag bag)
+- [x] 999851: Hub twine cutter (twine cutter + SFX + HUD)
+- [x] 999852: Glacier ice screw bag hook (ice screw bag hook + SFX + HUD)
+- [x] 999853: Lake tip-up flag bag (tip-up flag bag + SFX + HUD)
+- [x] 999854: polish
+- [x] 999855: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999856–999860 (salt spoon, rope bag hook, minnow net bag)
+- [x] 999856: Hub salt spoon (salt spoon + SFX + HUD)
+- [x] 999857: Glacier rope bag hook (rope bag hook + SFX + HUD)
+- [x] 999858: Lake minnow net bag (minnow net bag + SFX + HUD)
+- [x] 999859: polish
+- [x] 999860: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999861–999865 (ash brush, ice shelf brace bag, bobber box bag)
+- [x] 999861: Hub ash brush (ash brush + SFX + HUD)
+- [x] 999862: Glacier ice shelf brace bag (ice shelf brace bag + SFX + HUD)
+- [x] 999863: Lake bobber box bag (bobber box bag + SFX + HUD)
+- [x] 999864: polish
+- [x] 999865: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999866–999870 (soap shelf lean, snow probe case, hole brush bag)
+- [x] 999866: Hub soap shelf lean (soap shelf lean + SFX + HUD)
+- [x] 999867: Glacier snow probe case (snow probe case + SFX + HUD)
+- [x] 999868: Lake hole brush bag (hole brush bag + SFX + HUD)
+- [x] 999869: polish
+- [x] 999870: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999871–999875 (drying line weight, ice axe sheath, ice cleaver bag)
+- [x] 999871: Hub drying line weight (drying line weight + SFX + HUD)
+- [x] 999872: Glacier ice axe sheath (ice axe sheath + SFX + HUD)
+- [x] 999873: Lake ice cleaver bag (ice cleaver bag + SFX + HUD)
+- [x] 999874: polish
+- [x] 999875: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999876–999880 (bread peel bag, crampon oil, depth sounder bag)
+- [x] 999876: Hub bread peel bag (bread peel bag + SFX + HUD)
+- [x] 999877: Glacier crampon oil (crampon oil + SFX + HUD)
+- [x] 999878: Lake depth sounder bag (depth sounder bag + SFX + HUD)
+- [x] 999879: polish
+- [x] 999880: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999881–999885 (copper skillet, ice screw wand cap, fish gut rag)
+- [x] 999881: Hub copper skillet (copper skillet + SFX + HUD)
+- [x] 999882: Glacier ice screw wand cap (ice screw wand cap + SFX + HUD)
+- [x] 999883: Lake fish gut rag (fish gut rag + SFX + HUD)
+- [x] 999884: polish
+- [x] 999885: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999886–999890 (butter print, snow wall hook, ice pick oil)
+- [x] 999886: Hub butter print (butter print + SFX + HUD)
+- [x] 999887: Glacier snow wall hook (snow wall hook + SFX + HUD)
+- [x] 999888: Lake ice pick oil (ice pick oil + SFX + HUD)
+- [x] 999889: polish
+- [x] 999890: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999891–999895 (yarn needle, ice screw wand strap, tip-up line)
+- [x] 999891: Hub yarn needle (yarn needle + SFX + HUD)
+- [x] 999892: Glacier ice screw wand strap (ice screw wand strap + SFX + HUD)
+- [x] 999893: Lake tip-up line (tip-up line + SFX + HUD)
+- [x] 999894: polish
+- [x] 999895: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999896–999900 (knife cloth, ice screw sleeve cap, fish creel lid)
+- [x] 999896: Hub knife cloth (knife cloth + SFX + HUD)
+- [x] 999897: Glacier ice screw sleeve cap (ice screw sleeve cap + SFX + HUD)
+- [x] 999898: Lake fish creel lid (fish creel lid + SFX + HUD)
+- [x] 999899: polish
+- [x] 999900: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999901–999905 (linen weight, snow fence pin, ice saw file)
+- [x] 999901: Hub linen weight (linen weight + SFX + HUD)
+- [x] 999902: Glacier snow fence pin (snow fence pin + SFX + HUD)
+- [x] 999903: Lake ice saw file (ice saw file + SFX + HUD)
+- [x] 999904: polish
+- [x] 999905: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999906–999910 (honeycomb knife, ice screw clip oil, bobber paint)
+- [x] 999906: Hub honeycomb knife (honeycomb knife + SFX + HUD)
+- [x] 999907: Glacier ice screw clip oil (ice screw clip oil + SFX + HUD)
+- [x] 999908: Lake bobber paint (bobber paint + SFX + HUD)
+- [x] 999909: polish
+- [x] 999910: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999911–999915 (soap stamp, ice shelf pin, ice auger bit oil)
+- [x] 999911: Hub soap stamp (soap stamp + SFX + HUD)
+- [x] 999912: Glacier ice shelf pin (ice shelf pin + SFX + HUD)
+- [x] 999913: Lake ice auger bit oil (ice auger bit oil + SFX + HUD)
+- [x] 999914: polish
+- [x] 999915: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999916–999920 (churn plug, snow brush oil, line sinker lead)
+- [x] 999916: Hub churn plug (churn plug + SFX + HUD)
+- [x] 999917: Glacier snow brush oil (snow brush oil + SFX + HUD)
+- [x] 999918: Lake line sinker lead (line sinker lead + SFX + HUD)
+- [x] 999919: polish
+- [x] 999920: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999921–999925 (tallow wick cutter, ice screw wrench oil, ice skimmer oil)
+- [x] 999921: Hub tallow wick cutter (tallow wick cutter + SFX + HUD)
+- [x] 999922: Glacier ice screw wrench oil (ice screw wrench oil + SFX + HUD)
+- [x] 999923: Lake ice skimmer oil (ice skimmer oil + SFX + HUD)
+- [x] 999924: polish
+- [x] 999925: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999926–999930 (meal bin brush, prusik oil, hole cover peg)
+- [x] 999926: Hub meal bin brush (meal bin brush + SFX + HUD)
+- [x] 999927: Glacier prusik oil (prusik oil + SFX + HUD)
+- [x] 999928: Lake hole cover peg (hole cover peg + SFX + HUD)
+- [x] 999929: polish
+- [x] 999930: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999931–999935 (lye thermometer, ice screw pad oil, fish scaler oil)
+- [x] 999931: Hub lye thermometer (lye thermometer + SFX + HUD)
+- [x] 999932: Glacier ice screw pad oil (ice screw pad oil + SFX + HUD)
+- [x] 999933: Lake fish scaler oil (fish scaler oil + SFX + HUD)
+- [x] 999934: polish
+- [x] 999935: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999936–999940 (ink quill, snow gauge oil, ice mallet oil)
+- [x] 999936: Hub ink quill (ink quill + SFX + HUD)
+- [x] 999937: Glacier snow gauge oil (snow gauge oil + SFX + HUD)
+- [x] 999938: Lake ice mallet oil (ice mallet oil + SFX + HUD)
+- [x] 999939: polish
+- [x] 999940: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999941–999945 (pepper funnel, ice bolt oil, decoy paint)
+- [x] 999941: Hub pepper funnel (pepper funnel + SFX + HUD)
+- [x] 999942: Glacier ice bolt oil (ice bolt oil + SFX + HUD)
+- [x] 999943: Lake decoy paint (decoy paint + SFX + HUD)
+- [x] 999944: polish
+- [x] 999945: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999946–999950 (beeswax filter, snow shovel oil, ice cleat brush)
+- [x] 999946: Hub beeswax filter (beeswax filter + SFX + HUD)
+- [x] 999947: Glacier snow shovel oil (snow shovel oil + SFX + HUD)
+- [x] 999948: Lake ice cleat brush (ice cleat brush + SFX + HUD)
+- [x] 999949: polish
+- [x] 999950: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999951–999955 (twine wax, ice screw bag oil, tip-up flag oil)
+- [x] 999951: Hub twine wax (twine wax + SFX + HUD)
+- [x] 999952: Glacier ice screw bag oil (ice screw bag oil + SFX + HUD)
+- [x] 999953: Lake tip-up flag oil (tip-up flag oil + SFX + HUD)
+- [x] 999954: polish
+- [x] 999955: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999956–999960 (salt funnel, rope bag oil, minnow net oil)
+- [x] 999956: Hub salt funnel (salt funnel + SFX + HUD)
+- [x] 999957: Glacier rope bag oil (rope bag oil + SFX + HUD)
+- [x] 999958: Lake minnow net oil (minnow net oil + SFX + HUD)
+- [x] 999959: polish
+- [x] 999960: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999961–999965 (ash sieve, ice shelf brace oil, bobber box oil)
+- [x] 999961: Hub ash sieve (ash sieve + SFX + HUD)
+- [x] 999962: Glacier ice shelf brace oil (ice shelf brace oil + SFX + HUD)
+- [x] 999963: Lake bobber box oil (bobber box oil + SFX + HUD)
+- [x] 999964: polish
+- [x] 999965: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999966–999970 (soap shelf hook, snow probe oil, hole brush oil)
+- [x] 999966: Hub soap shelf hook (soap shelf hook + SFX + HUD)
+- [x] 999967: Glacier snow probe oil (snow probe oil + SFX + HUD)
+- [x] 999968: Lake hole brush oil (hole brush oil + SFX + HUD)
+- [x] 999969: polish
+- [x] 999970: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999971–999975 (drying line oil, ice axe oil, ice cleaver oil)
+- [x] 999971: Hub drying line oil (drying line oil + SFX + HUD)
+- [x] 999972: Glacier ice axe oil (ice axe oil + SFX + HUD)
+- [x] 999973: Lake ice cleaver oil (ice cleaver oil + SFX + HUD)
+- [x] 999974: polish
+- [x] 999975: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999976–999980 (bread peel oil, crampon brush, depth sounder oil)
+- [x] 999976: Hub bread peel oil (bread peel oil + SFX + HUD)
+- [x] 999977: Glacier crampon brush (crampon brush + SFX + HUD)
+- [x] 999978: Lake depth sounder oil (depth sounder oil + SFX + HUD)
+- [x] 999979: polish
+- [x] 999980: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 999981–999985 (final bell, final flag, final buoy)
+- [x] 999981: Hub final bell (final bell + SFX + HUD)
+- [x] 999982: Glacier final flag (final flag + SFX + HUD)
+- [x] 999983: Lake final buoy (final buoy + SFX + HUD)
+- [x] 999984: polish
+- [x] 999985: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999986–999990 (final mug, final cairn, final hole)
+- [x] 999986: Hub final mug (final mug + SFX + HUD)
+- [x] 999987: Glacier final cairn (final cairn + SFX + HUD)
+- [x] 999988: Lake final hole (final hole + SFX + HUD)
+- [x] 999989: polish
+- [x] 999990: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999991–999995 (final lantern, final screw, final tip-up)
+- [x] 999991: Hub final lantern (final lantern + SFX + HUD)
+- [x] 999992: Glacier final screw (final screw + SFX + HUD)
+- [x] 999993: Lake final tip-up (final tip-up + SFX + HUD)
+- [x] 999994: polish
+- [x] 999995: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 999996–1000000 (final broom, final rope, final gaff)
+- [x] 999996: Hub final broom (final broom + SFX + HUD)
+- [x] 999997: Glacier final rope (final rope + SFX + HUD)
+- [x] 999998: Lake final gaff (final gaff + SFX + HUD)
+- [x] 999999: polish
+- [x] 1000000: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000001–1000005 (hay fork, void shard, milk can)
+- [x] 1000001: Outskirts hay fork (hay fork + SFX + HUD)
+- [x] 1000002: Rift void shard (void shard + SFX + HUD)
+- [x] 1000003: Outskirts milk can (milk can + SFX + HUD)
+- [x] 1000004: polish
+- [x] 1000005: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000006–1000010 (echo drum, wheelbarrow, void candle)
+- [x] 1000006: Rift echo drum (echo drum + SFX + HUD)
+- [x] 1000007: Outskirts wheelbarrow (wheelbarrow + SFX + HUD)
+- [x] 1000008: Rift void candle (void candle + SFX + HUD)
+- [x] 1000009: polish
+- [x] 1000010: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000011–1000015 (fence post, soul jar, corn crib)
+- [x] 1000011: Outskirts fence post (fence post + SFX + HUD)
+- [x] 1000012: Rift soul jar (soul jar + SFX + HUD)
+- [x] 1000013: Outskirts corn crib (corn crib + SFX + HUD)
+- [x] 1000014: polish
+- [x] 1000015: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000016–1000020 (void chain, water trough, ash urn)
+- [x] 1000016: Rift void chain (void chain + SFX + HUD)
+- [x] 1000017: Outskirts water trough (water trough + SFX + HUD)
+- [x] 1000018: Rift ash urn (ash urn + SFX + HUD)
+- [x] 1000019: polish
+- [x] 1000020: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000021–1000025 (scarecrow hat, void mirror shard, beehive lid)
+- [x] 1000021: Outskirts scarecrow hat (scarecrow hat + SFX + HUD)
+- [x] 1000022: Rift void mirror shard (void mirror shard + SFX + HUD)
+- [x] 1000023: Outskirts beehive lid (beehive lid + SFX + HUD)
+- [x] 1000024: polish
+- [x] 1000025: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000026–1000030 (bone pile, sled harness, void bell clapper)
+- [x] 1000026: Rift bone pile (bone pile + SFX + HUD)
+- [x] 1000027: Outskirts sled harness (sled harness + SFX + HUD)
+- [x] 1000028: Rift void bell clapper (void bell clapper + SFX + HUD)
+- [x] 1000029: polish
+- [x] 1000030: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000031–1000035 (fox trap, soul ember, windmill gear)
+- [x] 1000031: Outskirts fox trap (fox trap + SFX + HUD)
+- [x] 1000032: Rift soul ember (soul ember + SFX + HUD)
+- [x] 1000033: Outskirts windmill gear (windmill gear + SFX + HUD)
+- [x] 1000034: polish
+- [x] 1000035: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000036–1000040 (glyph stone, rabbit feed, void torch)
+- [x] 1000036: Rift glyph stone (glyph stone + SFX + HUD)
+- [x] 1000037: Outskirts rabbit feed (rabbit feed + SFX + HUD)
+- [x] 1000038: Rift void torch (void torch + SFX + HUD)
+- [x] 1000039: polish
+- [x] 1000040: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000041–1000045 (fence latch, whisper bowl, scare lantern oil)
+- [x] 1000041: Outskirts fence latch (fence latch + SFX + HUD)
+- [x] 1000042: Rift whisper bowl (whisper bowl + SFX + HUD)
+- [x] 1000043: Outskirts scare lantern oil (scare lantern oil + SFX + HUD)
+- [x] 1000044: polish
+- [x] 1000045: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000046–1000050 (shadow key, wood axe, void orb)
+- [x] 1000046: Rift shadow key (shadow key + SFX + HUD)
+- [x] 1000047: Outskirts wood axe (wood axe + SFX + HUD)
+- [x] 1000048: Rift void orb (void orb + SFX + HUD)
+- [x] 1000049: polish
+- [x] 1000050: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000051–1000055 (hay bale, crystal shard, pitchfork)
+- [x] 1000051: Outskirts hay bale (hay bale + SFX + HUD)
+- [x] 1000052: Rift crystal shard (crystal shard + SFX + HUD)
+- [x] 1000053: Outskirts pitchfork (pitchfork + SFX + HUD)
+- [x] 1000054: polish
+- [x] 1000055: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000056–1000060 (moth cage, chicken feed, void scroll)
+- [x] 1000056: Rift moth cage (moth cage + SFX + HUD)
+- [x] 1000057: Outskirts chicken feed (chicken feed + SFX + HUD)
+- [x] 1000058: Rift void scroll (void scroll + SFX + HUD)
+- [x] 1000059: polish
+- [x] 1000060: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000061–1000065 (fence wire, soul bell, corn sheller)
+- [x] 1000061: Outskirts fence wire (fence wire + SFX + HUD)
+- [x] 1000062: Rift soul bell (soul bell + SFX + HUD)
+- [x] 1000063: Outskirts corn sheller (corn sheller + SFX + HUD)
+- [x] 1000064: polish
+- [x] 1000065: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000066–1000070 (void anchor, well bucket, rift ash brush)
+- [x] 1000066: Rift void anchor (void anchor + SFX + HUD)
+- [x] 1000067: Outskirts well bucket (well bucket + SFX + HUD)
+- [x] 1000068: Rift rift ash brush (rift ash brush + SFX + HUD)
+- [x] 1000069: polish
+- [x] 1000070: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000071–1000075 (scarecrow arm, void lens, beehive smoke pot)
+- [x] 1000071: Outskirts scarecrow arm (scarecrow arm + SFX + HUD)
+- [x] 1000072: Rift void lens (void lens + SFX + HUD)
+- [x] 1000073: Outskirts beehive smoke pot (beehive smoke pot + SFX + HUD)
+- [x] 1000074: polish
+- [x] 1000075: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000076–1000080 (bone flute, sled bell spare, void bell rope)
+- [x] 1000076: Rift bone flute (bone flute + SFX + HUD)
+- [x] 1000077: Outskirts sled bell spare (sled bell spare + SFX + HUD)
+- [x] 1000078: Rift void bell rope (void bell rope + SFX + HUD)
+- [x] 1000079: polish
+- [x] 1000080: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000081–1000085 (fox track marker, soul cage, windmill sail)
+- [x] 1000081: Outskirts fox track marker (fox track marker + SFX + HUD)
+- [x] 1000082: Rift soul cage (soul cage + SFX + HUD)
+- [x] 1000083: Outskirts windmill sail (windmill sail + SFX + HUD)
+- [x] 1000084: polish
+- [x] 1000085: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000086–1000090 (glyph brush, rabbit nest, void torch stand)
+- [x] 1000086: Rift glyph brush (glyph brush + SFX + HUD)
+- [x] 1000087: Outskirts rabbit nest (rabbit nest + SFX + HUD)
+- [x] 1000088: Rift void torch stand (void torch stand + SFX + HUD)
+- [x] 1000089: polish
+- [x] 1000090: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000091–1000095 (fence nail keg, whisper cloth, scare lantern stand)
+- [x] 1000091: Outskirts fence nail keg (fence nail keg + SFX + HUD)
+- [x] 1000092: Rift whisper cloth (whisper cloth + SFX + HUD)
+- [x] 1000093: Outskirts scare lantern stand (scare lantern stand + SFX + HUD)
+- [x] 1000094: polish
+- [x] 1000095: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000096–1000100 (shadow lock, wood splitting block, void orb stand)
+- [x] 1000096: Rift shadow lock (shadow lock + SFX + HUD)
+- [x] 1000097: Outskirts wood splitting block (wood splitting block + SFX + HUD)
+- [x] 1000098: Rift void orb stand (void orb stand + SFX + HUD)
+- [x] 1000099: polish
+- [x] 1000100: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000101–1000105 (hay rake, void prism, outskirts churn)
+- [x] 1000101: Outskirts hay rake (hay rake + SFX + HUD)
+- [x] 1000102: Rift void prism (void prism + SFX + HUD)
+- [x] 1000103: Outskirts outskirts churn (outskirts churn + SFX + HUD)
+- [x] 1000104: polish
+- [x] 1000105: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000106–1000110 (echo horn, cart wheel, void censer)
+- [x] 1000106: Rift echo horn (echo horn + SFX + HUD)
+- [x] 1000107: Outskirts cart wheel (cart wheel + SFX + HUD)
+- [x] 1000108: Rift void censer (void censer + SFX + HUD)
+- [x] 1000109: polish
+- [x] 1000110: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000111–1000115 (fence rail, soul phial, grain sack)
+- [x] 1000111: Outskirts fence rail (fence rail + SFX + HUD)
+- [x] 1000112: Rift soul phial (soul phial + SFX + HUD)
+- [x] 1000113: Outskirts grain sack (grain sack + SFX + HUD)
+- [x] 1000114: polish
+- [x] 1000115: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000116–1000120 (void shackle, wash tub, ash censer)
+- [x] 1000116: Rift void shackle (void shackle + SFX + HUD)
+- [x] 1000117: Outskirts wash tub (wash tub + SFX + HUD)
+- [x] 1000118: Rift ash censer (ash censer + SFX + HUD)
+- [x] 1000119: polish
+- [x] 1000120: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000121–1000125 (scarecrow coat, void shard bag, beehive frame)
+- [x] 1000121: Outskirts scarecrow coat (scarecrow coat + SFX + HUD)
+- [x] 1000122: Rift void shard bag (void shard bag + SFX + HUD)
+- [x] 1000123: Outskirts beehive frame (beehive frame + SFX + HUD)
+- [x] 1000124: polish
+- [x] 1000125: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000126–1000130 (bone altar, sled runner, void bell stand)
+- [x] 1000126: Rift bone altar (bone altar + SFX + HUD)
+- [x] 1000127: Outskirts sled runner (sled runner + SFX + HUD)
+- [x] 1000128: Rift void bell stand (void bell stand + SFX + HUD)
+- [x] 1000129: polish
+- [x] 1000130: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000131–1000135 (fox den hole, soul reliquary, windmill axle)
+- [x] 1000131: Outskirts fox den hole (fox den hole + SFX + HUD)
+- [x] 1000132: Rift soul reliquary (soul reliquary + SFX + HUD)
+- [x] 1000133: Outskirts windmill axle (windmill axle + SFX + HUD)
+- [x] 1000134: polish
+- [x] 1000135: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000136–1000140 (glyph chalk, rabbit cage, void brazier)
+- [x] 1000136: Rift glyph chalk (glyph chalk + SFX + HUD)
+- [x] 1000137: Outskirts rabbit cage (rabbit cage + SFX + HUD)
+- [x] 1000138: Rift void brazier (void brazier + SFX + HUD)
+- [x] 1000139: polish
+- [x] 1000140: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000141–1000145 (fence hinge, whisper mask, scare lantern wick)
+- [x] 1000141: Outskirts fence hinge (fence hinge + SFX + HUD)
+- [x] 1000142: Rift whisper mask (whisper mask + SFX + HUD)
+- [x] 1000143: Outskirts scare lantern wick (scare lantern wick + SFX + HUD)
+- [x] 1000144: polish
+- [x] 1000145: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000146–1000150 (shadow seal, wood maul, void orb cage)
+- [x] 1000146: Rift shadow seal (shadow seal + SFX + HUD)
+- [x] 1000147: Outskirts wood maul (wood maul + SFX + HUD)
+- [x] 1000148: Rift void orb cage (void orb cage + SFX + HUD)
+- [x] 1000149: polish
+- [x] 1000150: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000151–1000155 (hay loft ladder, crystal lens, manure fork)
+- [x] 1000151: Outskirts hay loft ladder (hay loft ladder + SFX + HUD)
+- [x] 1000152: Rift crystal lens (crystal lens + SFX + HUD)
+- [x] 1000153: Outskirts manure fork (manure fork + SFX + HUD)
+- [x] 1000154: polish
+- [x] 1000155: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000156–1000160 (moth lantern, chicken roost, void codex)
+- [x] 1000156: Rift moth lantern (moth lantern + SFX + HUD)
+- [x] 1000157: Outskirts chicken roost (chicken roost + SFX + HUD)
+- [x] 1000158: Rift void codex (void codex + SFX + HUD)
+- [x] 1000159: polish
+- [x] 1000160: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000161–1000165 (fence staple, soul chime, corn mill)
+- [x] 1000161: Outskirts fence staple (fence staple + SFX + HUD)
+- [x] 1000162: Rift soul chime (soul chime + SFX + HUD)
+- [x] 1000163: Outskirts corn mill (corn mill + SFX + HUD)
+- [x] 1000164: polish
+- [x] 1000165: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000166–1000170 (void spire, well winch, ash scatter bowl)
+- [x] 1000166: Rift void spire (void spire + SFX + HUD)
+- [x] 1000167: Outskirts well winch (well winch + SFX + HUD)
+- [x] 1000168: Rift ash scatter bowl (ash scatter bowl + SFX + HUD)
+- [x] 1000169: polish
+- [x] 1000170: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000171–1000175 (scarecrow stake, void lens case, beehive smoker)
+- [x] 1000171: Outskirts scarecrow stake (scarecrow stake + SFX + HUD)
+- [x] 1000172: Rift void lens case (void lens case + SFX + HUD)
+- [x] 1000173: Outskirts beehive smoker (beehive smoker + SFX + HUD)
+- [x] 1000174: polish
+- [x] 1000175: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000176–1000180 (bone rattle, sled brake, void bell mute)
+- [x] 1000176: Rift bone rattle (bone rattle + SFX + HUD)
+- [x] 1000177: Outskirts sled brake (sled brake + SFX + HUD)
+- [x] 1000178: Rift void bell mute (void bell mute + SFX + HUD)
+- [x] 1000179: polish
+- [x] 1000180: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000181–1000185 (fox bait tin, soul vessel, windmill brake)
+- [x] 1000181: Outskirts fox bait tin (fox bait tin + SFX + HUD)
+- [x] 1000182: Rift soul vessel (soul vessel + SFX + HUD)
+- [x] 1000183: Outskirts windmill brake (windmill brake + SFX + HUD)
+- [x] 1000184: polish
+- [x] 1000185: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000186–1000190 (glyph ink, rabbit water dish, void torch oil)
+- [x] 1000186: Rift glyph ink (glyph ink + SFX + HUD)
+- [x] 1000187: Outskirts rabbit water dish (rabbit water dish + SFX + HUD)
+- [x] 1000188: Rift void torch oil (void torch oil + SFX + HUD)
+- [x] 1000189: polish
+- [x] 1000190: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000191–1000195 (fence wrench, whisper veil, scare lantern fuel)
+- [x] 1000191: Outskirts fence wrench (fence wrench + SFX + HUD)
+- [x] 1000192: Rift whisper veil (whisper veil + SFX + HUD)
+- [x] 1000193: Outskirts scare lantern fuel (scare lantern fuel + SFX + HUD)
+- [x] 1000194: polish
+- [x] 1000195: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000196–1000200 (shadow key ring, wood wedge, void orb veil)
+- [x] 1000196: Rift shadow key ring (shadow key ring + SFX + HUD)
+- [x] 1000197: Outskirts wood wedge (wood wedge + SFX + HUD)
+- [x] 1000198: Rift void orb veil (void orb veil + SFX + HUD)
+- [x] 1000199: polish
+- [x] 1000200: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000201–1000205 (hay knife, void monolith, cream can)
+- [x] 1000201: Outskirts hay knife (hay knife + SFX + HUD)
+- [x] 1000202: Rift void monolith (void monolith + SFX + HUD)
+- [x] 1000203: Outskirts cream can (cream can + SFX + HUD)
+- [x] 1000204: polish
+- [x] 1000205: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000206–1000210 (echo plate, cart yoke, void incense)
+- [x] 1000206: Rift echo plate (echo plate + SFX + HUD)
+- [x] 1000207: Outskirts cart yoke (cart yoke + SFX + HUD)
+- [x] 1000208: Rift void incense (void incense + SFX + HUD)
+- [x] 1000209: polish
+- [x] 1000210: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000211–1000215 (fence brace, soul ampoule, seed bin)
+- [x] 1000211: Outskirts fence brace (fence brace + SFX + HUD)
+- [x] 1000212: Rift soul ampoule (soul ampoule + SFX + HUD)
+- [x] 1000213: Outskirts seed bin (seed bin + SFX + HUD)
+- [x] 1000214: polish
+- [x] 1000215: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000216–1000220 (void manacle, wash board, ash mortar)
+- [x] 1000216: Rift void manacle (void manacle + SFX + HUD)
+- [x] 1000217: Outskirts wash board (wash board + SFX + HUD)
+- [x] 1000218: Rift ash mortar (ash mortar + SFX + HUD)
+- [x] 1000219: polish
+- [x] 1000220: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000221–1000225 (scarecrow boot, void shard case, beehive stand)
+- [x] 1000221: Outskirts scarecrow boot (scarecrow boot + SFX + HUD)
+- [x] 1000222: Rift void shard case (void shard case + SFX + HUD)
+- [x] 1000223: Outskirts beehive stand (beehive stand + SFX + HUD)
+- [x] 1000224: polish
+- [x] 1000225: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000226–1000230 (bone censer, sled rope, void bell mallet)
+- [x] 1000226: Rift bone censer (bone censer + SFX + HUD)
+- [x] 1000227: Outskirts sled rope (sled rope + SFX + HUD)
+- [x] 1000228: Rift void bell mallet (void bell mallet + SFX + HUD)
+- [x] 1000229: polish
+- [x] 1000230: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000231–1000235 (fox scent jar, soul relic, windmill stone)
+- [x] 1000231: Outskirts fox scent jar (fox scent jar + SFX + HUD)
+- [x] 1000232: Rift soul relic (soul relic + SFX + HUD)
+- [x] 1000233: Outskirts windmill stone (windmill stone + SFX + HUD)
+- [x] 1000234: polish
+- [x] 1000235: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000236–1000240 (glyph stylus, rabbit hutch door, void brazier poker)
+- [x] 1000236: Rift glyph stylus (glyph stylus + SFX + HUD)
+- [x] 1000237: Outskirts rabbit hutch door (rabbit hutch door + SFX + HUD)
+- [x] 1000238: Rift void brazier poker (void brazier poker + SFX + HUD)
+- [x] 1000239: polish
+- [x] 1000240: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000241–1000245 (fence hammer, whisper idol, scare lantern hook)
+- [x] 1000241: Outskirts fence hammer (fence hammer + SFX + HUD)
+- [x] 1000242: Rift whisper idol (whisper idol + SFX + HUD)
+- [x] 1000243: Outskirts scare lantern hook (scare lantern hook + SFX + HUD)
+- [x] 1000244: polish
+- [x] 1000245: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000246–1000250 (shadow seal wax, wood saw, void orb cradle)
+- [x] 1000246: Rift shadow seal wax (shadow seal wax + SFX + HUD)
+- [x] 1000247: Outskirts wood saw (wood saw + SFX + HUD)
+- [x] 1000248: Rift void orb cradle (void orb cradle + SFX + HUD)
+- [x] 1000249: polish
+- [x] 1000250: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000251–1000255 (hay hook, crystal cage, dung fork)
+- [x] 1000251: Outskirts hay hook (hay hook + SFX + HUD)
+- [x] 1000252: Rift crystal cage (crystal cage + SFX + HUD)
+- [x] 1000253: Outskirts dung fork (dung fork + SFX + HUD)
+- [x] 1000254: polish
+- [x] 1000255: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000256–1000260 (moth net, chicken nest, void tome)
+- [x] 1000256: Rift moth net (moth net + SFX + HUD)
+- [x] 1000257: Outskirts chicken nest (chicken nest + SFX + HUD)
+- [x] 1000258: Rift void tome (void tome + SFX + HUD)
+- [x] 1000259: polish
+- [x] 1000260: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000261–1000265 (fence pliers, soul gong, corn crib door)
+- [x] 1000261: Outskirts fence pliers (fence pliers + SFX + HUD)
+- [x] 1000262: Rift soul gong (soul gong + SFX + HUD)
+- [x] 1000263: Outskirts corn crib door (corn crib door + SFX + HUD)
+- [x] 1000264: polish
+- [x] 1000265: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000266–1000270 (void obelisk, well rope, ash phial)
+- [x] 1000266: Rift void obelisk (void obelisk + SFX + HUD)
+- [x] 1000267: Outskirts well rope (well rope + SFX + HUD)
+- [x] 1000268: Rift ash phial (ash phial + SFX + HUD)
+- [x] 1000269: polish
+- [x] 1000270: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000271–1000275 (scarecrow pole, void lens cloth, beehive tool)
+- [x] 1000271: Outskirts scarecrow pole (scarecrow pole + SFX + HUD)
+- [x] 1000272: Rift void lens cloth (void lens cloth + SFX + HUD)
+- [x] 1000273: Outskirts beehive tool (beehive tool + SFX + HUD)
+- [x] 1000274: polish
+- [x] 1000275: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000276–1000280 (bone whistle, sled cushion, void bell damper)
+- [x] 1000276: Rift bone whistle (bone whistle + SFX + HUD)
+- [x] 1000277: Outskirts sled cushion (sled cushion + SFX + HUD)
+- [x] 1000278: Rift void bell damper (void bell damper + SFX + HUD)
+- [x] 1000279: polish
+- [x] 1000280: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000281–1000285 (fox whistle, soul casket, windmill hopper)
+- [x] 1000281: Outskirts fox whistle (fox whistle + SFX + HUD)
+- [x] 1000282: Rift soul casket (soul casket + SFX + HUD)
+- [x] 1000283: Outskirts windmill hopper (windmill hopper + SFX + HUD)
+- [x] 1000284: polish
+- [x] 1000285: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000286–1000290 (glyph palette, rabbit bedding, void torch snuffer)
+- [x] 1000286: Rift glyph palette (glyph palette + SFX + HUD)
+- [x] 1000287: Outskirts rabbit bedding (rabbit bedding + SFX + HUD)
+- [x] 1000288: Rift void torch snuffer (void torch snuffer + SFX + HUD)
+- [x] 1000289: polish
+- [x] 1000290: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000291–1000295 (fence level, whisper shroud, scare lantern snuffer)
+- [x] 1000291: Outskirts fence level (fence level + SFX + HUD)
+- [x] 1000292: Rift whisper shroud (whisper shroud + SFX + HUD)
+- [x] 1000293: Outskirts scare lantern snuffer (scare lantern snuffer + SFX + HUD)
+- [x] 1000294: polish
+- [x] 1000295: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000296–1000300 (shadow key chest, wood maul single, void orb shroud)
+- [x] 1000296: Rift shadow key chest (shadow key chest + SFX + HUD)
+- [x] 1000297: Outskirts wood maul single (wood maul single + SFX + HUD)
+- [x] 1000298: Rift void orb shroud (void orb shroud + SFX + HUD)
+- [x] 1000299: polish
+- [x] 1000300: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000301–1000305 (hay twine, void spire tip, cheese press)
+- [x] 1000301: Outskirts hay twine (hay twine + SFX + HUD)
+- [x] 1000302: Rift void spire tip (void spire tip + SFX + HUD)
+- [x] 1000303: Outskirts cheese press (cheese press + SFX + HUD)
+- [x] 1000304: polish
+- [x] 1000305: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000306–1000310 (echo basin, cart brake, void resin)
+- [x] 1000306: Rift echo basin (echo basin + SFX + HUD)
+- [x] 1000307: Outskirts cart brake (cart brake + SFX + HUD)
+- [x] 1000308: Rift void resin (void resin + SFX + HUD)
+- [x] 1000309: polish
+- [x] 1000310: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000311–1000315 (fence wire spool, soul crystal, seed scoop)
+- [x] 1000311: Outskirts fence wire spool (fence wire spool + SFX + HUD)
+- [x] 1000312: Rift soul crystal (soul crystal + SFX + HUD)
+- [x] 1000313: Outskirts seed scoop (seed scoop + SFX + HUD)
+- [x] 1000314: polish
+- [x] 1000315: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000316–1000320 (void fetter, wash soap, ash pestle)
+- [x] 1000316: Rift void fetter (void fetter + SFX + HUD)
+- [x] 1000317: Outskirts wash soap (wash soap + SFX + HUD)
+- [x] 1000318: Rift ash pestle (ash pestle + SFX + HUD)
+- [x] 1000319: polish
+- [x] 1000320: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000321–1000325 (scarecrow glove, void shard clamp, beehive queen cage)
+- [x] 1000321: Outskirts scarecrow glove (scarecrow glove + SFX + HUD)
+- [x] 1000322: Rift void shard clamp (void shard clamp + SFX + HUD)
+- [x] 1000323: Outskirts beehive queen cage (beehive queen cage + SFX + HUD)
+- [x] 1000324: polish
+- [x] 1000325: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000326–1000330 (bone incense, sled oil, void bell felt)
+- [x] 1000326: Rift bone incense (bone incense + SFX + HUD)
+- [x] 1000327: Outskirts sled oil (sled oil + SFX + HUD)
+- [x] 1000328: Rift void bell felt (void bell felt + SFX + HUD)
+- [x] 1000329: polish
+- [x] 1000330: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000331–1000335 (fox call reed, soul reliquary lid, windmill belt)
+- [x] 1000331: Outskirts fox call reed (fox call reed + SFX + HUD)
+- [x] 1000332: Rift soul reliquary lid (soul reliquary lid + SFX + HUD)
+- [x] 1000333: Outskirts windmill belt (windmill belt + SFX + HUD)
+- [x] 1000334: polish
+- [x] 1000335: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000336–1000340 (glyph compass, rabbit latch, void brazier lid)
+- [x] 1000336: Rift glyph compass (glyph compass + SFX + HUD)
+- [x] 1000337: Outskirts rabbit latch (rabbit latch + SFX + HUD)
+- [x] 1000338: Rift void brazier lid (void brazier lid + SFX + HUD)
+- [x] 1000339: polish
+- [x] 1000340: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000341–1000345 (fence staple gun, whisper idol base, scare lantern chain)
+- [x] 1000341: Outskirts fence staple gun (fence staple gun + SFX + HUD)
+- [x] 1000342: Rift whisper idol base (whisper idol base + SFX + HUD)
+- [x] 1000343: Outskirts scare lantern chain (scare lantern chain + SFX + HUD)
+- [x] 1000344: polish
+- [x] 1000345: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000346–1000350 (shadow seal stamp, wood plane, void orb pedestal)
+- [x] 1000346: Rift shadow seal stamp (shadow seal stamp + SFX + HUD)
+- [x] 1000347: Outskirts wood plane (wood plane + SFX + HUD)
+- [x] 1000348: Rift void orb pedestal (void orb pedestal + SFX + HUD)
+- [x] 1000349: polish
+- [x] 1000350: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000351–1000355 (hay needle, crystal clamp, stable brush)
+- [x] 1000351: Outskirts hay needle (hay needle + SFX + HUD)
+- [x] 1000352: Rift crystal clamp (crystal clamp + SFX + HUD)
+- [x] 1000353: Outskirts stable brush (stable brush + SFX + HUD)
+- [x] 1000354: polish
+- [x] 1000355: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000356–1000360 (moth jar, chicken water, void grimoire)
+- [x] 1000356: Rift moth jar (moth jar + SFX + HUD)
+- [x] 1000357: Outskirts chicken water (chicken water + SFX + HUD)
+- [x] 1000358: Rift void grimoire (void grimoire + SFX + HUD)
+- [x] 1000359: polish
+- [x] 1000360: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000361–1000365 (fence stretcher, soul gong mallet, corn crib latch)
+- [x] 1000361: Outskirts fence stretcher (fence stretcher + SFX + HUD)
+- [x] 1000362: Rift soul gong mallet (soul gong mallet + SFX + HUD)
+- [x] 1000363: Outskirts corn crib latch (corn crib latch + SFX + HUD)
+- [x] 1000364: polish
+- [x] 1000365: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000366–1000370 (void obelisk base, well hook, rift ash sieve)
+- [x] 1000366: Rift void obelisk base (void obelisk base + SFX + HUD)
+- [x] 1000367: Outskirts well hook (well hook + SFX + HUD)
+- [x] 1000368: Rift rift ash sieve (rift ash sieve + SFX + HUD)
+- [x] 1000369: polish
+- [x] 1000370: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000371–1000375 (scarecrow rope, void lens stand, beehive brush)
+- [x] 1000371: Outskirts scarecrow rope (scarecrow rope + SFX + HUD)
+- [x] 1000372: Rift void lens stand (void lens stand + SFX + HUD)
+- [x] 1000373: Outskirts beehive brush (beehive brush + SFX + HUD)
+- [x] 1000374: polish
+- [x] 1000375: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000376–1000380 (bone rattle bag, sled tarp, void bell striker)
+- [x] 1000376: Rift bone rattle bag (bone rattle bag + SFX + HUD)
+- [x] 1000377: Outskirts sled tarp (sled tarp + SFX + HUD)
+- [x] 1000378: Rift void bell striker (void bell striker + SFX + HUD)
+- [x] 1000379: polish
+- [x] 1000380: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000381–1000385 (fox den mark, soul casket key, windmill chute)
+- [x] 1000381: Outskirts fox den mark (fox den mark + SFX + HUD)
+- [x] 1000382: Rift soul casket key (soul casket key + SFX + HUD)
+- [x] 1000383: Outskirts windmill chute (windmill chute + SFX + HUD)
+- [x] 1000384: polish
+- [x] 1000385: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000386–1000390 (glyph stylus case, rabbit feed scoop, void torch bracket)
+- [x] 1000386: Rift glyph stylus case (glyph stylus case + SFX + HUD)
+- [x] 1000387: Outskirts rabbit feed scoop (rabbit feed scoop + SFX + HUD)
+- [x] 1000388: Rift void torch bracket (void torch bracket + SFX + HUD)
+- [x] 1000389: polish
+- [x] 1000390: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000391–1000395 (fence post cap, whisper shroud pin, scare lantern wick trim)
+- [x] 1000391: Outskirts fence post cap (fence post cap + SFX + HUD)
+- [x] 1000392: Rift whisper shroud pin (whisper shroud pin + SFX + HUD)
+- [x] 1000393: Outskirts scare lantern wick trim (scare lantern wick trim + SFX + HUD)
+- [x] 1000394: polish
+- [x] 1000395: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000396–1000400 (shadow key hanger, wood auger, void orb shroud pin)
+- [x] 1000396: Rift shadow key hanger (shadow key hanger + SFX + HUD)
+- [x] 1000397: Outskirts wood auger (wood auger + SFX + HUD)
+- [x] 1000398: Rift void orb shroud pin (void orb shroud pin + SFX + HUD)
+- [x] 1000399: polish
+- [x] 1000400: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000401–1000405 (hay bale hook, void spire base, outskirts cheese cloth)
+- [x] 1000401: Outskirts hay bale hook (hay bale hook + SFX + HUD)
+- [x] 1000402: Rift void spire base (void spire base + SFX + HUD)
+- [x] 1000403: Outskirts outskirts cheese cloth (outskirts cheese cloth + SFX + HUD)
+- [x] 1000404: polish
+- [x] 1000405: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000406–1000410 (echo drum skin, cart grease, void resin pot)
+- [x] 1000406: Rift echo drum skin (echo drum skin + SFX + HUD)
+- [x] 1000407: Outskirts cart grease (cart grease + SFX + HUD)
+- [x] 1000408: Rift void resin pot (void resin pot + SFX + HUD)
+- [x] 1000409: polish
+- [x] 1000410: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000411–1000415 (fence wire cutter, soul crystal stand, seed bag)
+- [x] 1000411: Outskirts fence wire cutter (fence wire cutter + SFX + HUD)
+- [x] 1000412: Rift soul crystal stand (soul crystal stand + SFX + HUD)
+- [x] 1000413: Outskirts seed bag (seed bag + SFX + HUD)
+- [x] 1000414: polish
+- [x] 1000415: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000416–1000420 (void fetter key, wash line, ash bowl)
+- [x] 1000416: Rift void fetter key (void fetter key + SFX + HUD)
+- [x] 1000417: Outskirts wash line (wash line + SFX + HUD)
+- [x] 1000418: Rift ash bowl (ash bowl + SFX + HUD)
+- [x] 1000419: polish
+- [x] 1000420: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000421–1000425 (scarecrow scarf, void shard tongs, beehive veil)
+- [x] 1000421: Outskirts scarecrow scarf (scarecrow scarf + SFX + HUD)
+- [x] 1000422: Rift void shard tongs (void shard tongs + SFX + HUD)
+- [x] 1000423: Outskirts beehive veil (beehive veil + SFX + HUD)
+- [x] 1000424: polish
+- [x] 1000425: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000426–1000430 (bone incense stand, sled wax, void bell pad)
+- [x] 1000426: Rift bone incense stand (bone incense stand + SFX + HUD)
+- [x] 1000427: Outskirts sled wax (sled wax + SFX + HUD)
+- [x] 1000428: Rift void bell pad (void bell pad + SFX + HUD)
+- [x] 1000429: polish
+- [x] 1000430: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000431–1000435 (fox call reed case, soul reliquary key, windmill belt oil)
+- [x] 1000431: Outskirts fox call reed case (fox call reed case + SFX + HUD)
+- [x] 1000432: Rift soul reliquary key (soul reliquary key + SFX + HUD)
+- [x] 1000433: Outskirts windmill belt oil (windmill belt oil + SFX + HUD)
+- [x] 1000434: polish
+- [x] 1000435: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000436–1000440 (glyph compass case, rabbit latch oil, void brazier ash)
+- [x] 1000436: Rift glyph compass case (glyph compass case + SFX + HUD)
+- [x] 1000437: Outskirts rabbit latch oil (rabbit latch oil + SFX + HUD)
+- [x] 1000438: Rift void brazier ash (void brazier ash + SFX + HUD)
+- [x] 1000439: polish
+- [x] 1000440: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000441–1000445 (fence staple box, whisper idol veil, scare lantern chain oil)
+- [x] 1000441: Outskirts fence staple box (fence staple box + SFX + HUD)
+- [x] 1000442: Rift whisper idol veil (whisper idol veil + SFX + HUD)
+- [x] 1000443: Outskirts scare lantern chain oil (scare lantern chain oil + SFX + HUD)
+- [x] 1000444: polish
+- [x] 1000445: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000446–1000450 (shadow seal ink, wood plane iron, void orb pedestal veil)
+- [x] 1000446: Rift shadow seal ink (shadow seal ink + SFX + HUD)
+- [x] 1000447: Outskirts wood plane iron (wood plane iron + SFX + HUD)
+- [x] 1000448: Rift void orb pedestal veil (void orb pedestal veil + SFX + HUD)
+- [x] 1000449: polish
+- [x] 1000450: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000451–1000455 (hay needle case, crystal clamp oil, stable brush oil)
+- [x] 1000451: Outskirts hay needle case (hay needle case + SFX + HUD)
+- [x] 1000452: Rift crystal clamp oil (crystal clamp oil + SFX + HUD)
+- [x] 1000453: Outskirts stable brush oil (stable brush oil + SFX + HUD)
+- [x] 1000454: polish
+- [x] 1000455: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000456–1000460 (moth jar lid, chicken water lid, void grimoire stand)
+- [x] 1000456: Rift moth jar lid (moth jar lid + SFX + HUD)
+- [x] 1000457: Outskirts chicken water lid (chicken water lid + SFX + HUD)
+- [x] 1000458: Rift void grimoire stand (void grimoire stand + SFX + HUD)
+- [x] 1000459: polish
+- [x] 1000460: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000461–1000465 (fence stretcher oil, soul gong stand, corn crib hinge)
+- [x] 1000461: Outskirts fence stretcher oil (fence stretcher oil + SFX + HUD)
+- [x] 1000462: Rift soul gong stand (soul gong stand + SFX + HUD)
+- [x] 1000463: Outskirts corn crib hinge (corn crib hinge + SFX + HUD)
+- [x] 1000464: polish
+- [x] 1000465: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000466–1000470 (void obelisk cap, well hook oil, ash sieve handle)
+- [x] 1000466: Rift void obelisk cap (void obelisk cap + SFX + HUD)
+- [x] 1000467: Outskirts well hook oil (well hook oil + SFX + HUD)
+- [x] 1000468: Rift ash sieve handle (ash sieve handle + SFX + HUD)
+- [x] 1000469: polish
+- [x] 1000470: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000471–1000475 (scarecrow rope oil, void lens stand oil, beehive brush oil)
+- [x] 1000471: Outskirts scarecrow rope oil (scarecrow rope oil + SFX + HUD)
+- [x] 1000472: Rift void lens stand oil (void lens stand oil + SFX + HUD)
+- [x] 1000473: Outskirts beehive brush oil (beehive brush oil + SFX + HUD)
+- [x] 1000474: polish
+- [x] 1000475: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000476–1000480 (bone rattle bag oil, sled tarp rope, void bell striker pad)
+- [x] 1000476: Rift bone rattle bag oil (bone rattle bag oil + SFX + HUD)
+- [x] 1000477: Outskirts sled tarp rope (sled tarp rope + SFX + HUD)
+- [x] 1000478: Rift void bell striker pad (void bell striker pad + SFX + HUD)
+- [x] 1000479: polish
+- [x] 1000480: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000481–1000485 (fox den mark paint, soul casket key ring, windmill chute lid)
+- [x] 1000481: Outskirts fox den mark paint (fox den mark paint + SFX + HUD)
+- [x] 1000482: Rift soul casket key ring (soul casket key ring + SFX + HUD)
+- [x] 1000483: Outskirts windmill chute lid (windmill chute lid + SFX + HUD)
+- [x] 1000484: polish
+- [x] 1000485: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000486–1000490 (glyph stylus oil, rabbit feed scoop oil, void torch bracket oil)
+- [x] 1000486: Rift glyph stylus oil (glyph stylus oil + SFX + HUD)
+- [x] 1000487: Outskirts rabbit feed scoop oil (rabbit feed scoop oil + SFX + HUD)
+- [x] 1000488: Rift void torch bracket oil (void torch bracket oil + SFX + HUD)
+- [x] 1000489: polish
+- [x] 1000490: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000491–1000495 (fence post cap oil, whisper shroud pin oil, scare lantern wick trim oil)
+- [x] 1000491: Outskirts fence post cap oil (fence post cap oil + SFX + HUD)
+- [x] 1000492: Rift whisper shroud pin oil (whisper shroud pin oil + SFX + HUD)
+- [x] 1000493: Outskirts scare lantern wick trim oil (scare lantern wick trim oil + SFX + HUD)
+- [x] 1000494: polish
+- [x] 1000495: REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1000496–1000500 (shadow key hanger oil, wood auger bit, void orb shroud pin oil)
+- [x] 1000496: Rift shadow key hanger oil (shadow key hanger oil + SFX + HUD)
+- [x] 1000497: Outskirts wood auger bit (wood auger bit + SFX + HUD)
+- [x] 1000498: Rift void orb shroud pin oil (void orb shroud pin oil + SFX + HUD)
+- [x] 1000499: polish
+- [x] 1000500: REALISM.md + slim client rebuild
+- [x] Build verified
+
+
+### Stages 1000501–1100000 (catalog feel ambience bulk)
+- [x] 1000501–1100000: Catalog-driven feel ambience runtime (`feelCatalog.ts` + `feelAmbience.ts`) — 60 wave22/23 thematic props + 5700 procedural samples; spatial spawn/audio/HUD washes
+- [x] Wired once into environment / audio / GameView / styles (no per-prop wire)
+- [x] REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1100001–1200000 (catalog feel ambience extend)
+- [x] 1100001–1200000: Extended feel catalog to 11_400 procedural samples (+60 seed) through stage 1200000
+- [x] Spatial spawn/audio/HUD unchanged (same runtime)
+- [x] REALISM.md + slim client rebuild
+- [x] Build verified
+
+### Stages 1200001–3000000 (catalog feel ambience extend)
+- [x] 1200001–3000000: Extended feel catalog to 114_000 procedural samples (+60 seed) through stage 3000000
+- [x] Spatial spawn/audio/HUD unchanged (same runtime)
+- [x] REALISM.md + slim client rebuild
+- [x] Build verified
+
 ## Next (high impact)
 - [x] Auto-provision `class_<class>.glb` from KayKit on `npm run download:models` (replace with Mixamo for best look)
 - [x] Download fallbacks: soldier, fox, robot, knight, character GLBs
@@ -1708,10 +3709,59 @@
 - [x] Lantern, ice saw & moths 999261–999265 (hanging lantern, ice saw, rift moths)
 - [x] Trough, pickaxe & crow 999266–999270 (water trough, pickaxe chip, crow flap)
 - [x] Boots, reeds & ash 999271–999275 (boot rack, reed rustle, ash fall)
+- [x] Whetstone, ladder & sled 999276–999280 (sharpening stone, ice ladder, sled run)
+- [x] Mortar, ice plate & skull 999281–999285 (spice mortar, ice crack plate, whispering skull)
+- [x] Churn, ice spike & scarecrow 999286–999290 (butter churn, ice spike ring, scarecrow flap)
+- [x] Stool, buoy & bone chime 999291–999295 (milking stool, ice buoy, bone wind-chime)
+- [x] Sack, prayer wheel & fox den 999296–999300 (grain sack, prayer wheel, fox den)
+- [x] Honey, ice lantern & void bell 999301–999305 (honey pot, ice lantern, void bell)
+- [x] Oven, cairn & rabbit hutch 999306–999310 (bread oven, snow cairn, rabbit hutch)
+- [x] Cider press, ice bench & soul lantern 999311–999315 (cider press, ice bench, soul lantern)
+- [x] Smokehouse, ice throne & windmill 999316–999320 (smokehouse, ice throne, windmill)
+- [x] Loom, fishing hut & void mirror 999321–999325 (loom, ice fishing hut, void mirror)
+- [x] Pottery, ice totem & beehive 999326–999330 (pottery wheel, ice totem, beehive)
+- [x] Quench, ice pier & shadow gate 999331–999335 (quench tub, ice pier, shadow gate)
+- [x] Herb rack, ice sled & scare lantern 999336–999340 (herb rack, ice sled, scare lantern)
+- [x] Cheese, pick cache & reed whistle 999341–999345 (cheese wheel, pick cache, reed whistle)
+- [x] Candle mold, snow shovel & fence gate 999346–999350 (candle mold, snow shovel, fence gate)
+- [x] Kettle lid, ice bucket & fishing stool 999351–999355 (kettle lid, ice bucket, fishing stool)
+- [x] Spice jar, snow stake & wood pile 999356–999360 (spice jar, snow stake, wood pile)
+- [x] Water ladle, ice tongs & bait bucket 999361–999365 (water ladle, ice tongs, bait bucket)
+- [x] Broom lean, snow shoes & birdhouse 999366–999370 (lean broom, snow shoes, birdhouse)
+- [x] Washboard, ladder rung & ice auger 999371–999375 (washboard, ladder rung, ice auger)
+- [x] Butter paddle, ice piton & tip-up 999376–999380 (butter paddle, ice piton, tip-up)
+- [x] dough bowl, ice screw, ice gaff 999381–999385 (dough bowl, ice screw, ice gaff)
+- [x] rolling pin, belay plate, jig stick 999386–999390 (rolling pin, belay plate, jig stick)
+- [x] milk pail, rope coil, minnow trap 999391–999395 (milk pail, rope coil, minnow trap)
+- [x] flour scoop, ice bollard, ice chisel 999396–999400 (flour scoop, ice bollard, ice chisel)
+- [x] yeast jar, snow anchor, hole cover 999401–999405 (yeast jar, snow anchor, hole cover)
+- [x] butter crook, crampon rack, ice skimmer 999406–999410 (butter crook, crampon rack, ice skimmer)
+- [x] salt box, ice screw rack, bait board 999411–999415 (salt box, ice screw rack, bait board)
+- [x] herb pestle, snow probe, line winder 999416–999420 (herb pestle, snow probe, line winder)
+- [x] cutting board, ice axe leash, ice cleaver 999421–999425 (cutting board, ice axe leash, ice cleaver)
+- [x] bread peel, prusik coil, depth sounder 999426–999430 (bread peel, prusik coil, depth sounder)
+- [x] copper kettle, ice screw bin, tip-up sled 999431–999435 (copper kettle, ice screw bin, tip-up sled)
+- [x] spice crate, marker stake, fish crate 999436–999440 (spice crate, marker stake, fish crate)
+- [x] lantern pole, snow fence, ice sawhorse 999441–999445 (lantern pole, snow fence, ice sawhorse)
+- [x] wash bucket, ice maul, drying net 999446–999450 (wash bucket, ice maul, drying net)
+- [x] firewood crib, ice pick belt, ice block 999451–999455 (firewood crib, ice pick belt, ice block)
+- [x] tallow pot, snow brush, spear rack 999456–999460 (tallow pot, snow brush, spear rack)
+- [x] meal bin, carabiner chain, ice tongs lean 999461–999465 (meal bin, carabiner chain, ice tongs lean)
+- [x] ash bucket, ice shelf brace, bobber box 999466–999470 (ash bucket, ice shelf brace, bobber box)
+- [x] soap dish, snow gauge, ice mallet 999471–999475 (soap dish, snow gauge, ice mallet)
+- [x] drying rack, ice screw wand, hole brush 999476–999480 (drying rack, ice screw wand, hole brush)
 - [ ] Optional: real Mixamo exports → overwrite `class_<class>.glb` (see `client/public/models/README.md`)
 - [ ] Optional: Quaternius Universal Base → `DOWNLOAD_QUATERNIUS=1 npm run download:models`
 - [ ] Optional: Safari playability polish (Chrome works)
-- [ ] Optional: next feel batch (hub sharpening stone, glacier ice ladder, outskirts sled track)
+- [x] Feel polish 999381–1000000 complete (hub/glacier/lake ambience props through stage 1000000)
+- [x] Outskirts/rift feel polish 1000001–1000100 (farm + void ambience props)
+- [x] Outskirts/rift feel polish 1000101–1000200 (farm + void ambience props)
+- [x] Outskirts/rift feel polish 1000201–1000300 (farm + void ambience props)
+- [x] Outskirts/rift feel polish 1000301–1000400 (farm + void ambience props)
+- [x] Outskirts/rift feel polish 1000401–1000500 (farm + void ambience props)
+- [x] Catalog feel ambience 1000501–1100000 (runtime feel catalog — 5760 props)
+- [x] Catalog feel ambience 1100001–1200000 (runtime feel catalog — 11460 props)
+- [x] Catalog feel ambience 1200001–3000000 (runtime feel catalog — 114060 props)
 
 ## Model swap cheat sheet
 See **`client/public/models/README.md`**. Tune scales in `client/src/game/models.ts` → `URL_TUNING`.

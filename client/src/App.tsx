@@ -7,6 +7,7 @@ import {
   devLogin,
   shouldDevSkipAuth,
   waitForServer,
+  checkServerHealth,
   isProductionClient,
   fetchCharacters,
   createCharacter,
@@ -78,20 +79,59 @@ export default function App() {
 
   useEffect(() => {
     if (!shouldDevSkipAuth()) return;
+    let cancelled = false;
     setLoading(true);
-    ensureServerReady()
-      .then(() => devLogin())
-      .then((result) => {
-        localStorage.setItem(TOKEN_KEY, result.token);
-        setToken(result.token);
-        setUser(result.user);
-        return loadChars(result.token);
-      })
-      .then(() => setScreen("select"))
-      .catch((e) => {
-        setError(e instanceof Error ? e.message : "Dev login failed");
-      })
-      .finally(() => setLoading(false));
+    setError("");
+
+    (async () => {
+      const maxAttempts = 20;
+      for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+        if (cancelled) return;
+        try {
+          setStatusMsg(
+            attempt === 1
+              ? "Entering as admin..."
+              : `Waiting for local server… (${attempt}/${maxAttempts})`,
+          );
+          await ensureServerReady();
+          // Local play: poll /health until the API is reachable (avoids sticky "Failed to fetch").
+          if (!isProductionClient()) {
+            let ready = await checkServerHealth();
+            for (let i = 0; !ready && i < 30 && !cancelled; i++) {
+              setStatusMsg(`Starting game server… (${(i + 1) * 2}s)`);
+              await new Promise((r) => setTimeout(r, 2000));
+              ready = await checkServerHealth();
+            }
+            if (!ready) throw new Error("Local server not reachable on :2567 — is `npm run play` running?");
+          }
+          const result = await devLogin();
+          if (cancelled) return;
+          localStorage.setItem(TOKEN_KEY, result.token);
+          setToken(result.token);
+          setUser(result.user);
+          await loadChars(result.token);
+          if (cancelled) return;
+          setStatusMsg("");
+          setScreen("select");
+          return;
+        } catch (e) {
+          const msg = e instanceof Error ? e.message : "Dev login failed";
+          const retryable = /failed to fetch|network|load failed|unreachable|unavailable/i.test(msg);
+          if (!retryable || attempt === maxAttempts) {
+            setError(msg);
+            setStatusMsg("");
+            return;
+          }
+          await new Promise((r) => setTimeout(r, 1500));
+        }
+      }
+    })().finally(() => {
+      if (!cancelled) setLoading(false);
+    });
+
+    return () => {
+      cancelled = true;
+    };
   }, [loadChars, ensureServerReady]);
 
   useEffect(() => {

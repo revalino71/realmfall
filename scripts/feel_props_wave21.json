@@ -1,0 +1,842 @@
+[
+  {
+    "file": "outskirtsHayNeedle",
+    "camel": "OutskirtsHayNeedle",
+    "prox": "outskirtsHayNeedle",
+    "audio": "hayNeedle",
+    "css": "outskirts-hay-needle",
+    "anim": "outskirtsHayNeedleAnim",
+    "title": "hay needle",
+    "x": -14.0,
+    "z": 51.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 693,
+    "gap0": 8043,
+    "gap1": 12543,
+    "kind": "probe",
+    "sfx": "tap",
+    "h1": [
+      200,
+      180,
+      100
+    ],
+    "h2": [
+      160,
+      140,
+      70
+    ]
+  },
+  {
+    "file": "riftCrystalClamp",
+    "camel": "RiftCrystalClamp",
+    "prox": "riftCrystalClamp",
+    "audio": "crystalClamp",
+    "css": "rift-crystal-clamp",
+    "anim": "riftCrystalClampAnim",
+    "title": "crystal clamp",
+    "x": 7.5,
+    "z": -75.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 661,
+    "gap0": 6861,
+    "gap1": 11361,
+    "kind": "belay",
+    "sfx": "clink",
+    "h1": [
+      160,
+      100,
+      200
+    ],
+    "h2": [
+      200,
+      140,
+      240
+    ]
+  },
+  {
+    "file": "outskirtsStableBrush",
+    "camel": "OutskirtsStableBrush",
+    "prox": "outskirtsStableBrush",
+    "audio": "stableBrush",
+    "css": "outskirts-stable-brush",
+    "anim": "outskirtsStableBrushAnim",
+    "title": "stable brush",
+    "x": -16.5,
+    "z": 40.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 783,
+    "gap0": 7333,
+    "gap1": 11833,
+    "kind": "probe",
+    "sfx": "sift",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "riftMothJar",
+    "camel": "RiftMothJar",
+    "prox": "riftMothJar",
+    "audio": "mothJar",
+    "css": "rift-moth-jar",
+    "anim": "riftMothJarAnim",
+    "title": "moth jar",
+    "x": -6.2,
+    "z": -67.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 706,
+    "gap0": 8106,
+    "gap1": 12606,
+    "kind": "jar",
+    "sfx": "flutter",
+    "h1": [
+      200,
+      180,
+      100
+    ],
+    "h2": [
+      160,
+      140,
+      70
+    ]
+  },
+  {
+    "file": "outskirtsChickenWater",
+    "camel": "OutskirtsChickenWater",
+    "prox": "outskirtsChickenWater",
+    "audio": "chickenWater",
+    "css": "outskirts-chicken-water",
+    "anim": "outskirtsChickenWaterAnim",
+    "title": "chicken water",
+    "x": 9.5,
+    "z": 49.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 657,
+    "gap0": 7307,
+    "gap1": 11807,
+    "kind": "pail",
+    "sfx": "slosh",
+    "h1": [
+      200,
+      180,
+      140
+    ],
+    "h2": [
+      160,
+      140,
+      100
+    ]
+  },
+  {
+    "file": "riftVoidGrimoire",
+    "camel": "RiftVoidGrimoire",
+    "prox": "riftVoidGrimoire",
+    "audio": "voidGrimoire",
+    "css": "rift-void-grimoire",
+    "anim": "riftVoidGrimoireAnim",
+    "title": "void grimoire",
+    "x": 2.2,
+    "z": -73.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 705,
+    "gap0": 7205,
+    "gap1": 11705,
+    "kind": "box",
+    "sfx": "flutter",
+    "h1": [
+      80,
+      40,
+      120
+    ],
+    "h2": [
+      140,
+      80,
+      180
+    ]
+  },
+  {
+    "file": "outskirtsFenceStretcher",
+    "camel": "OutskirtsFenceStretcher",
+    "prox": "outskirtsFenceStretcher",
+    "audio": "fenceStretcher",
+    "css": "outskirts-fence-stretcher",
+    "anim": "outskirtsFenceStretcherAnim",
+    "title": "fence stretcher",
+    "x": -23.5,
+    "z": 51.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 795,
+    "gap0": 8045,
+    "gap1": 14545,
+    "kind": "probe",
+    "sfx": "creak",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      110,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "riftSoulGongMallet",
+    "camel": "RiftSoulGongMallet",
+    "prox": "riftSoulGongMallet",
+    "audio": "soulGongMallet",
+    "css": "rift-soul-gong-mallet",
+    "anim": "riftSoulGongMalletAnim",
+    "title": "soul gong mallet",
+    "x": -1.2,
+    "z": -79.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 709,
+    "gap0": 7709,
+    "gap1": 14209,
+    "kind": "cleaver",
+    "sfx": "thud",
+    "h1": [
+      80,
+      160,
+      180
+    ],
+    "h2": [
+      40,
+      100,
+      140
+    ]
+  },
+  {
+    "file": "outskirtsCornCribLatch",
+    "camel": "OutskirtsCornCribLatch",
+    "prox": "outskirtsCornCribLatch",
+    "audio": "cornCribLatch",
+    "css": "outskirts-corn-crib-latch",
+    "anim": "outskirtsCornCribLatchAnim",
+    "title": "corn crib latch",
+    "x": 15.5,
+    "z": 53.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 761,
+    "gap0": 6561,
+    "gap1": 11061,
+    "kind": "belay",
+    "sfx": "clack",
+    "h1": [
+      200,
+      180,
+      100
+    ],
+    "h2": [
+      160,
+      140,
+      70
+    ]
+  },
+  {
+    "file": "riftVoidObeliskBase",
+    "camel": "RiftVoidObeliskBase",
+    "prox": "riftVoidObeliskBase",
+    "audio": "voidObeliskBase",
+    "css": "rift-void-obelisk-base",
+    "anim": "riftVoidObeliskBaseAnim",
+    "title": "void obelisk base",
+    "x": 6.2,
+    "z": -79.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 766,
+    "gap0": 6516,
+    "gap1": 13016,
+    "kind": "bollard",
+    "sfx": "groan",
+    "h1": [
+      60,
+      40,
+      80
+    ],
+    "h2": [
+      120,
+      80,
+      140
+    ]
+  },
+  {
+    "file": "outskirtsWellHook",
+    "camel": "OutskirtsWellHook",
+    "prox": "outskirtsWellHook",
+    "audio": "wellHook",
+    "css": "outskirts-well-hook",
+    "anim": "outskirtsWellHookAnim",
+    "title": "well hook",
+    "x": 8.5,
+    "z": 45.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 775,
+    "gap0": 7825,
+    "gap1": 14325,
+    "kind": "gaff",
+    "sfx": "clack",
+    "h1": [
+      140,
+      170,
+      190
+    ],
+    "h2": [
+      100,
+      130,
+      150
+    ]
+  },
+  {
+    "file": "riftAshSieve",
+    "camel": "RiftAshSieve",
+    "prox": "riftAshSieve",
+    "audio": "riftAshSieve",
+    "css": "rift-ash-sieve",
+    "anim": "riftAshSieveAnim",
+    "title": "rift ash sieve",
+    "x": -8.5,
+    "z": -75.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 771,
+    "gap0": 8021,
+    "gap1": 14521,
+    "kind": "scoop",
+    "sfx": "sift",
+    "h1": [
+      80,
+      80,
+      80
+    ],
+    "h2": [
+      40,
+      40,
+      40
+    ]
+  },
+  {
+    "file": "outskirtsScarecrowRope",
+    "camel": "OutskirtsScarecrowRope",
+    "prox": "outskirtsScarecrowRope",
+    "audio": "scarecrowRope",
+    "css": "outskirts-scarecrow-rope",
+    "anim": "outskirtsScarecrowRopeAnim",
+    "title": "scarecrow rope",
+    "x": -19.0,
+    "z": 53.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 797,
+    "gap0": 8447,
+    "gap1": 12947,
+    "kind": "coil",
+    "sfx": "cinch",
+    "h1": [
+      140,
+      80,
+      40
+    ],
+    "h2": [
+      100,
+      50,
+      20
+    ]
+  },
+  {
+    "file": "riftVoidLensStand",
+    "camel": "RiftVoidLensStand",
+    "prox": "riftVoidLensStand",
+    "audio": "voidLensStand",
+    "css": "rift-void-lens-stand",
+    "anim": "riftVoidLensStandAnim",
+    "title": "void lens stand",
+    "x": -6.8,
+    "z": -77.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 757,
+    "gap0": 7157,
+    "gap1": 11657,
+    "kind": "bollard",
+    "sfx": "clink",
+    "h1": [
+      100,
+      80,
+      140
+    ],
+    "h2": [
+      160,
+      120,
+      200
+    ]
+  },
+  {
+    "file": "outskirtsBeehiveBrush",
+    "camel": "OutskirtsBeehiveBrush",
+    "prox": "outskirtsBeehiveBrush",
+    "audio": "beehiveBrush",
+    "css": "outskirts-beehive-brush",
+    "anim": "outskirtsBeehiveBrushAnim",
+    "title": "beehive brush",
+    "x": 15.5,
+    "z": 48.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 767,
+    "gap0": 7517,
+    "gap1": 14017,
+    "kind": "probe",
+    "sfx": "sift",
+    "h1": [
+      220,
+      180,
+      80
+    ],
+    "h2": [
+      180,
+      140,
+      50
+    ]
+  },
+  {
+    "file": "riftBoneRattleBag",
+    "camel": "RiftBoneRattleBag",
+    "prox": "riftBoneRattleBag",
+    "audio": "boneRattleBag",
+    "css": "rift-bone-rattle-bag",
+    "anim": "riftBoneRattleBagAnim",
+    "title": "bone rattle bag",
+    "x": -3.2,
+    "z": -63.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 652,
+    "gap0": 7352,
+    "gap1": 13852,
+    "kind": "bin",
+    "sfx": "rattle",
+    "h1": [
+      200,
+      200,
+      190
+    ],
+    "h2": [
+      160,
+      160,
+      150
+    ]
+  },
+  {
+    "file": "outskirtsSledTarp",
+    "camel": "OutskirtsSledTarp",
+    "prox": "outskirtsSledTarp",
+    "audio": "sledTarp",
+    "css": "outskirts-sled-tarp",
+    "anim": "outskirtsSledTarpAnim",
+    "title": "sled tarp",
+    "x": -25.5,
+    "z": 59.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 762,
+    "gap0": 6762,
+    "gap1": 13262,
+    "kind": "cover",
+    "sfx": "flutter",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "riftVoidBellStriker",
+    "camel": "RiftVoidBellStriker",
+    "prox": "riftVoidBellStriker",
+    "audio": "voidBellStriker",
+    "css": "rift-void-bell-striker",
+    "anim": "riftVoidBellStrikerAnim",
+    "title": "void bell striker",
+    "x": 5.4,
+    "z": -71.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 672,
+    "gap0": 8272,
+    "gap1": 14772,
+    "kind": "probe",
+    "sfx": "clink",
+    "h1": [
+      80,
+      40,
+      120
+    ],
+    "h2": [
+      140,
+      80,
+      180
+    ]
+  },
+  {
+    "file": "outskirtsFoxDenMark",
+    "camel": "OutskirtsFoxDenMark",
+    "prox": "outskirtsFoxDenMark",
+    "audio": "foxDenMark",
+    "css": "outskirts-fox-den-mark",
+    "anim": "outskirtsFoxDenMarkAnim",
+    "title": "fox den mark",
+    "x": -5.5,
+    "z": 57.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 661,
+    "gap0": 7211,
+    "gap1": 11711,
+    "kind": "stake",
+    "sfx": "tap",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "riftSoulCasketKey",
+    "camel": "RiftSoulCasketKey",
+    "prox": "riftSoulCasketKey",
+    "audio": "soulCasketKey",
+    "css": "rift-soul-casket-key",
+    "anim": "riftSoulCasketKeyAnim",
+    "title": "soul casket key",
+    "x": -1.6,
+    "z": -73.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 659,
+    "gap0": 8459,
+    "gap1": 12959,
+    "kind": "probe",
+    "sfx": "clink",
+    "h1": [
+      80,
+      160,
+      180
+    ],
+    "h2": [
+      40,
+      100,
+      140
+    ]
+  },
+  {
+    "file": "outskirtsWindmillChute",
+    "camel": "OutskirtsWindmillChute",
+    "prox": "outskirtsWindmillChute",
+    "audio": "windmillChute",
+    "css": "outskirts-windmill-chute",
+    "anim": "outskirtsWindmillChuteAnim",
+    "title": "windmill chute",
+    "x": -16.5,
+    "z": 38.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 667,
+    "gap0": 7867,
+    "gap1": 14367,
+    "kind": "peel",
+    "sfx": "sift",
+    "h1": [
+      200,
+      200,
+      210
+    ],
+    "h2": [
+      160,
+      160,
+      170
+    ]
+  },
+  {
+    "file": "riftGlyphStylusCase",
+    "camel": "RiftGlyphStylusCase",
+    "prox": "riftGlyphStylusCase",
+    "audio": "glyphStylusCase",
+    "css": "rift-glyph-stylus-case",
+    "anim": "riftGlyphStylusCaseAnim",
+    "title": "glyph stylus case",
+    "x": 1.2,
+    "z": -65.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 769,
+    "gap0": 8469,
+    "gap1": 12969,
+    "kind": "box",
+    "sfx": "tap",
+    "h1": [
+      80,
+      40,
+      120
+    ],
+    "h2": [
+      140,
+      80,
+      180
+    ]
+  },
+  {
+    "file": "outskirtsRabbitFeedScoop",
+    "camel": "OutskirtsRabbitFeedScoop",
+    "prox": "outskirtsRabbitFeedScoop",
+    "audio": "rabbitFeedScoop",
+    "css": "outskirts-rabbit-feed-scoop",
+    "anim": "outskirtsRabbitFeedScoopAnim",
+    "title": "rabbit feed scoop",
+    "x": 13.0,
+    "z": 55.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 773,
+    "gap0": 7723,
+    "gap1": 14223,
+    "kind": "scoop",
+    "sfx": "sift",
+    "h1": [
+      200,
+      180,
+      140
+    ],
+    "h2": [
+      160,
+      140,
+      100
+    ]
+  },
+  {
+    "file": "riftVoidTorchBracket",
+    "camel": "RiftVoidTorchBracket",
+    "prox": "riftVoidTorchBracket",
+    "audio": "voidTorchBracket",
+    "css": "rift-void-torch-bracket",
+    "anim": "riftVoidTorchBracketAnim",
+    "title": "void torch bracket",
+    "x": 3.6,
+    "z": -83.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 708,
+    "gap0": 8008,
+    "gap1": 12508,
+    "kind": "belay",
+    "sfx": "clink",
+    "h1": [
+      100,
+      60,
+      140
+    ],
+    "h2": [
+      160,
+      100,
+      200
+    ]
+  },
+  {
+    "file": "outskirtsFencePostCap",
+    "camel": "OutskirtsFencePostCap",
+    "prox": "outskirtsFencePostCap",
+    "audio": "fencePostCap",
+    "css": "outskirts-fence-post-cap",
+    "anim": "outskirtsFencePostCapAnim",
+    "title": "fence post cap",
+    "x": -17.5,
+    "z": 41.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 724,
+    "gap0": 6674,
+    "gap1": 13174,
+    "kind": "cover",
+    "sfx": "thud",
+    "h1": [
+      150,
+      160,
+      170
+    ],
+    "h2": [
+      110,
+      140,
+      170
+    ]
+  },
+  {
+    "file": "riftWhisperShroudPin",
+    "camel": "RiftWhisperShroudPin",
+    "prox": "riftWhisperShroudPin",
+    "audio": "whisperShroudPin",
+    "css": "rift-whisper-shroud-pin",
+    "anim": "riftWhisperShroudPinAnim",
+    "title": "whisper shroud pin",
+    "x": -0.8,
+    "z": -83.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 736,
+    "gap0": 7586,
+    "gap1": 14086,
+    "kind": "stake",
+    "sfx": "tap",
+    "h1": [
+      80,
+      160,
+      180
+    ],
+    "h2": [
+      40,
+      100,
+      140
+    ]
+  },
+  {
+    "file": "outskirtsScareLanternWickTrim",
+    "camel": "OutskirtsScareLanternWickTrim",
+    "prox": "outskirtsScareLanternWickTrim",
+    "audio": "scareLanternWickTrim",
+    "css": "outskirts-scare-lantern-wick-trim",
+    "anim": "outskirtsScareLanternWickTrimAnim",
+    "title": "scare lantern wick trim",
+    "x": -10.5,
+    "z": 54.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 756,
+    "gap0": 8006,
+    "gap1": 12506,
+    "kind": "cleaver",
+    "sfx": "snap",
+    "h1": [
+      220,
+      160,
+      80
+    ],
+    "h2": [
+      180,
+      120,
+      40
+    ]
+  },
+  {
+    "file": "riftShadowKeyHanger",
+    "camel": "RiftShadowKeyHanger",
+    "prox": "riftShadowKeyHanger",
+    "audio": "shadowKeyHanger",
+    "css": "rift-shadow-key-hanger",
+    "anim": "riftShadowKeyHangerAnim",
+    "title": "shadow key hanger",
+    "x": 3.4,
+    "z": -83.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 764,
+    "gap0": 8064,
+    "gap1": 12564,
+    "kind": "gaff",
+    "sfx": "clink",
+    "h1": [
+      60,
+      40,
+      80
+    ],
+    "h2": [
+      120,
+      80,
+      140
+    ]
+  },
+  {
+    "file": "outskirtsWoodAuger",
+    "camel": "OutskirtsWoodAuger",
+    "prox": "outskirtsWoodAuger",
+    "audio": "woodAuger",
+    "css": "outskirts-wood-auger",
+    "anim": "outskirtsWoodAugerAnim",
+    "title": "wood auger",
+    "x": -8.5,
+    "z": 40.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 719,
+    "gap0": 6569,
+    "gap1": 11069,
+    "kind": "screw",
+    "sfx": "twist",
+    "h1": [
+      140,
+      100,
+      60
+    ],
+    "h2": [
+      100,
+      70,
+      40
+    ]
+  },
+  {
+    "file": "riftVoidOrbShroudPin",
+    "camel": "RiftVoidOrbShroudPin",
+    "prox": "riftVoidOrbShroudPin",
+    "audio": "voidOrbShroudPin",
+    "css": "rift-void-orb-shroud-pin",
+    "anim": "riftVoidOrbShroudPinAnim",
+    "title": "void orb shroud pin",
+    "x": -5.6,
+    "z": -83.0,
+    "near": 12,
+    "hear": 20,
+    "cue_ms": 660,
+    "gap0": 7210,
+    "gap1": 11710,
+    "kind": "stake",
+    "sfx": "hiss",
+    "h1": [
+      80,
+      40,
+      120
+    ],
+    "h2": [
+      140,
+      80,
+      180
+    ]
+  }
+]
